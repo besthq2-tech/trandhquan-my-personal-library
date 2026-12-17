@@ -1,0 +1,181 @@
+body {
+  --ink: #1c2539;
+  --accent: #364e82;
+  --wash: #edf0f7;
+  --line: #d9dbe0;
+  --soft: #606879;
+  --body: #3c4251;
+}
+body.dark {
+  --ink: #f1f2f5;
+  --accent: #b3c8fa;
+  --wash: #293448;
+  --line: #3a475e;
+  --paper: #151b28;
+  --panel: #202838;
+  --body: #e1e5ee;
+  --soft: #bcc5d6;
+}
+h1 {
+  font-size: clamp(42px, 4.85vw, 68px);
+}
+figure img {
+  width: 100%;
+  left: 0;
+  top: 0;
+}
+#tabs {
+  gap: 18px;
+}
+#tabs a {
+  font-size: 13px;
+  gap: 7px;
+}
+.choices {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 5px 0 14px;
+}
+.choices button,
+.sequence button {
+  border: 1px solid var(--line);
+  padding: 7px 12px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+.choices button[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--paper);
+  border-color: var(--accent);
+}
+blockquote {
+  margin: 18px 0;
+  padding: 22px 22px 20px;
+  border-left: 3px solid #c78b42;
+  background: var(--paper);
+  font: 500 19px/1.75 var(--serif);
+  border-radius: 0 10px 10px 0;
+}
+mark {
+  background: #ffdfa1;
+  color: #3d2912;
+}
+hr {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  margin: 20px 0;
+}
+summary {
+  font-weight: 650;
+  color: var(--accent);
+  cursor: pointer;
+  padding: 6px 0;
+}
+details[open] summary,
+.comment strong {
+  display: block;
+  margin-bottom: 6px;
+}
+details[open] summary:before {
+  content: '− ';
+  font-weight: 700;
+}
+.sequence {
+  padding: 0;
+  margin: 12px 0 18px;
+  list-style: none;
+}
+.sequence li {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.sequence span {
+  margin-right: auto;
+}
+.sequence button {
+  font-size: 20px;
+  padding: 1px 10px;
+}
+.sequence button:disabled {
+  opacity: 0.3;
+}
+.reading .source {
+  font-size: 14px;
+  color: var(--soft);
+  border-left: 2px solid #c78b42;
+  padding-left: 1em;
+}
+.journal h3 {
+  line-height: 1.45;
+  font-size: 23px;
+}
+.journal a {
+  margin-top: 20px;
+}
+textarea {
+  display: block;
+  width: 100%;
+  min-height: 160px;
+  padding: 14px;
+  margin: 16px 0 6px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--panel);
+  color: var(--ink);
+  resize: vertical;
+  font: 17px/1.75 var(--serif);
+}
+.lab textarea {
+  min-height: 250px;
+  background: var(--paper);
+}
+textarea + small {
+  display: block;
+  color: var(--soft);
+  font-size: 13px;
+}
+.lab details p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin-bottom: 10px;
+}
+.story h2 {
+  margin-block: 20px 34px;
+}
+.story p {
+  font: 19px/1.8 var(--serif);
+}
+.story details {
+  margin-top: 32px;
+  padding: 16px;
+  background: var(--wash);
+  border-radius: 10px;
+}
+.story details p {
+  font:
+    16px/1.8 'Inter Variable',
+    sans-serif;
+}
+@media (max-width: 670px) {
+  h1 {
+    font-size: 8.6vw;
+  }
+  .choices button {
+    font-size: 13px;
+    padding: 7px;
+  }
+  blockquote {
+    font-size: 17px;
+    padding: 16px;
+  }
+  .story p {
+    font-size: 17px;
+  }
+  .sequence button {
+    padding: 3px 9px;
+  }
+}

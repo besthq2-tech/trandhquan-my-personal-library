@@ -123,6 +123,7 @@ function showLoginGate() {
         </div>
         <button id="gateUnlockBtn" class="button primary" style="width:100%; justify-content:center; padding:10px; font-weight:700;">Unlock Library</button>
         <a href="/cognitive/" style="text-align:center;font-size:13px;color:#34624d">Cognitive Psychology · Interactive chapter ↗</a>
+        <a href="/storytelling/" style="text-align:center;font-size:13px;color:#384c7e">Storytelling · Nghệ thuật kể chuyện ↗</a>
       </div>
     </div>
   `;
@@ -182,6 +183,7 @@ function initApp() {
         <a class="nav-link active" href="#/home" data-link-route="/home">
           <span class="nav-index">00</span><span>Preface</span>
         </a>
+        <a class="nav-link" href="/storytelling/"><span class="nav-index">↗</span><span>Storytelling · Xưởng viết</span></a>
         <details class="nav-section" data-default-open="true">
           <summary><span>What's in their minds</span><span class="chev">⌄</span></summary>
           <div class="nav-children" style="padding-left: 8px;">

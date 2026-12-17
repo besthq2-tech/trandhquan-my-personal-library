@@ -4,6 +4,10 @@ export default `
     <div class="page-kicker" style="margin-top: 10px;">00 · preface</div>
     <h1 style="margin-bottom: 24px;">Preface</h1>
 
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="button" href="/storytelling/">Storytelling · Nghệ thuật kể chuyện ↗</a>
+      <a class="button" href="/cognitive/">Cognitive Psychology · Chú ý và ý thức ↗</a>
+    </div>
     <div class="about-grid" style="display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 28px; margin-bottom: 40px;">
       <!-- Left Column: Preface & Philosophy -->
       <div style="display: grid; gap: 20px;">

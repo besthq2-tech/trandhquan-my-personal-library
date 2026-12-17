@@ -35,3 +35,9 @@ The chapter uses local fonts and assets. Bookmarks and theme preferences persist
 - `cognitive/chapter.js` manages navigation, keyboard controls via the lab lifecycle, and preferences.
 
 After building, check `/cognitive/` in mobile and desktop viewports. Complete the Stroop warm-up, choose a color on each of 12 trials, then run the visual search task. In the signal simulation at d′ = 2 and k = 1, expect 84 hits and 16 false alarms. At d′ = 0 both rates should be equal. Compare two change detection scenes and finish the review quiz.
+
+## Storytelling and publishing
+
+Open `/storytelling/` to read the six craft lessons and `/storytelling/#studio` for the writing workshop. Reader navigation and theme controls live in `src/reader.js`. The chapter keeps notes and the draft in browser local storage on the current origin. Download the text file before switching browsers or clearing site data.
+
+For routine chapter updates, include the production release in the delivery. Build with `npm run build`, test the affected routes on desktop and mobile, then publish the tested changes on `main`. Vercel automatically builds the linked `trandhquan-my-personal-library` project from this branch. Confirm the production deployment is ready and verify the affected pages at `https://trandhquan-my-personal-library.vercel.app/`.
