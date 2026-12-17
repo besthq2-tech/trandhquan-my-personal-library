@@ -49,3 +49,7 @@ Open `/investing/` or link directly to `/investing/#ch18`. The old hash routes `
 The seven parts follow the chapter order of Bodie, Kane and Marcus, *Investments*, 10th ed. Each `src/pages/investing_chN.js` exports original Vietnamese teaching material, an applied exercise and a self-check. The matching entry in `investing/models.js` supplies the numerical experiment. The first slider is the horizontal axis and all other assumptions stay fixed when plotting. Percent inputs use percentage points.
 
 Run `node investing/models.test.js` and `npm run build`. Check the index, chapter links, quizzes, local notes, reset buttons and the non-convergent Gordon case on desktop and mobile. The old `scaffold_investing.py` predates the reader and would overwrite the course. Edit the chapter modules directly.
+
+The Investments reader starts with a visual experiment. Each entry in `investing/experiments.js` defines three guided stops, a goal, its numerical check and a hint. The SVG renderer in `investing/scenes.js` receives the same inputs and computed outputs as the sensitivity chart. `investing/lab.js` interpolates controls during playback, pauses for manual interaction and disposes of animations on navigation. The reduced-motion setting skips automatic playback and transitions.
+
+Run `node investing/models.test.js` to check every scenario, including whether challenge solutions are reachable on the slider grids.

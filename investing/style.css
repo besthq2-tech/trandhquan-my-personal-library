@@ -472,7 +472,7 @@ figure svg {
   width: 100%;
   display: block;
 }
-figure text {
+figure.sensitivity text {
   font-size: 12px;
   fill: var(--soft);
 }

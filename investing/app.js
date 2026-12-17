@@ -20,9 +20,9 @@ import {
   Layers,
   GraduationCap,
 } from 'lucide'
-import cover from './exchange.webp'
+import './studio.css'
 import { chapters } from '../src/pages/investing_index'
-import { mountLab } from './lab'
+import { mountLab, mountPreview } from './lab'
 
 const icons = {
   BookOpen,
@@ -56,6 +56,7 @@ const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII']
 const num = (n) => String(n).padStart(2, '0')
 const $ = (s) => document.querySelector(s)
 const icon = (name) => `<i data-lucide="${name}"></i>`
+let dispose
 const main = $('main')
 const dialog = $('dialog')
 const fallback = new Map()
@@ -103,10 +104,10 @@ function home(part) {
   main.innerHTML = `<section class="intro">
     <div><div class="kicker">Investments · Bài học tương tác</div>
     <h1>Đầu tư <em>tài chính</em></h1>
-    <p>Từ dòng tiền đầu tiên đến chiến lược quản lý danh mục. Thử các giả định và đo tác động của chúng lên kết quả.</p>
+    <p>Phí quản lý quỹ lấy đi bao nhiêu sau 30 năm? Kéo thời gian, đổi mức phí và xem hai đường tách dần.</p>
     <div class="facts">${icon('layers')} 7 phần <b>·</b> ${icon('library-big')} 28 chương <b>·</b> ${icon('chart-no-axes-combined')} 28 mô phỏng</div>
     <a class="cta" href="#ch${last || 1}">${last ? 'Đọc tiếp chương ' + num(last) : 'Bắt đầu học'} ${icon('arrow-right')}</a></div>
-    <img src="${cover}" alt="">
+    <div class="preview"></div>
     </section>
     <div class="catalog">
       <nav aria-label="Các phần"><div class="cap">Nội dung khóa học</div>
@@ -119,6 +120,7 @@ function home(part) {
       </section>
     </div>
     <footer>Đề cương theo <cite>Investments</cite>, Bodie, Kane &amp; Marcus, ấn bản 10. Các ví dụ dùng số liệu giả định cho mục đích học tập. Tiến độ và ghi chú lưu trong trình duyệt hiện tại.</footer>`
+  dispose = mountPreview($('.preview'))
   paint()
   if (location.hash.startsWith('#part')) {
     $('.catalog').scrollIntoView()
@@ -144,12 +146,13 @@ function lesson(c) {
     <div class="kicker">Chương ${num(n)} · ${c.english}</div>
     <h1>${title}</h1><p>${question}</p>
     </div>
+    <section id="lab" aria-label="Mô phỏng tương tác"></section>
     <div class="study"><article>
     ${sections.map(([h, p], i) => `<section><h2><span>${n}.${i + 1}</span>${h}</h2><p>${p}</p></section>`).join('')}
     <section class="formula"><div class="cap">${heading}</div><strong>${formula}</strong><p>${explain}</p></section>
     <section class="example"><h2>Ví dụ tính tay</h2><p>${example}</p></section>
     </article>
-    <aside id="lab"></aside>
+
     <section class="review">
       <div class="case">
         <div class="cap">Bài tập tình huống</div><h2>${c.exercise.title}</h2>
@@ -169,7 +172,7 @@ function lesson(c) {
     <div class="line next">${n > 1 ? `<a href="#ch${n - 1}">${icon('arrow-left')} Chương ${num(n - 1)}</a>` : '<a href="#index">Tổng quan</a>'}
       <a href="${n < 28 ? '#ch' + (n + 1) : '#index'}">${n < 28 ? 'Chương ' + num(n + 1) + ' · ' + chapters[n].title : 'Về mục lục'} ${icon('arrow-right')}</a>
     </div>`
-  mountLab($('#lab'), c)
+  dispose = mountLab($('#lab'), c)
   const mark = () => {
     $('#save').setAttribute('aria-pressed', saved(n))
     $('#save span').textContent = saved(n) ? 'Đã lưu' : 'Lưu bài'
@@ -229,6 +232,7 @@ dialog.onclick = (e) => {
   if (e.target === dialog || e.target.closest('a,button')) dialog.close()
 }
 function render() {
+  dispose?.()
   dialog.close()
   const chapter = chapters.find((c) => location.hash === '#ch' + c.number)
   if (chapter) lesson(chapter)

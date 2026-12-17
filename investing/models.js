@@ -14,7 +14,7 @@ export const models = [
   model(
     [
       ['Chi phí vốn', pct, 0, 25, 10, 0.5],
-      ['Dòng tiền cuối năm', ' tỷ', 70, 150, 112, 0.2],
+      ['Dòng tiền cuối năm', ' tỷ', 70, 150, 112, 0.1],
       ['Vốn ban đầu', ' tỷ', 60, 140, 100],
     ],
     ['NPV', ' tỷ'],

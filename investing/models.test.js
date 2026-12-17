@@ -36,3 +36,59 @@ test('Financial identities', () => {
   assert.equal(models[21].compute(0, 5, 2)[0], 1000)
   assert.equal(models[24].compute(-20, 25)[0], 0)
 })
+
+import { experiments } from './experiments.js'
+import { scene } from './scenes.js'
+
+const solutions = [
+  [15, 117.3, 100],
+  [180, 10],
+  [48, 40],
+  [30, 0.2, 8],
+  [-20, 25],
+  [20, 8, 2],
+  [20, 0],
+  [100, 0.5],
+  [1, 6, 3],
+  [1.2, 0.5],
+  [2, 2.2, 1],
+  [75, 5, 0.2],
+  [100, 0.4, 2],
+  [6, 6, 10],
+  [9, 4],
+  [200, 6, 0],
+  [100, 65, 35],
+  [5, 10, 3],
+  [8, 1.5, 2],
+  [106, 100, 6],
+  [90, 120, 5],
+  [12, 3, 5],
+  [0.9, 5],
+  [12, 10],
+  [-20, 25],
+  [22, 110, 20],
+  [225, 0.05, 0.8],
+  [18, 600, 3],
+]
+assert.equal(experiments.length, chapters.length)
+experiments.forEach(([title, steps, goal, check, hint], i) =>
+  test(title, () => {
+    const { inputs, compute } = models[i]
+    assert.equal(steps.length, 3)
+    assert.ok(goal && hint)
+    for (const values of [...steps.map((s) => s[1]), solutions[i]]) {
+      assert.equal(inputs.length, values.length)
+      values.forEach((value, j) => {
+        const { min, max, step } = inputs[j]
+        const tick = (value - min) / step
+        assert.ok(min <= value && value <= max && Math.abs(tick - Math.round(tick)) < 1e-6)
+      })
+      const graphic = scene(i + 1, values, compute(...values))
+      assert.ok(graphic.includes('<text'))
+      assert.doesNotMatch(graphic, /NaN|undefined|Infinity/)
+    }
+    assert.ok(check(solutions[i], compute(...solutions[i])))
+    const defaults = inputs.map((input) => input.value)
+    assert.equal(check(defaults, compute(...defaults)), false)
+  }),
+)
