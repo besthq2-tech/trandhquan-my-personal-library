@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chú ý &amp; Ý thức · Cognitive Psychology</title>
+    <meta
+      name="description"
+      content="Chương 04 · Tự thử hiệu ứng Stroop, tìm kiếm thị giác, phát hiện tín hiệu và mù thay đổi."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23286850'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/#/home"><i data-lucide="book-open"></i> Personal Library</a>
+        <i data-lucide="chevron-right"></i><a class="course" href="/#/cognitive">Cognitive Psychology</a>
+        <div class="tools">
+          <button id="theme" aria-label="Đổi giao diện"><i data-lucide="moon"></i></button>
+          <button id="save" aria-label="Đánh dấu phần này"><i data-lucide="bookmark"></i></button>
+          <button id="open"><i data-lucide="list"></i> Mục lục</button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="wrap intro">
+        <div>
+          <div class="overline"><span></span> Chương 04</div>
+          <h1>
+            Chú ý &amp;
+            <em
+              >Ý thức<svg viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true">
+                <path fill="currentColor" d="M0 12Q110 -5 295 7Q308 9 284 10Q143 5 3 15Z" /></svg
+            ></em>
+          </h1>
+          <p>
+            Giữa vô vàn tín hiệu, điều gì quyết định thứ ta chú ý, điều ta bỏ lỡ và những gì đi vào ý thức?
+          </p>
+          <div class="meta">
+            <i data-lucide="clock"></i> 25 phút đọc <b></b><i data-lucide="flask-conical"></i> 4 thí nghiệm
+            <b></b><i data-lucide="circle-check"></i> 5 câu ôn tập
+          </div>
+        </div>
+        <figure aria-hidden="true">
+          <svg viewBox="0 0 460 300">
+            <defs>
+              <pattern id="grid" width="13" height="13" patternUnits="userSpaceOnUse">
+                <circle cx="1" cy="1" r=".85" fill="currentColor" opacity=".43" />
+              </pattern>
+            </defs>
+            <ellipse cx="230" cy="152" rx="218" ry="128" fill="url(#grid)" />
+            <g fill="none" stroke="currentColor" stroke-width=".9">
+              <circle cx="230" cy="150" r="139" stroke-dasharray="4 5" />
+              <ellipse cx="230" cy="150" rx="215" ry="87" transform="rotate(-18 230 150)" />
+              <path d="M8 150H452 M230 0V300" opacity=".65" stroke-dasharray="3 5" />
+              <path d="M41 67h14m-7-7v14 M406 217h14m-7-7v14 M223 11h14 M223 289h14" />
+            </g>
+            <g fill="currentColor">
+              <circle cx="91" cy="150" r="4" />
+              <circle cx="369" cy="150" r="4" />
+              <circle cx="388" cy="46" r="5" />
+              <circle cx="67" cy="252" r="4" />
+            </g>
+          </svg>
+          <img src="./brain.webp" alt="" />
+          <small>Fig. 04</small>
+        </figure>
+      </section>
+      <nav aria-label="Nội dung chương"><div class="wrap" id="tabs"></div></nav>
+      <article class="wrap" id="content"></article>
+    </main>
+    <dialog aria-labelledby="menuTitle">
+      <button id="close" aria-label="Đóng"><i data-lucide="x"></i></button>
+      <h2 id="menuTitle">Mục lục</h2>
+      <p>Chương 04 · Chú ý &amp; Ý thức</p>
+      <div id="links"></div>
+      <a href="/#/cognitive/ch4">Bản đọc trong thư viện ↗</a>
+    </dialog>
+    <div role="status" id="notice"></div>
+    <script type="module" src="./chapter.js"></script>
+  </body>
+</html>

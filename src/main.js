@@ -122,6 +122,7 @@ function showLoginGate() {
           <div class="gate-error" id="gateError"></div>
         </div>
         <button id="gateUnlockBtn" class="button primary" style="width:100%; justify-content:center; padding:10px; font-weight:700;">Unlock Library</button>
+        <a href="/cognitive/" style="text-align:center;font-size:13px;color:#34624d">Cognitive Psychology · Interactive chapter ↗</a>
       </div>
     </div>
   `;
@@ -317,6 +318,7 @@ function initApp() {
                 <a class="nav-link" href="#/cognitive/ch2" data-link-route="/cognitive/ch2"><span class="nav-index">02</span><span>Neuroscience</span></a>
                 <a class="nav-link" href="#/cognitive/ch3" data-link-route="/cognitive/ch3"><span class="nav-index">03</span><span>Visual Perception</span></a>
                 <a class="nav-link" href="#/cognitive/ch4" data-link-route="/cognitive/ch4"><span class="nav-index">04</span><span>Attention & Conscious</span></a>
+                <a class="nav-link" href="/cognitive/"><span class="nav-index">04+</span><span>Attention Lab ↗</span></a>
                 <a class="nav-link" href="#/cognitive/ch5" data-link-route="/cognitive/ch5"><span class="nav-index">05</span><span>Memory Models</span></a>
                 <a class="nav-link" href="#/cognitive/ch6" data-link-route="/cognitive/ch6"><span class="nav-index">06</span><span>Memory Processes</span></a>
                 <a class="nav-link" href="#/cognitive/ch7" data-link-route="/cognitive/ch7"><span class="nav-index">07</span><span>Landscape of Memory</span></a>

@@ -23,3 +23,15 @@ A premium, lightweight, responsive personal library bookshelf web application. I
 
 ## Deploying to Vercel
 This project is configured as a static Vite application and can be linked directly to Vercel for continuous deployment on push.
+
+## Interactive cognitive psychology chapter
+
+Open `/cognitive/` on the Vite server. The chapter is a standalone entry point accessible without a library key. The original reader remains at `/#/cognitive/ch4`. Deploy the complete `dist/` directory with directory index support.
+
+The chapter uses local fonts and assets. Bookmarks and theme preferences persist in local storage. Trial results stay in memory until the reader resets or changes sections. These demonstrations are for learning and do not provide a clinical assessment.
+
+- `cognitive/lessons.js` contains the Vietnamese text, citations and review questions.
+- `cognitive/labs.js` handles trials and the equal-variance signal detection model.
+- `cognitive/chapter.js` manages navigation, keyboard controls via the lab lifecycle, and preferences.
+
+After building, check `/cognitive/` in mobile and desktop viewports. Complete the Stroop warm-up, choose a color on each of 12 trials, then run the visual search task. In the signal simulation at d′ = 2 and k = 1, expect 84 hits and 16 false alarms. At d′ = 0 both rates should be equal. Compare two change detection scenes and finish the review quiz.

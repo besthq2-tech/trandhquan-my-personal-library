@@ -2,6 +2,7 @@ export const cognitiveCh4Pages = [
   // PAGE 1: Attention vs Consciousness
   `
   <div class="article-head anim-trigger fade-up">
+    <a href="/cognitive/" class="button primary">Chương tương tác · 4 thí nghiệm về chú ý ↗</a>
     <h1><span class="pulse"></span> Sự Chú Ý & Ý Thức (Attention & Consciousness) 🎯💭</h1>
     <p class="lede">Hàng triệu mẩu thông tin đang đập vào các giác quan của bạn mỗi giây 🌪️. Nhưng bạn chỉ nhận thức được một phần rất nhỏ trong số đó 🔍. Khả năng lọc này chính là Attention 🎯.</p>
   </div>
