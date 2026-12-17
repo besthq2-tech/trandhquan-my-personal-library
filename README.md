@@ -41,3 +41,11 @@ After building, check `/cognitive/` in mobile and desktop viewports. Complete th
 Open `/storytelling/` to read the six craft lessons and `/storytelling/#studio` for the writing workshop. Reader navigation and theme controls live in `src/reader.js`. The chapter keeps notes and the draft in browser local storage on the current origin. Download the text file before switching browsers or clearing site data.
 
 For routine chapter updates, include the production release in the delivery. Build with `npm run build`, test the affected routes on desktop and mobile, then publish the tested changes on `main`. Vercel automatically builds the linked `trandhquan-my-personal-library` project from this branch. Confirm the production deployment is ready and verify the affected pages at `https://trandhquan-my-personal-library.vercel.app/`.
+
+## Investments
+
+Open `/investing/` or link directly to `/investing/#ch18`. The old hash routes `/#/investing` and `/#/investing/ch1` through `ch28` redirect to the public reader. The four original private notes remain behind the library gate at `/#/investing/notes1` through `notes4`.
+
+The seven parts follow the chapter order of Bodie, Kane and Marcus, *Investments*, 10th ed. Each `src/pages/investing_chN.js` exports original Vietnamese teaching material, an applied exercise and a self-check. The matching entry in `investing/models.js` supplies the numerical experiment. The first slider is the horizontal axis and all other assumptions stay fixed when plotting. Percent inputs use percentage points.
+
+Run `node investing/models.test.js` and `npm run build`. Check the index, chapter links, quizzes, local notes, reset buttons and the non-convergent Gordon case on desktop and mobile. The old `scaffold_investing.py` predates the reader and would overwrite the course. Edit the chapter modules directly.

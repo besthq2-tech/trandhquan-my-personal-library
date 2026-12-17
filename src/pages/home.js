@@ -100,7 +100,7 @@ export default `
         </div>
       </div>
       <div class="collection-grid">
-        <a class="collection-card" href="#/investing">
+        <a class="collection-card" href="/investing/">
           <span style="color: #F59E0B;">Investments</span>
           <h3>Bodie's Investments</h3>
           <p>Portfolio theory, asset pricing, derivative markets, and applied portfolio management strategies based on the classic textbook.</p>
@@ -119,7 +119,7 @@ export default `
         <a class="collection-card" href="https://github.com/besthq2-tech/Qu-n-Tr-n-public-financial-data" target="_blank" rel="noopener">
           <span style="color: var(--green);">Data</span>
           <h3>Public Financial Data</h3>
-          <p>Aggregated dataset repository for long-term investments, mutual funds, asset tracking, and quantitative modeling.</p>
+          <p>28 interactive chapters on risk, valuation, derivatives, and portfolio management.</p>
         </a>
       </div>
     </section>
