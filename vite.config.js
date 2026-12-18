@@ -10,6 +10,7 @@ export default defineConfig({
         'investing/index.html',
         'accounting/index.html',
         'auditing/index.html',
+        'business/index.html',
       ],
     },
   },

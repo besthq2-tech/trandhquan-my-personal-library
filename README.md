@@ -65,3 +65,9 @@ Run `node --test accounting/course.test.js` to check course data, scenarios and 
 Open `/auditing/` for 40 Vietnamese cases on audit principles, planning, controls, substantive procedures, cycles, reporting and related services. The reading list links to the textbook outline, ACCA AA and international standards. Each case includes three sources and a choice of audit response. Eleven labs cover tracing, materiality, sampling, bank reconciliation, estimates, liquidity and reporting, among other topics.
 
 Open `/auditing/#case` to reconcile six workpapers for a fictional audit. Selections persist for the tab session. Lesson notes, completion, bookmarks and theme stay in local storage. Test the curriculum and calculations with `node --test auditing/audit.test.js`.
+
+## Business Administration
+
+Open `/business/` for 48 Vietnamese lessons, each with a choice, a comparison of outcomes and a self-check. Twenty lessons include interactive quantitative models. The chapter follows the topic outlines of four OpenStax business, management, organizational behavior and marketing texts.
+
+In `/business/#moc`, run a fictional café through six months. The model uses thousands of VND internally and explicitly separates cash, receivables, ingredients, waste and operating profit. Monthly results are deterministic. Browser local storage holds committed plans, notes, progress, bookmarks and theme preferences. Run `node --test business/core.test.js` for content, model and accounting checks.

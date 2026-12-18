@@ -1,0 +1,630 @@
+@import '../accounting/style.css';
+:root {
+  --paper: #fbf8f2;
+  --text: #30201d;
+  --soft: #756159;
+  --accent: #a83c22;
+  --tint: #f9e6d8;
+  --card: #fffefa;
+  --line: #e4d8ce;
+}
+:root[data-theme='dark'] {
+  --paper: #201a1b;
+  --text: #fff4eb;
+  --soft: #d4bdb3;
+  --accent: #ffac83;
+  --tint: #492c28;
+  --card: #2a2222;
+  --line: #513c36;
+}
+.primary,
+a.primary {
+  background: #a73d24;
+}
+.primary:hover,
+a.primary:hover {
+  background: #892f1c;
+}
+.intro h1 {
+  font-size: clamp(62px, 6.2vw, 86px);
+  line-height: 1.12;
+}
+.cover {
+  gap: 5%;
+  padding: 58px 0;
+  grid-template-columns: 0.89fr 1fr;
+}
+.tabs {
+  gap: 3px;
+}
+.tabs button {
+  font-size: 14px;
+  padding: 10px 12px;
+  gap: 6px;
+}
+.console,
+.outcome,
+.plot {
+  background: #39292b;
+  color: #fff5eb;
+  border-radius: 19px;
+  min-width: 0;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+}
+#cafe {
+  box-shadow: 0 18px 36px -23px #652f2585;
+}
+.street {
+  width: 100%;
+  display: block;
+}
+.street .guest {
+  animation: idle 3.1s ease-in-out var(--delay) infinite;
+}
+.street .steam {
+  animation: steam 2.6s ease-in-out infinite;
+}
+.street .cloud {
+  animation: drift 17s ease-in-out infinite alternate;
+}
+.lineup > g {
+  transition: opacity 0.3s;
+}
+@keyframes idle {
+  50% {
+    transform: translateY(-2px);
+  }
+}
+@keyframes steam {
+  0% {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+  40% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-8px);
+    opacity: 0;
+  }
+}
+@keyframes drift {
+  to {
+    transform: translateX(14px);
+  }
+}
+.quick {
+  padding: 22px 28px;
+}
+.kpis,
+.summarystrip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.kpis span,
+.summarystrip span {
+  font-size: 13px;
+  display: block;
+}
+.kpis strong,
+.summarystrip strong {
+  font-size: 29px;
+  font-weight: 580;
+  letter-spacing: -0.04em;
+  display: block;
+  line-height: 1.38;
+}
+.console .kpis span,
+.console small,
+.plot small {
+  color: #e5d1c7;
+}
+.console .kpis div:last-child strong {
+  color: #ffbc7f;
+}
+.dial {
+  display: block;
+  margin: 14px 0;
+}
+.dial span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 550;
+}
+.dial output {
+  color: var(--accent);
+  font-weight: 680;
+}
+.dial input[type='range'] {
+  display: block;
+  min-height: 28px;
+}
+.quick .dial {
+  border-top: 1px solid #ffffff30;
+  margin: 15px 0 5px;
+  padding-top: 14px;
+}
+.quick .dial output {
+  color: #ffbc7f;
+}
+.quick .dial input {
+  accent-color: #ffb07d;
+}
+.scan {
+  padding: 6px 12px;
+  border: 1px solid #ffffff50;
+  color: #ffe6d4;
+  font-size: 13px;
+}
+.eyeline {
+  font-size: 12px;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  color: #ffd4ad;
+}
+.console > .eyeline {
+  padding: 16px 24px;
+}
+#shop {
+  scroll-margin-top: 90px;
+}
+.businesssim,
+#experiment,
+#decision {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 23px;
+  margin: 24px 0;
+  align-items: start;
+}
+.levers,
+.options,
+.final,
+.summarystrip {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 26px;
+  min-width: 0;
+}
+.levers p,
+.past p,
+.calc p,
+.rules p,
+.log p,
+.explain p {
+  font-size: 15px;
+  line-height: 1.64;
+}
+.flow {
+  padding: 16px 0;
+  border-block: 1px solid #ffffff30;
+  margin: 15px 0;
+}
+.flow div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  margin: 5px 0;
+}
+.flow span {
+  width: 95px;
+}
+.flow strong {
+  width: 48px;
+  text-align: right;
+  font-weight: 550;
+}
+.flow i {
+  flex: 1;
+  background: #ffffff22;
+  overflow: hidden;
+  border-radius: 5px;
+}
+.flow b {
+  height: 9px;
+  background: #ffca91;
+  display: block;
+  border-radius: 6px;
+  transition: width 0.25s;
+}
+.flow div:nth-child(2) b {
+  background: #a1ddce;
+}
+.flow div:nth-child(3) b {
+  background: #bea9f5;
+}
+.bottleneck {
+  font-size: 14px;
+  color: #fae1d4;
+}
+.summarystrip {
+  grid-template-columns: repeat(4, 1fr);
+  color: var(--accent);
+  margin-bottom: 24px;
+}
+.summarystrip.warning {
+  background: var(--tint);
+}
+.monthrow,
+.steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.steps span {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 13px;
+  min-width: 40px;
+  text-align: center;
+  padding: 6px;
+}
+.steps .now {
+  background: var(--accent);
+  color: var(--paper);
+}
+.steps .complete {
+  background: var(--tint);
+  color: var(--accent);
+}
+details {
+  border-top: 1px solid var(--line);
+  padding: 15px 0;
+}
+summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 590;
+}
+details p {
+  max-width: 900px;
+  margin: 12px 0;
+}
+details table {
+  max-width: 780px;
+}
+.log summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 7px;
+}
+.log summary span {
+  color: var(--soft);
+  font-weight: 500;
+}
+.log summary b:before {
+  content: '＋ ';
+  font-family: system-ui;
+}
+.log[open] summary b:before {
+  content: '− ';
+}
+.past {
+  margin: 35px 0;
+}
+.final {
+  margin: 24px 0;
+}
+.final .kpis,
+.final h2 {
+  margin: 18px 0;
+}
+#decision,
+#experiment {
+  grid-template-columns: 1fr 1.12fr;
+  align-items: stretch;
+  gap: 18px;
+  margin: 30px 0;
+}
+.options .tag {
+  margin-bottom: 14px;
+}
+.options button {
+  width: 100%;
+  justify-content: start;
+  text-align: left;
+  padding: 14px;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+.options button b {
+  color: var(--accent);
+  min-width: 18px;
+}
+.outcome,
+.plot {
+  padding: 23px 26px;
+}
+.metric {
+  margin-top: 20px;
+}
+.metric b {
+  font-size: 14px;
+  font-weight: 500;
+}
+.measure {
+  display: grid;
+  grid-template-columns: 17px 1fr 55px;
+  gap: 10px;
+  margin-top: 6px;
+  font-size: 14px;
+  align-items: center;
+}
+.measure > div {
+  background: #ffffff22;
+  border-radius: 5px;
+  height: 11px;
+  position: relative;
+}
+.measure i,
+.measure em {
+  display: block;
+  position: absolute;
+  inset-block: 0;
+  border-radius: 5px;
+}
+.measure i {
+  width: 1px;
+  background: white;
+}
+.measure em {
+  background: #ffc18e;
+  transition: width 0.4s;
+  width: 0;
+}
+.measure:last-child em {
+  background: #8fe0cf;
+}
+.measure.revealed em {
+  width: var(--w);
+}
+.measure strong {
+  text-align: right;
+  font-weight: 540;
+}
+.measure:not(.revealed) strong {
+  font-size: 0;
+}
+.measure:not(.revealed) strong:after {
+  content: '?';
+  font-size: 14px;
+}
+.explain {
+  grid-column: 1/-1;
+  padding: 20px 24px;
+  background: var(--tint);
+  border-radius: 13px;
+}
+.explain strong {
+  color: var(--accent);
+}
+.explain p {
+  margin-top: 5px;
+}
+.legendval {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 18px 0;
+  color: #ffd19d;
+  font-size: 14px;
+}
+.legendval div + div {
+  color: #90e5de;
+  text-align: right;
+}
+.legendval strong {
+  display: block;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 560;
+}
+#experiment {
+  grid-template-columns: 1.2fr 1fr;
+}
+.canvas {
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+}
+.canvas svg {
+  width: 100%;
+  font-size: 15px;
+  fill: #ffeadf;
+  display: block;
+}
+#experiment .levers {
+  align-self: center;
+}
+#milestone {
+  margin-top: 10px;
+}
+.quiz h3 {
+  margin: 14px 0;
+}
+.quiz button {
+  text-align: left;
+}
+.quiz [role='status']:not(:empty) {
+  margin-top: 18px;
+  color: var(--accent);
+  font-size: 15px;
+}
+@media (max-width: 1050px) {
+  .cover {
+    gap: 3%;
+  }
+  .quick,
+  .levers,
+  .options,
+  .outcome,
+  .plot {
+    padding: 20px;
+  }
+  .kpis strong,
+  .summarystrip strong {
+    font-size: 25px;
+  }
+  .intro .line {
+    gap: 6px;
+  }
+  .intro .line a {
+    padding-inline: 12px;
+  }
+}
+@media (max-width: 870px) {
+  .cover,
+  .businesssim,
+  #experiment,
+  #decision {
+    grid-template-columns: 100%;
+    gap: 18px;
+  }
+  .cover {
+    padding: 38px 0;
+    gap: 30px;
+  }
+  .intro h1 {
+    font-size: 8.7vw;
+  }
+  .summarystrip {
+    grid-template-columns: 1fr 1fr;
+  }
+  .steps {
+    gap: 5px;
+  }
+  .log summary {
+    grid-template-columns: 1fr 1fr;
+    font-size: 14px;
+  }
+  .tabs button {
+    font-size: 13px;
+    padding: 8px;
+  }
+}
+@media (max-width: 540px) {
+  .intro h1 {
+    font-size: 9.4vw;
+  }
+  .quick,
+  .levers,
+  .options,
+  .outcome,
+  .plot,
+  .summarystrip,
+  .final {
+    padding: 16px;
+  }
+  .kpis span,
+  .summarystrip span,
+  .console small,
+  .plot small {
+    font-size: 11px;
+  }
+  .kpis strong,
+  .summarystrip strong {
+    font-size: clamp(18px, 5.6vw, 24px);
+  }
+  .quick .line {
+    gap: 4px;
+  }
+  .scan {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+  .steps span {
+    min-width: 35px;
+  }
+  .monthrow .outlined {
+    font-size: 13px;
+    padding: 7px 10px;
+  }
+  .flow span {
+    width: 78px;
+  }
+  .flow div {
+    font-size: 12px;
+    gap: 7px;
+  }
+  .options button,
+  .explain p {
+    font-size: 14px;
+  }
+  .tabs button {
+    font-size: 12px;
+    padding: 7px 6px;
+  }
+  .tag {
+    letter-spacing: 0.06em;
+  }
+  .legendval {
+    font-size: 12px;
+  }
+  .legendval strong {
+    font-size: 20px;
+  }
+  .canvas svg {
+    font-size: 18px;
+  }
+  .intro .line a {
+    padding: 11px 9px;
+    font-size: 13px;
+  }
+  .log summary {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .street .guest,
+  .street .steam,
+  .street .cloud {
+    animation: none;
+  }
+}
+.journey {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 24px;
+  align-items: center;
+  margin: 22px 0;
+}
+.journey svg {
+  width: 100%;
+  display: block;
+}
+.journey rect {
+  transition: opacity 0.22s;
+}
+.walk .line {
+  gap: 6px;
+}
+.walk button {
+  padding: 9px 12px;
+}
+.walk b {
+  color: var(--accent);
+}
+@media (max-width: 870px) {
+  .journey {
+    grid-template-columns: 100%;
+    gap: 12px;
+  }
+  .walk button {
+    font-size: 13px;
+    padding: 7px 9px;
+  }
+  .journey svg {
+    font-size: 20px;
+  }
+}

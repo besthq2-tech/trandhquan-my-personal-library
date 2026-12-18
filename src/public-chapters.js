@@ -2,6 +2,7 @@
 const chapters = [
   ['accounting', 'Accounting · Nguyên lý kế toán', '#116456'],
   ['auditing', 'Auditing · Nguyên lý kiểm toán', '#334c98'],
+  ['business', 'Business · Quản trị kinh doanh', '#a04227'],
 ]
 function addChapterLinks() {
   const sibling = document.querySelector('a[href="/storytelling/"]')

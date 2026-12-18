@@ -1,0 +1,79 @@
+Đọc báo cáo tài chính|Financial statements & cash flow
+Mộc cần tiền trong tháng để trả lương. Từ hai hợp đồng có cùng mức lãi gộp, chọn phương án tạo ít nhất 40 triệu dòng tiền thuần trong tháng. Chi phí trực tiếp đều đã trả.|Lãi gộp triệu|Tiền thuần triệu
+Bán chịu 150, chi 100, thu kỳ sau|50|-100|Ghi nhận phải thu 150 sau bàn giao. Doanh thu chưa thành tiền nên cần tài trợ phần chi.
+Thu ngay 130, chi 80|50|50|Lãi gộp bằng phương án kia nhưng tiền đã về, đủ mục tiêu trong tháng.
+2|Tách thời điểm thực hiện nghĩa vụ, phát sinh chi phí và thu chi tiền. Cùng mức lãi có thể cần lượng vốn ngắn hạn rất khác.
+Bốn báo cáo nối nhau|Tài sản bằng nợ phải trả cộng vốn chủ tại một thời điểm. Doanh thu trừ chi phí cho kết quả trong kỳ. Lãi giữ lại làm thay đổi vốn chủ cùng góp vốn và phân phối. Lưu chuyển tiền giải thích tiền đầu sang cuối qua kinh doanh, đầu tư và tài trợ. Thuyết minh cung cấp chính sách và rủi ro.
+Kế toán dồn tích|Giao hàng đủ điều kiện có thể làm tăng doanh thu và phải thu dù chưa thu tiền. Nhận trước chưa hoàn thành thường tạo nghĩa vụ. Mua máy tạo tài sản, khấu hao phân bổ chi phí nhiều kỳ. Từ lãi sang tiền kinh doanh cần điều chỉnh khoản phi tiền và thay đổi vốn lưu động liên quan.
+Đọc dưới góc quản trị|So xu hướng doanh thu, biên gộp, tuổi nợ và dòng tiền cùng lúc. Đối chiếu số kế toán với dữ liệu vận hành như đơn, sản lượng, giờ và hàng trả. Với quyết định ngắn hạn, tách khoản thay đổi theo phương án khỏi chi phí phân bổ không tránh được.
+Khách trả trước cho tháng sau, chưa cung cấp dịch vụ. Tác động thông thường ngay lúc thu?|Tăng tiền và nợ hợp đồng|Tăng ngay toàn bộ doanh thu|1|Doanh nghiệp còn nghĩa vụ cung cấp dịch vụ.
+
+Chi phí, hòa vốn và quyết định|Cost behavior & CVP
+Quán bán 4.000 ly mỗi tháng, giá 45 nghìn, biến phí 20 nghìn, định phí 80 triệu. Chọn phương án giúp lãi đạt ít nhất 30 triệu. Mọi dữ kiện khác giữ nguyên.|Ly tháng|Lãi triệu
+Giảm giá 5 nghìn để bán 5.000 ly|5000|20|Đóng góp 20 nghìn × 5.000 = 100 triệu, còn 20 sau định phí. Phục vụ thêm một nghìn đơn mà lãi không đổi.
+Giữ giá, giảm biến phí 3 nghìn nhờ định mức|4000|32|4.000 × 28 nghìn − 80 triệu = 32 triệu. Phải theo dõi chất lượng và phản ứng khách.
+2|Đòn bẩy về giá và biến phí tác động lên toàn bộ lượng bán. Khi công suất đầy, kiểm tra chi phí tăng ca và định phí phát sinh thêm.
+Phân loại chi phí|Cố định trong phạm vi phù hợp không thay đổi theo sản lượng, biến phí tổng thay đổi theo tác nhân hoạt động. Trực tiếp hay gián tiếp tùy đối tượng tập hợp. Lương trưởng cửa hàng là trực tiếp với cửa hàng nhưng gián tiếp với từng ly.
+Hòa vốn và biên an toàn|Với một sản phẩm, điểm hòa vốn bằng định phí chia giá trừ biến phí đơn vị khi đóng góp dương. Ban đầu 80 triệu / 25 nghìn = 3.200 ly. Biên an toàn (4.000 − 3.200) / 4.000 = 20%. Khi bán nhiều mặt hàng phải giữ giả định về cơ cấu bán.
+Quyết định tăng thêm|Chỉ xét dòng lợi ích và chi phí tương lai thay đổi giữa lựa chọn. Chi phí đã chìm không thay đổi, chi phí cơ hội có thể không ghi trên sổ. Khi cân nhắc tự làm hay mua, so giá giao tận nơi với chi phí thực sự tránh được và giá trị sử dụng khác của công suất.
+Định phí 60 triệu, đóng góp 20 nghìn mỗi ly. Muốn lãi 20 triệu phải bán bao nhiêu?|3.000|4.000|2|Cần bù cả định phí và mục tiêu lãi, tổng cộng 80 triệu.
+
+Ngân sách và phân tích sai lệch|Budgeting & variance analysis
+Dự toán 1.000 đơn với biến phí chuẩn 20 nghìn mỗi đơn, thực tế 1.200 đơn tốn 25 triệu. Chọn cơ sở đánh giá phần chi vượt do vận hành sau khi tách sản lượng.|Ngân sách triệu|Vượt chi triệu
+Ngân sách tĩnh|20|5|Chênh 5 gồm 4 triệu do 200 đơn tăng thêm và 1 triệu chi phí vượt chuẩn ở lượng thực.
+Ngân sách linh hoạt|24|1|Tính lại 1.200 × 20 nghìn. Phần còn lại 1 triệu cần điều tra giá mua, hao hụt và cơ cấu món.
+2|Khi hoạt động tăng, dùng ngân sách tĩnh để đánh giá năng suất có thể phạt người quản lý vì phục vụ thêm khách.
+Xây ngân sách tổng thể|Bắt đầu từ dự toán bán, suy ra sản xuất bằng bán cộng tồn cuối mục tiêu trừ tồn đầu. Lập dự toán nguyên liệu, nhân công, chi phí chung, bán hàng và đầu tư. Lịch thu nợ và chi tiền đưa các khoản dồn tích về ngân sách tiền để xác định nhu cầu vay.
+Tách giá và lượng|Nếu dùng thực tế AQ tại giá AP so với lượng chuẩn cho đầu ra thực SQ và giá chuẩn SP, chênh giá là AQ × (AP − SP), chênh lượng là SP × (AQ − SQ). Khi lượng mua khác lượng dùng cần đối chiếu tồn kho trước khi cộng các phần.
+Hành vi ngân sách|Tham gia lập ngân sách giúp thu thông tin địa phương, đồng thời có thể tạo dư địa để dễ đạt thưởng. Tách dự báo trung thực khỏi mục tiêu thách thức. Cập nhật dự báo cuốn chiếu khi giả định thay đổi và lưu cả kế hoạch gốc để học từ sai lệch.
+Dùng 110 kg thay vì 100 kg chuẩn, giá chuẩn 4. Sai lệch riêng do lượng?|40 bất lợi|10 thuận lợi|1|10 kg vượt chuẩn nhân giá chuẩn 4, chưa xét chênh giá mua.
+
+Vốn lưu động và thanh khoản|Working capital & cash conversion cycle
+Mộc có 50 ngày tồn, 35 ngày thu nợ và 25 ngày trả nhà cung cấp. Muốn chu kỳ tiền không quá 45 ngày mà vẫn trả đúng hạn 25 ngày.|Chu kỳ ngày|Ngày trả
+Giảm tồn xuống 38 và thu nợ xuống 30|43|25|38 + 30 − 25 = 43 ngày. Giảm 17 ngày tài trợ trung bình nhưng cần theo dõi hết hàng.
+Giữ tồn và thu nợ, tự trả chậm hơn|45|40|Chu kỳ tiền đạt 45 nhưng vi phạm thời hạn đã thống nhất. Nguy cơ mất chiết khấu và nguồn cung.
+1|Thương lượng điều khoản trước khi thay đổi. Rút ngắn chu kỳ bằng cách đẩy rủi ro lên đối tác có thể làm tổng chi phí tăng.
+Ba đồng hồ|Ngày tồn DIO lấy tồn bình quân chia giá vốn kỳ rồi nhân số ngày. Ngày thu DSO dùng phải thu bình quân trên doanh thu bán chịu. Ngày trả DPO dùng phải trả thương mại bình quân trên giá trị mua chịu. Dùng dữ liệu cùng kỳ và chú ý mùa vụ.
+Chu kỳ tiền|CCC = DIO + DSO − DPO. Giá trị âm có thể có khi thu trước trả sau. Nếu chi vận hành đều 4 triệu mỗi ngày, giảm 17 ngày có thể tương ứng khoảng 68 triệu vốn theo ước lượng thô. Tính chính xác riêng từng cấu phần theo doanh thu, giá vốn và mua vào.
+Kiểm tra thanh khoản|Tỷ số hiện hành chia tài sản ngắn hạn cho nợ ngắn hạn. Tỷ số nhanh tập trung tài sản dễ đổi thành tiền. Số cao vẫn đáng lo khi nợ khó thu hoặc hàng lỗi thời. Lập lịch tiền tuần, kiểm tra hạn mức còn khả dụng và kịch bản khách lớn trả trễ.
+Thu khách sau 20 ngày, tồn 10 và nhà cung cấp cho 45 ngày. Chu kỳ tiền?|15 ngày|Âm 15 ngày|2|10 + 20 − 45 = −15 ngày.
+
+Tiền tệ, ngân hàng và nguồn vốn|Financial institutions, securities & capital structure
+Dự án cần 500 triệu. Mộc phải giữ nghĩa vụ trả lãi tiền mặt mỗi năm dưới 40 triệu và chấp nhận nhượng tối đa 25% quyền sở hữu.|Lãi năm triệu|Tỷ lệ nhượng %
+Vay 500 triệu lãi 10%|50|0|Không pha loãng nhưng lãi tiền 50 vượt giới hạn, chưa xét hoàn gốc.
+Phát hành 20% vốn sau đầu tư|0|20|Không có lãi bắt buộc theo giả định cổ phần phổ thông. Chủ cũ chia sẻ quyền và lợi ích tương lai.
+2|Vốn chủ có chi phí cơ hội ngay cả khi không trả lãi cố định. Góp 500 lấy 20% hàm ý định giá sau đầu tư 2.500 triệu.
+Tiền và trung gian|Tiền là phương tiện trao đổi, đơn vị tính và phương tiện giữ giá trị. Ngân hàng nhận tiền gửi, cấp tín dụng và xử lý thanh toán. Chính sách tiền tệ tác động lãi suất và điều kiện tín dụng qua nhiều kênh. Tách lãi suất danh nghĩa, lãi thực và phí vay hiệu dụng.
+Sản phẩm tài trợ|Hạn mức giúp tài trợ chu kỳ ngắn, khoản vay dài thường phù hợp tài sản tạo dòng tiền nhiều năm. Trái phiếu quy định dòng trả nợ, cổ phiếu đại diện quyền lợi còn lại. Thị trường sơ cấp chuyển vốn mới cho tổ chức phát hành, giao dịch thứ cấp tạo thanh khoản giữa nhà đầu tư.
+Đòn bẩy và chi phí vốn|Nợ có thể tăng lợi suất chủ khi dự án sinh lời cao, đồng thời tăng xác suất khó trả nợ trong kịch bản xấu. WACC cơ bản dùng tỷ trọng thị trường nhân chi phí vốn chủ và nợ sau thuế nếu được khấu trừ. Chỉ dùng cho dự án tương đồng rủi ro và cấu trúc vốn phù hợp.
+Nhà đầu tư mua lại cổ phiếu từ một cổ đông hiện hữu. Ai nhận tiền?|Cổ đông bán|Công ty phát hành nhận vốn mới|1|Giao dịch thứ cấp chuyển quyền sở hữu giữa nhà đầu tư.
+
+Thẩm định đầu tư|Time value, NPV & IRR
+Hai máy cùng cần 100 triệu hôm nay. Chiết khấu 10% một năm, cuối năm 2 không còn giá trị bán lại. Chọn NPV cao hơn, giả định rủi ro như nhau.|Tổng thu triệu|NPV triệu
+Thu 100 cuối năm 1 và 20 cuối năm 2|120|7.44|100 / 1,1 + 20 / 1,1² − 100 ≈ 7,44 triệu.
+Thu 20 cuối năm 1 và 105 cuối năm 2|125|4.96|20 / 1,1 + 105 / 1,1² − 100 ≈ 4,96 triệu. Thu nhiều hơn nhưng chờ lâu hơn.
+1|Thời điểm tạo tiền thay đổi giá trị. So theo hiện giá của dòng tiền tăng thêm sau khi trừ vốn bỏ ra.
+Trục thời gian|Một khoản PV hôm nay tăng thành PV × (1 + r) mũ n nếu tái đầu tư cùng lãi suất. Quy đổi dòng tiền tương lai bằng phép chia ngược. Giữ cùng tần suất giữa lãi suất và kỳ, nhất quán dòng danh nghĩa với tỷ suất danh nghĩa, dòng thực với tỷ suất thực.
+Dòng tiền dự án|Từ hoạt động sau thuế, cộng lại chi phí phi tiền thích hợp, trừ đầu tư và tăng vốn lưu động. Tính cả chi phí cơ hội, tác động tới sản phẩm cũ, thu hồi vốn và giá trị thanh lý sau thuế. Không trừ lãi vay lần nữa khi chiết khấu dòng tiền toàn doanh nghiệp bằng WACC.
+Chọn tiêu chí|NPV dương biểu thị tạo giá trị so với mức yêu cầu theo giả định. IRR là nghiệm làm NPV bằng 0, có thể có nhiều nghiệm khi dòng đổi dấu nhiều lần. Hoàn vốn đo tốc độ thu hồi nhưng bỏ qua dòng sau mốc. Với dự án loại trừ nhau, so NPV trên cơ sở thời hạn tương thích.
+Nhận 121 triệu sau hai năm, chiết khấu 10% mỗi năm. Hiện giá?|110 triệu|100 triệu|2|121 / 1,1² = 100 triệu.
+
+Phân tích hiệu quả và phân bổ vốn|DuPont, ROI & residual income
+Đơn vị đang tạo lãi 200 trên vốn 1.000. Dự án mới dùng 200 vốn, tạo 32 lãi một năm. Chi phí vốn yêu cầu 12%. Chọn phương án tăng lợi nhuận thặng dư RI.|ROI chung %|RI triệu
+Giữ nguyên bộ phận|20|80|RI = 200 − 12% × 1.000 = 80. ROI cao hơn giúp quản lý dễ đạt chỉ tiêu tỷ lệ.
+Nhận dự án|19.33|88|Lãi 232 trên vốn 1.200. RI = 232 − 144 = 88, tăng 8 dù ROI bình quân giảm.
+2|Lợi suất riêng dự án 16% cao hơn mức yêu cầu 12% nhưng thấp hơn ROI cũ 20%. Thiết kế thưởng có thể khiến quản lý từ chối dự án tốt.
+Bóc tách lợi suất|DuPont tách ROE thành biên lãi ròng × vòng quay tài sản × hệ số tài sản trên vốn chủ, dùng số dư bình quân nhất quán. Ví dụ 5% × 2 × 1,5 = 15%. ROE tăng do vay nhiều có ý nghĩa rủi ro khác với tăng do giảm hao phí.
+Trung tâm trách nhiệm|Trung tâm chi phí quản nguồn lực, doanh thu quản bán hàng, lợi nhuận quản cả hai và đầu tư quản thêm tài sản sử dụng. Đánh giá theo phạm vi kiểm soát. Giá chuyển nội bộ cần tính chi phí tăng thêm và đóng góp mất đi khi không còn công suất dư.
+Giới hạn thước đo|RI tuyệt đối thiên về đơn vị quy mô lớn. ROI dễ bị cải thiện bằng trì hoãn bảo trì hoặc bán tài sản. Dùng nhiều kỳ, cùng chính sách tài sản và đối chiếu chất lượng dịch vụ. Với đầu tư nhiều năm, kiểm tra dòng tiền chiết khấu thay vì quyết định chỉ từ RI một năm.
+Biên ròng 4%, vòng quay 2 và đòn bẩy 2. ROE theo DuPont bằng bao nhiêu?|16%|8%|1|4% × 2 × 2 = 16%.
+
+Rủi ro và điều hành tích hợp|Enterprise risk & general management
+Mộc chỉ có thể chọn một chiến lược sáu tháng. Theo kịch bản xấu, cần duy trì ít nhất 30 triệu tiền mặt tại mọi thời điểm, sau đó mới so lãi kỳ vọng.|Lãi dự kiến triệu|Tiền thấp nhất triệu
+Mở đồng thời hai điểm bán|230|-45|Lợi nhuận kỳ vọng hấp dẫn nhưng tiền đặt cọc và hàng đầu kỳ làm thiếu vốn trước khi có doanh số.
+Mở một điểm và giữ quyền thuê điểm hai|170|42|Chi phí quyền chọn làm giảm lãi kỳ vọng. Đổi lại doanh nghiệp có thể kiểm chứng nhu cầu và trì hoãn cam kết lớn.
+2|Phương án có lợi nhuận kỳ vọng cao hơn bị loại bởi giới hạn thanh khoản. Nếu có tài trợ cam kết, cần tính lại chi phí và mức thiếu trong kịch bản xấu.
+Lập sổ rủi ro|Mô tả nguyên nhân, sự kiện, tác động và người phụ trách. Xem rủi ro chiến lược, vận hành, tài chính, tuân thủ và danh tiếng. Phân biệt rủi ro trước kiểm soát với phần còn lại. Xác suất nhân tổn thất là kỳ vọng đơn giản, có thể che mất một biến cố đủ làm doanh nghiệp dừng hoạt động.
+Ứng phó và liên tục kinh doanh|Có thể tránh, giảm, chia sẻ qua hợp đồng hoặc bảo hiểm, hay chấp nhận trong giới hạn. Đặt tín hiệu cảnh báo sớm, nguồn dự phòng và thứ tự khôi phục hoạt động. Diễn tập khi nhà cung cấp ngừng giao hoặc hệ thống bán hàng gián đoạn. Kiểm tra các rủi ro phụ thuộc lẫn nhau.
+Viết quyết định điều hành|Một bản trình ngắn cần nêu mục tiêu và ràng buộc, lựa chọn kể cả giữ nguyên, giả định quan trọng, tác động tới khách, người, công suất, lợi nhuận và tiền. Ghi phương án đề xuất, người thực hiện, mốc kiểm tra và điều kiện đảo quyết định. Thử nguyên tắc này trong sáu tháng của quán Mộc.
+Rủi ro xác suất 2% gây thiệt hại 2 tỷ. Tổn thất kỳ vọng là 40 triệu. Quỹ 40 triệu có bảo đảm sống sót nếu sự kiện xảy ra không?|Có vì đã đủ giá trị kỳ vọng|Không vì một lần xảy ra vẫn mất 2 tỷ|2|Kỳ vọng bình quân và nhu cầu thanh khoản khi xảy ra cú sốc là hai đại lượng khác nhau.
