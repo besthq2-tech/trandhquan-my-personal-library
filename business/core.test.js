@@ -6,9 +6,16 @@ import people from './data/people.js'
 import market from './data/market.js'
 import ops from './data/ops.js'
 import finance from './data/finance.js'
+import vPrinciples from './data/visuals/principles.js'
+import vStrategy from './data/visuals/strategy.js'
+import vPeople from './data/visuals/people.js'
+import vMarket from './data/visuals/market.js'
+import vOps from './data/visuals/ops.js'
+import vFinance from './data/visuals/finance.js'
 import { buildCourse, defaults, controls, month, opening, passed, replay } from './core.js'
 import { labs } from './labs.js'
 import { escapeHtml, validateMath, renderMath, extractInlineMath, renderRichText } from './math.js'
+import { renderVisualSvg, evaluateVisualSpec } from './visual-engine.js'
 
 const VALID_LIBRARY_LINKS = new Set([
   '/accounting/#workshop',
@@ -205,6 +212,47 @@ test('Profit, cash, stock and receivables reconcile across all six seasons', () 
     [r.profit, r.sold, r.next.cash, r.next.stock, r.next.receivable],
     [30650, 3800, 86250, 510, 42750],
   )
+})
+
+test('All 9 SVG visual engines render safely and escape untrusted text', () => {
+  const samples = [
+    ['loop', { centerTitle: 'Vòng <x>', centerValue: 'OK', brokenIndex: 1, nodes: [{ label: 'A' }, { label: 'B' }, { label: 'C' }] }],
+    ['pipeline', { stages: [{ label: 'S1', util: 70 }, { label: 'S2', util: 100, bottleneck: true, wip: 4 }] }],
+    ['curves', { xMin: 0, xMax: 10, cursorX: 5, shade: { fromX: 2, toX: 8, label: 'ZOPA' }, series: [{ label: 'Y', points: [[0, 1], [5, 8], [10, 4]] }] }],
+    ['waterfall', { unit: 'tr', items: [{ label: 'Đầu', value: 100, kind: 'start' }, { label: 'Tăng', value: 20, kind: 'delta' }, { label: 'Tổng', value: 120, kind: 'total' }] }],
+    ['matrix2x2', { xAxis: 'X', yAxis: 'Y', cells: [{ title: '1' }, { title: '2', active: true }, { title: '3' }, { title: '4' }] }],
+    ['tree', { root: { label: 'Gốc' }, branches: [{ label: 'A', active: true, children: [{ label: 'A1', active: true }] }, { label: 'B' }] }],
+    ['compare', { layout: 'scale', left: { label: 'L', value: 40 }, right: { label: 'R', value: 80 } }],
+    ['timeline', { mode: 'ccc', dio: 50, dso: 35, dpo: 25 }],
+    ['statements3', { is: { title: 'KQKD', rows: [['NI', '20']] }, cf: { title: 'LCTT', rows: [['CFO', '14']] }, bs: { title: 'CĐKT', rows: [['TS', '153']] } }],
+  ]
+  for (const [type, cfg] of samples) {
+    const svg = renderVisualSvg(type, cfg)
+    assert.ok(svg.startsWith('<svg') && svg.endsWith('</svg>'))
+    assert.ok(!svg.includes('NaN') && !svg.includes('undefined'))
+    assert.ok(!svg.includes('<x>'))
+  }
+})
+
+test('All 48 lessons have valid interactive visual specs, playgrounds, worked visuals, and trap visuals', () => {
+  const course = buildCourse([principles, strategy, people, market, ops, finance])
+  const specs = [vPrinciples, vStrategy, vPeople, vMarket, vOps, vFinance].flat()
+  assert.equal(specs.length, 48)
+  for (let i = 0; i < 48; i++) {
+    const lesson = course[i]
+    const spec = specs[i]
+    evaluateVisualSpec(spec)
+    if (spec.workedVisual) {
+      assert.equal(
+        spec.workedVisual.steps.length,
+        lesson.workedExample.steps.length,
+        `workedVisual step count mismatch on L${lesson.n}`,
+      )
+    }
+    for (const tv of spec.trapVisuals) {
+      assert.ok(tv.mythBadge && tv.mythMetric && tv.truthBadge && tv.truthMetric, `Incomplete trapVisual on L${lesson.n}`)
+    }
+  }
 })
 
 test('A viable strategy meets all targets and an insolvent one stops immediately', () => {

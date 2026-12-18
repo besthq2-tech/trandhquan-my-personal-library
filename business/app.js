@@ -21,12 +21,26 @@ import people from './data/people.js'
 import market from './data/market.js'
 import ops from './data/ops.js'
 import finance from './data/finance.js'
+import vPrinciples from './data/visuals/principles.js'
+import vStrategy from './data/visuals/strategy.js'
+import vPeople from './data/visuals/people.js'
+import vMarket from './data/visuals/market.js'
+import vOps from './data/visuals/ops.js'
+import vFinance from './data/visuals/finance.js'
 import { buildCourse, groups, pad, fmt } from './core.js'
-import { escapeHtml, renderMath, renderRichText } from './math.js'
+import { escapeHtml, renderRichText } from './math.js'
 import { preview, mountShop } from './shop.js'
 import { labs, mountLab } from './labs.js'
+import {
+  mountMechanismTheatre,
+  mountFormulaPlayground,
+  mountWorkedStepper,
+  mountTrapCards,
+} from './visual-engine.js'
 
 const course = buildCourse([principles, strategy, people, market, ops, finance])
+const visualSpecs = [vPrinciples, vStrategy, vPeople, vMarket, vOps, vFinance].flat()
+
 const $ = (s) => document.querySelector(s)
 const main = $('main'),
   menu = $('dialog')
@@ -86,7 +100,7 @@ menu.onclick = (e) => {
   if (e.target.closest('a')) menu.close()
 }
 const back = '<a class="back" href="#index"><i data-lucide="arrow-left"></i> Quản trị kinh doanh</a>'
-const sources = `<footer><h3>Phạm vi và tài liệu đối chiếu</h3><p>48 bài tiếng Việt được biên soạn theo cấu trúc 3 tầng (Trực giác · Cơ chế chuẩn đại học &amp; Bài giải mẫu · Bẫy tư duy &amp; Mini-case), đối chiếu theo hệ thống giáo trình OpenStax bậc đại học. Số liệu trong từng bài học là giả định độc lập theo nhiều loại hình doanh nghiệp để rèn kỹ năng mô hình hóa; riêng mô phỏng sáu tháng của quán Mộc có kết quả nối tiếp giữa các kỳ. Quy định kế toán, thuế và lao động phụ thuộc bối cảnh pháp lý nơi áp dụng.</p>
+const sources = `<footer><h3>Phạm vi và tài liệu đối chiếu</h3><p>48 bài tiếng Việt được thiết kế theo hướng trực quan tương tác 3 tầng (Trực giác · Sân khấu cơ chế &amp; Thực hành số liệu · Lật bẫy &amp; Mini-case), đối chiếu theo hệ thống giáo trình OpenStax bậc đại học. Số liệu trong từng bài học là giả định độc lập theo nhiều loại hình doanh nghiệp; riêng mô phỏng sáu tháng của quán Mộc có kết quả nối tiếp giữa các kỳ. Quy định kế toán, thuế và lao động phụ thuộc bối cảnh pháp lý nơi áp dụng.</p>
 <div class="line">${[
   ['https://openstax.org/details/books/introduction-business-2e', 'Introduction to Business 2e'],
   ['https://openstax.org/details/books/principles-management', 'Principles of Management'],
@@ -186,13 +200,17 @@ function progress(n) {
   const scenario = state['case' + n],
     quiz = state['quiz' + n]
   state['done' + n] = !!(scenario && quiz)
-  $('#milestone').textContent = state['done' + n]
-    ? 'Hoàn thành cả hai thử thách'
-    : scenario
-      ? 'Còn mini-case kiểm chứng'
-      : quiz
-        ? 'Còn tình huống Tầng 1'
-        : 'Chọn phương án Tầng 1 và giải mini-case Tầng 3 để hoàn thành bài.'
+  const el = $('#milestone')
+  if (el) {
+    el.dataset.done = state['done' + n] ? 'true' : 'false'
+    el.textContent = state['done' + n]
+      ? '✓ Hoàn thành bài ' + pad(n)
+      : scenario
+        ? '1/2 · Còn mini-case Tầng 3'
+        : quiz
+          ? '1/2 · Còn tình huống Tầng 1'
+          : '0/2 thử thách'
+  }
   save()
 }
 function renderTable(tbl) {
@@ -205,139 +223,94 @@ function renderTable(tbl) {
  </table></div>`
 }
 function lesson(l) {
-  const {
-    n,
-    title,
-    en,
-    question,
-    intuition,
-    mechanisms,
-    formulas,
-    workedExample,
-    links,
-    libraryLinks,
-    traps,
-    miniCase,
-    group,
-  } = l
+  const { n, title, en, question, intuition, links, libraryLinks, miniCase, group } = l
+  const spec = visualSpecs[n - 1]
   category = group
   state.last = n
   main.innerHTML = `<div class="line between">${back}<button id="bookmark" aria-pressed="${!!state['saved' + n]}" aria-label="Lưu bài"><i data-lucide="bookmark"></i></button></div>
- <div class="tag">Bài ${pad(n)} · ${groups[group]}</div><h1>${escapeHtml(title)}</h1>
+ <div class="tag">Bài ${pad(n)} · ${groups[group]} · ${escapeHtml(en)}</div><h1>${escapeHtml(title)}</h1>
  <p class="lede">${renderRichText(question)}</p>
- <div class="tier-nav" role="navigation" aria-label="Chuyển tầng học">
-  <button type="button" class="outlined tier-pill" data-jump="tier1"><b>01</b> Trực giác · 2′</button>
-  <button type="button" class="outlined tier-pill" data-jump="tier2"><b>02</b> Cơ chế &amp; Giải mẫu · 4–5′</button>
-  <button type="button" class="outlined tier-pill" data-jump="tier3"><b>03</b> Bẫy tư duy &amp; Mini-case · 2–3′</button>
+ <div class="lesson-bar" role="navigation" aria-label="Điều hướng nhanh trong bài">
+  <div class="tier-nav">
+   <button type="button" class="outlined tier-pill" data-jump="tier1"><b>01</b> Trực giác</button>
+   <button type="button" class="outlined tier-pill" data-jump="tier2"><b>02</b> Cơ chế &amp; Thực hành</button>
+   <button type="button" class="outlined tier-pill" data-jump="tier3"><b>03</b> Lật bẫy &amp; Mini-case</button>
+  </div>
+  <div class="bar-right">
+   <span id="milestone" class="bar-status"></span>
+   <a class="outlined bar-moc" href="#moc"><i data-lucide="notebook-pen"></i> Mộc 6T</a>
+   <button type="button" class="outlined bar-note" data-jump="notes-box">Sổ tay</button>
+  </div>
  </div>
- <section id="tier1" class="tier-block">
-  <div class="tier-head"><span class="tier-badge">Tầng 1 · Trực giác · ~2 phút</span><span class="tier-sub">Bối cảnh nhập môn · Quán Mộc</span></div>
-  <div id="decision"></div>
-  ${labs[n] ? '<div id="experiment"></div>' : ''}
-  <div class="intuition-box"><div class="tag">Trực giác cốt lõi</div><p>${renderRichText(intuition)}</p></div>
- </section>
- <div class="reading">
-  <article>
-   <section id="tier2" class="tier-block">
-    <div class="tier-head"><span class="tier-badge">Tầng 2 · Cơ chế chuẩn đại học &amp; Bài giải mẫu · ~4–5 phút</span></div>
-    <div class="tag">${escapeHtml(en)}</div>
-    ${mechanisms
-      .map(
-        (m) => `<section class="mech-section"><h2>${escapeHtml(m.heading)}</h2><p>${renderRichText(m.body)}</p>${
-          m.points?.length
-            ? `<ul class="mech-list">${m.points.map((pt) => `<li>${renderRichText(pt)}</li>`).join('')}</ul>`
-            : ''
-        }</section>`,
-      )
-      .join('')}
-    <section class="formulas-section">
-     <div class="tag">Công thức &amp; Mô hình chuẩn</div>
-     <div class="formula-grid">
-      ${formulas
+ <div class="lesson-flow">
+  <section id="tier1" class="tier-block">
+   <div class="tier-head"><span class="tier-badge">Tầng 1 · Trực giác · ~2 phút</span><span class="tier-sub">Bối cảnh nhập môn · Quán Mộc</span></div>
+   <div id="decision"></div>
+   ${labs[n] ? '<div id="experiment"></div>' : ''}
+   <div class="intuition-box"><div class="tag">Trực giác cốt lõi</div><p>${renderRichText(intuition)}</p></div>
+  </section>
+  <section id="tier2" class="tier-block">
+   <div class="tier-head"><span class="tier-badge">Tầng 2 · Trực quan hóa cơ chế &amp; Thực hành định lượng</span><span class="tier-sub">Tương tác trực tiếp · Bối cảnh đa ngành</span></div>
+   <div id="mech-theatre"></div>
+   <div id="formula-lab"></div>
+   <div id="worked-stepper"></div>
+   <section class="cross-links">
+    <div class="tag">Dòng tác động liên chương</div>
+    <div class="causal-strip">
+     <div class="causal-origin"><small>Bài ${pad(n)}</small><strong>${escapeHtml(title)}</strong></div>
+     <div class="causal-arrow" aria-hidden="true">──▶</div>
+     <div class="causal-targets">
+      ${links
         .map(
-          (f) => `<div class="formula-card">
-        <div class="formula-name">${escapeHtml(f.name)}</div>
-        <div class="math-expr">${renderMath(f.math)}</div>
-        <p class="formula-vars">${renderRichText(f.vars)}</p>
-        <p class="formula-rule"><strong>Quy tắc áp dụng:</strong> ${renderRichText(f.rule)}</p>
-       </div>`,
+          (lk) =>
+            `<a class="cross-item" href="#ch${lk.ch}"><span class="cross-ch">Bài ${pad(lk.ch)} · ${escapeHtml(course[lk.ch - 1]?.title || '')}</span><span class="cross-note">${renderRichText(lk.note)}</span></a>`,
         )
         .join('')}
      </div>
-    </section>
-    <section class="worked-card">
-     <div class="worked-meta"><span class="tag">Ví dụ giải từng bước</span><span class="industry-badge">${escapeHtml(workedExample.industry)} · ${escapeHtml(workedExample.company)}</span></div>
-     <p class="worked-setup">${renderRichText(workedExample.setup)}</p>
-     <ol class="worked-steps">${workedExample.steps
-       .map((st) => `<li><strong>${escapeHtml(st.label)}:</strong> ${renderRichText(st.detail)}</li>`)
-       .join('')}</ol>
-     ${renderTable(workedExample.table)}
-     <p class="worked-conclusion"><strong>Kết luận:</strong> ${renderRichText(workedExample.conclusion)}</p>
-    </section>
-    <section class="cross-links">
-     <div class="tag">Liên kết liên chương</div>
-     <div class="cross-list">${links
-       .map(
-         (lk) =>
-           `<a class="cross-item" href="#ch${lk.ch}"><span class="cross-ch">Bài ${pad(lk.ch)} · ${escapeHtml(course[lk.ch - 1]?.title || '')}</span><span class="cross-note">${renderRichText(lk.note)}</span></a>`,
-       )
-       .join('')}</div>
-     ${
-       libraryLinks?.length
-         ? `<div class="lib-links">${libraryLinks
-             .map(
-               (ll) =>
-                 `<a class="outlined lib-link" href="${escapeHtml(ll.href)}">${escapeHtml(ll.label)} <i data-lucide="arrow-up-right"></i></a>`,
-             )
-             .join('')}</div>`
-         : ''
-     }
-    </section>
-   </section>
-   <section id="tier3" class="tier-block">
-    <div class="tier-head"><span class="tier-badge">Tầng 3 · Bẫy tư duy &amp; Mini-case kiểm chứng · ~2–3 phút</span></div>
-    <div class="traps-box">
-     <div class="tag">3 hiểu nhầm kinh điển</div>
-     <div class="traps-list">${traps
-       .map(
-         (t, idx) =>
-           `<div class="trap-item"><span class="trap-num">0${idx + 1}</span><div><strong>${escapeHtml(t.title)}</strong><p>${renderRichText(t.detail)}</p></div></div>`,
-       )
-       .join('')}</div>
     </div>
-    <section class="quiz minicase">
-     <div class="worked-meta"><span class="tag">Mini-case kiểm chứng</span><span class="industry-badge">${escapeHtml(miniCase.industry)} · ${escapeHtml(miniCase.company)}</span></div>
-     <p class="minicase-scenario">${renderRichText(miniCase.scenario)}</p>
-     <h3>${renderRichText(miniCase.question)}</h3>
-     <div class="choices-stack">${miniCase.options
-       .map(
-         (answer, i) =>
-           `<button type="button" class="outlined choice-btn" data-answer="${i}"><b>${'ABCD'[i]}</b><span>${renderRichText(answer)}</span></button>`,
-       )
-       .join('')}</div>
-     <p role="status"></p>
-     <details class="solution-reveal">
-      <summary>Xem lời giải &amp; phân tích từng bước</summary>
-      <div class="solution-body">
-       <ol class="worked-steps">${miniCase.solutionSteps.map((st) => `<li>${renderRichText(st)}</li>`).join('')}</ol>
-       ${renderTable(miniCase.solutionTable)}
-       <div class="uni-ext">${renderRichText(miniCase.universityExtension)}</div>
-      </div>
-     </details>
-    </section>
+    ${
+      libraryLinks?.length
+        ? `<div class="lib-links">${libraryLinks
+            .map(
+              (ll) =>
+                `<a class="outlined lib-link" href="${escapeHtml(ll.href)}">${escapeHtml(ll.label)} <i data-lucide="arrow-up-right"></i></a>`,
+            )
+            .join('')}</div>`
+        : ''
+    }
    </section>
-  </article>
-  <aside>
-   <div class="formula"><div class="tag">Bài ${pad(n)} · Tiến độ</div><p id="milestone"></p>
-    <div class="aside-jumps">
-     <button type="button" class="tier-aside-btn" data-jump="tier1">Tầng 1 · Trực giác</button>
-     <button type="button" class="tier-aside-btn" data-jump="tier2">Tầng 2 · Cơ chế &amp; Giải mẫu</button>
-     <button type="button" class="tier-aside-btn" data-jump="tier3">Tầng 3 · Bẫy &amp; Mini-case</button>
-    </div>
-   </div>
-   <a class="worklink" href="#moc"><i data-lucide="notebook-pen"></i> Điều hành quán Mộc</a>
-   <label for="note">Sổ quyết định của bạn</label><textarea id="note" rows="6" placeholder="Bạn chọn gì? Giả định nào có thể làm bạn đổi ý?"></textarea><small>Ghi chú tự lưu trên trình duyệt này.</small>
-  </aside>
+  </section>
+  <section id="tier3" class="tier-block">
+   <div class="tier-head"><span class="tier-badge">Tầng 3 · Lật bẫy tư duy &amp; Mini-case kiểm chứng</span></div>
+   <div id="trap-cards"></div>
+   <section class="quiz minicase">
+    <div class="worked-meta"><span class="tag">Mini-case kiểm chứng</span><span class="industry-badge">${escapeHtml(miniCase.industry)} · ${escapeHtml(miniCase.company)}</span></div>
+    <div class="kpi-chips mc-chips">${spec.miniCaseChips
+      .map((c) => `<div class="kpi-chip"><small>${escapeHtml(c.label)}</small><strong>${escapeHtml(c.value)}</strong></div>`)
+      .join('')}</div>
+    <p class="minicase-scenario">${renderRichText(miniCase.scenario)}</p>
+    <h3>${renderRichText(miniCase.question)}</h3>
+    <div class="choices-stack">${miniCase.options
+      .map(
+        (answer, i) =>
+          `<button type="button" class="outlined choice-btn" data-answer="${i}"><b>${'ABCD'[i]}</b><span>${renderRichText(answer)}</span></button>`,
+      )
+      .join('')}</div>
+    <p role="status"></p>
+    <details class="solution-reveal">
+     <summary>Xem lời giải &amp; phân tích từng bước</summary>
+     <div class="solution-body">
+      <ol class="worked-steps">${miniCase.solutionSteps.map((st) => `<li>${renderRichText(st)}</li>`).join('')}</ol>
+      ${renderTable(miniCase.solutionTable)}
+      <div class="uni-ext">${renderRichText(miniCase.universityExtension)}</div>
+     </div>
+    </details>
+   </section>
+  </section>
+  <section id="notes-box" class="notes-card">
+   <div class="line between"><label for="note">Sổ quyết định của bạn</label><small>Tự lưu trên trình duyệt này</small></div>
+   <textarea id="note" rows="4" placeholder="Bạn rút ra nguyên tắc nào? Giả định nào làm quyết định đảo chiều?"></textarea>
+  </section>
  </div>
  <nav>${n === 1 ? '<a href="#index">← Mục lục</a>' : '<a href="#ch' + (n - 1) + '">← ' + escapeHtml(course[n - 2].title) + '</a>'}
  ${n === 48 ? '<a href="#moc">Điều hành Mộc →</a>' : '<a href="#ch' + (n + 1) + '">' + escapeHtml(course[n].title) + ' →</a>'}</nav>${sources}`
@@ -382,7 +355,15 @@ function lesson(l) {
   )
   progress(n)
   decision(l)
-  if (labs[n]) dispose = mountLab($('#experiment'), n)
+
+  const cleanups = [
+    mountMechanismTheatre($('#mech-theatre'), l, spec),
+    mountFormulaPlayground($('#formula-lab'), l, spec),
+    mountWorkedStepper($('#worked-stepper'), l, spec),
+    mountTrapCards($('#trap-cards'), l, spec),
+  ]
+  if (labs[n]) cleanups.push(mountLab($('#experiment'), n))
+  dispose = () => cleanups.forEach((fn) => fn?.())
 }
 function render() {
   dispose?.()
