@@ -1,38 +1,46 @@
 export const groups = ['Nền tảng', 'Chiến lược', 'Con người', 'Thị trường', 'Vận hành', 'Tài chính']
 export const pad = (n) => String(n).padStart(2, '0')
 export const fmt = (v) => Number(v.toFixed(2)).toLocaleString('vi-VN')
-export function parse(files) {
-  return files
-    .flatMap((text, group) =>
-      text
-        .trim()
-        .split(/\r?\n\r?\n/)
-        .map((raw) => {
-          const [meta, scenario, a, b, solution, s1, s2, s3, quiz] = raw.split(/\r?\n/)
-          const [title, en] = meta.split('|')
-          const [question, m1, m2] = scenario.split('|')
-          const [best, why] = solution.split('|')
-          const [prompt, x, y, correct, feedback] = quiz.split('|')
-          const options = [a, b].map((line) => {
-            const [label, v1, v2, reason] = line.split('|')
-            return { label, values: [Number(v1), Number(v2)], reason }
-          })
-          return {
-            group,
-            title,
-            en,
-            question,
-            metrics: [m1, m2],
-            options,
-            best: Number(best) - 1,
-            why,
-            sections: [s1, s2, s3].map((s) => s.split('|')),
-            quiz: { prompt, answers: [x, y], correct: Number(correct) - 1, feedback },
-            raw,
-          }
-        }),
-    )
-    .map((l, i) => ({ ...l, n: i + 1 }))
+function collectSearchText(lesson) {
+  const chunks = [
+    lesson.title,
+    lesson.en,
+    lesson.question,
+    ...(lesson.metrics || []),
+    lesson.why,
+    lesson.intuition,
+    ...(lesson.options || []).flatMap((o) => [o.label, o.reason]),
+    ...(lesson.mechanisms || []).flatMap((m) => [m.heading, m.body, ...(m.points || [])]),
+    ...(lesson.formulas || []).flatMap((f) => [f.name, f.vars, f.rule]),
+    lesson.workedExample?.company,
+    lesson.workedExample?.industry,
+    lesson.workedExample?.setup,
+    ...(lesson.workedExample?.steps || []).flatMap((s) => [s.label, s.detail]),
+    lesson.workedExample?.conclusion,
+    ...(lesson.traps || []).flatMap((t) => [t.title, t.detail]),
+    lesson.miniCase?.company,
+    lesson.miniCase?.industry,
+    lesson.miniCase?.scenario,
+    lesson.miniCase?.question,
+    ...(lesson.miniCase?.options || []),
+    lesson.miniCase?.universityExtension,
+  ]
+  return chunks.filter(Boolean).join(' ')
+}
+
+export function buildCourse(modules) {
+  let n = 0
+  return modules.flatMap((lessons, group) =>
+    lessons.map((lesson) => {
+      n += 1
+      return {
+        ...lesson,
+        group,
+        n,
+        searchText: collectSearchText(lesson),
+      }
+    }),
+  )
 }
 // Monetary values are thousands of VND. Ingredients use a constant unit cost.
 export const periods = [

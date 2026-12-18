@@ -68,6 +68,7 @@ Open `/auditing/#case` to reconcile six workpapers for a fictional audit. Select
 
 ## Business Administration
 
-Open `/business/` for 48 Vietnamese lessons, each with a choice, a comparison of outcomes and a self-check. Twenty lessons include interactive quantitative models. The chapter follows the topic outlines of four OpenStax business, management, organizational behavior and marketing texts.
+Open `/business/` for 48 Vietnamese lessons structured in three tiers: Tier 1 preserves interactive Quán Mộc intuition scenarios and 20 quantitative models (`business/labs.js`), Tier 2 adds undergraduate-level mechanisms, mathematical formulas (`business/math.js`), worked examples across diverse non-café industries, and inter-chapter / `/accounting/` cross-links (`business/data/*.js`), and Tier 3 tests mastery through three classic misconceptions and a four-option multi-variable mini-case with collapsible step-by-step solutions.
 
-In `/business/#moc`, run a fictional café through six months. The model uses thousands of VND internally and explicitly separates cash, receivables, ingredients, waste and operating profit. Monthly results are deterministic. Browser local storage holds committed plans, notes, progress, bookmarks and theme preferences. Run `node --test business/core.test.js` for content, model and accounting checks.
+In `/business/#moc`, run a fictional café through six months. The model uses thousands of VND internally and explicitly separates cash, receivables, ingredients, waste and operating profit. Monthly results are deterministic. Browser local storage holds committed plans, notes, progress, bookmarks and theme preferences. Run `node --test business/core.test.js` for content, math-formatting, schema, model and accounting checks.
+

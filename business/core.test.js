@@ -1,39 +1,170 @@
-import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { parse, defaults, controls, month, opening, passed, replay } from './core.js'
+import principles from './data/principles.js'
+import strategy from './data/strategy.js'
+import people from './data/people.js'
+import market from './data/market.js'
+import ops from './data/ops.js'
+import finance from './data/finance.js'
+import { buildCourse, defaults, controls, month, opening, passed, replay } from './core.js'
 import { labs } from './labs.js'
+import { escapeHtml, validateMath, renderMath, extractInlineMath, renderRichText } from './math.js'
 
-test('48 independent scenarios and quizzes in six sections', () => {
-  const course = parse(
-    ['principles', 'strategy', 'people', 'market', 'ops', 'finance'].map((f) =>
-      readFileSync(new URL(f + '.txt', import.meta.url), 'utf8'),
-    ),
-  )
+const VALID_LIBRARY_LINKS = new Set([
+  '/accounting/#workshop',
+  ...Array.from({ length: 36 }, (_, i) => `/accounting/#ch${i + 1}`),
+])
+
+const countWords = (s) =>
+  String(s ?? '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length
+
+test('Zero-dependency math formatter renders constructs safely and rejects unbalanced braces', () => {
+  const fracHtml = renderMath('\\text{NPV} = \\sum_{t=1}^{n} \\frac{CF_t}{(1+r)^t} - I_0')
+  assert.ok(fracHtml.includes('m-frac') && fracHtml.includes('m-num') && fracHtml.includes('m-den'))
+  assert.ok(fracHtml.includes('m-op') && fracHtml.includes('∑') && fracHtml.includes('<sub>t</sub>'))
+
+  const sqrtHtml = renderMath('Q^* = \\sqrt{\\frac{2DS}{H}}')
+  assert.ok(sqrtHtml.includes('m-sqrt') && sqrtHtml.includes('√') && sqrtHtml.includes('<sup>*</sup>'))
+
+  const betaHtml = renderMath('\\hat{\\beta}_1')
+  assert.ok(betaHtml.includes('β\u0302') && betaHtml.includes('<sub>1</sub>'))
+
+  const xssMath = renderMath('x < 5 & y > 0')
+  assert.ok(!xssMath.includes('<script>') && xssMath.includes('&lt;') && xssMath.includes('&amp;'))
+
+  const xssRich = renderRichText('<img src=x onerror=alert(1)> **Đạt ($NPV > 0$)**')
+  assert.ok(!xssRich.includes('<img') && xssRich.includes('&lt;img') && xssRich.includes('<strong>'))
+  assert.ok(!xssRich.includes('**'))
+
+  assert.throws(() => validateMath('\\frac{a}{b'))
+  assert.throws(() => validateMath('a + b}'))
+  assert.throws(() => renderMath('\\frac{a}'))
+})
+
+test('48 3-tier business lessons across 6 groups pass schema, density, math, non-café and cross-link checks', () => {
+  const course = buildCourse([principles, strategy, people, market, ops, finance])
   assert.equal(course.length, 48)
   assert.equal(new Set(course.map((l) => l.title)).size, 48)
-  for (let i = 0; i < 6; i++) assert.equal(course.filter((l) => l.group === i).length, 8)
+  for (let i = 0; i < 6; i++) {
+    assert.equal(course.filter((l) => l.group === i).length, 8)
+  }
+
   for (const l of course) {
-    assert.equal(l.raw.split(/\r?\n/).length, 9)
+    // Tier 1 scenario integrity
     assert.ok(
-      [
-        l.title,
-        l.en,
-        l.question,
-        ...l.metrics,
-        l.why,
-        l.quiz.prompt,
-        ...l.quiz.answers,
-        l.quiz.feedback,
-      ].every(Boolean),
-      l.title,
+      [l.title, l.en, l.question, ...l.metrics, l.why, l.intuition].every(
+        (s) => typeof s === 'string' && s.trim().length > 0,
+      ),
+      `Missing basic fields on lesson ${l.n}`,
     )
-    assert.ok(l.options[l.best] && l.quiz.answers[l.quiz.correct])
-    for (const option of l.options)
-      assert.ok(option.label && option.reason && option.values.every(Number.isFinite))
-    for (const s of l.sections) assert.ok(s.length === 2 && s.every(Boolean))
+    assert.equal(l.metrics.length, 2, `Expected 2 metrics on lesson ${l.n}`)
+    assert.equal(l.options.length, 2, `Expected 2 Tier 1 options on lesson ${l.n}`)
+    assert.ok(l.options[l.best], `Invalid best index on lesson ${l.n}`)
+    for (const opt of l.options) {
+      assert.ok(opt.label && opt.reason && opt.values.length === 2 && opt.values.every(Number.isFinite))
+    }
+
+    // Tier 2 mechanisms, formulas, workedExample, links
+    assert.equal(l.mechanisms.length, 3, `Expected 3 mechanisms on lesson ${l.n}`)
+    for (const m of l.mechanisms) {
+      assert.ok(m.heading && m.body && Array.isArray(m.points) && m.points.length >= 1 && m.points.every(Boolean), `Incomplete mechanism on L${l.n}`)
+    }
+
+    assert.ok(Array.isArray(l.formulas) && l.formulas.length >= 1 && l.formulas.length <= 3)
+    for (const f of l.formulas) {
+      assert.ok(f.name && f.math && f.vars && f.rule, `Incomplete formula on lesson ${l.n}`)
+      validateMath(f.math)
+      renderMath(f.math)
+    }
+
+    const we = l.workedExample
+    assert.ok(we && we.company && we.industry && we.setup && we.conclusion)
+    assert.ok(!/quán mộc|quán cà phê mộc/i.test(we.company), `Worked example must not use Quán Mộc on L${l.n}`)
+    assert.ok(Array.isArray(we.steps) && we.steps.length >= 3, `Need >= 3 worked steps on L${l.n}`)
+    for (const st of we.steps) {
+      assert.ok(st.label && st.detail)
+    }
+    if (we.table) {
+      assert.ok(Array.isArray(we.table.headers) && we.table.headers.length >= 2)
+      assert.ok(Array.isArray(we.table.rows) && we.table.rows.length >= 2)
+      for (const row of we.table.rows) {
+        assert.equal(row.length, we.table.headers.length, `Table column mismatch on L${l.n}`)
+      }
+    }
+
+    const tier2Prose = [
+      ...l.mechanisms.flatMap((m) => [m.heading, m.body, ...m.points]),
+      we.setup,
+      ...we.steps.flatMap((s) => [s.label, s.detail]),
+      we.conclusion,
+    ].join(' ')
+    assert.ok(countWords(tier2Prose) >= 320, `Tier 2 word count too low (${countWords(tier2Prose)}) on L${l.n}`)
+
+    assert.ok(Array.isArray(l.links) && l.links.length >= 2 && l.links.length <= 4)
+    for (const lk of l.links) {
+      assert.ok(Number.isInteger(lk.ch) && lk.ch >= 1 && lk.ch <= 48 && lk.ch !== l.n && lk.note)
+    }
+    for (const ll of l.libraryLinks || []) {
+      assert.ok(VALID_LIBRARY_LINKS.has(ll.href), `Invalid accounting link ${ll.href} on L${l.n}`)
+      assert.ok(ll.label)
+    }
+
+    // Tier 3 traps & mini-case
+    assert.equal(l.traps.length, 3, `Expected 3 traps on L${l.n}`)
+    for (const t of l.traps) {
+      assert.ok(t.title && t.detail)
+    }
+
+    const mc = l.miniCase
+    assert.ok(mc && mc.company && mc.industry && mc.scenario && mc.question)
+    assert.ok(!/quán mộc|quán cà phê mộc/i.test(mc.company), `Mini-case must not use Quán Mộc on L${l.n}`)
+    assert.equal(mc.options.length, 4, `Expected 4 mini-case options on L${l.n}`)
+    assert.equal(new Set(mc.options).size, 4, `Mini-case options must be distinct on L${l.n}`)
+    assert.ok(Number.isInteger(mc.correct) && mc.correct >= 0 && mc.correct <= 3)
+    assert.equal(mc.feedback.length, 4, `Expected 4 feedback entries on L${l.n}`)
+    assert.ok(mc.feedback.every(Boolean))
+    assert.ok(Array.isArray(mc.solutionSteps) && mc.solutionSteps.length >= 2)
+    if (mc.solutionTable) {
+      for (const row of mc.solutionTable.rows) {
+        assert.equal(row.length, mc.solutionTable.headers.length, `Solution table column mismatch on L${l.n}`)
+      }
+    }
+    assert.ok(mc.universityExtension && mc.universityExtension.length > 20)
+
+    // Validate all inline math across all text fields
+    const textFields = [
+      l.question,
+      l.why,
+      l.intuition,
+      ...l.mechanisms.flatMap((m) => [m.heading, m.body, ...m.points]),
+      ...l.formulas.flatMap((f) => [f.vars, f.rule]),
+      we.setup,
+      ...we.steps.flatMap((s) => [s.label, s.detail]),
+      we.conclusion,
+      ...(we.table ? [...we.table.headers, ...we.table.rows.flat()] : []),
+      ...l.links.map((lk) => lk.note),
+      ...l.traps.flatMap((t) => [t.title, t.detail]),
+      mc.scenario,
+      mc.question,
+      ...mc.options,
+      ...mc.feedback,
+      ...mc.solutionSteps,
+      ...(mc.solutionTable ? [...mc.solutionTable.headers, ...mc.solutionTable.rows.flat()] : []),
+      mc.universityExtension,
+    ]
+    for (const s of textFields) {
+      for (const expr of extractInlineMath(s)) {
+        validateMath(expr)
+        renderMath(expr)
+      }
+      assert.ok(!renderRichText(s).includes('**'), `Unclosed bold marker in L${l.n}: ${s}`)
+    }
   }
 })
+
 test('All 20 labs produce finite quantities at every selectable pair', () => {
   assert.equal(Object.keys(labs).length, 20)
   for (const [x, y, , fn] of Object.values(labs)) {
@@ -45,6 +176,7 @@ test('All 20 labs produce finite quantities at every selectable pair', () => {
   assert.deepEqual(labs[36][3](200, 100), [3.8, 2])
   assert.deepEqual(labs[47][3](32, 12), [88, 80])
 })
+
 test('Profit, cash, stock and receivables reconcile across all six seasons', () => {
   let state = opening
   for (let i = 0; i < 6; i++) {
@@ -74,6 +206,7 @@ test('Profit, cash, stock and receivables reconcile across all six seasons', () 
     [30650, 3800, 86250, 510, 42750],
   )
 })
+
 test('A viable strategy meets all targets and an insolvent one stops immediately', () => {
   const plans = [
     [3, 25, 2400],
