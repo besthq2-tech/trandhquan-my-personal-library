@@ -55,7 +55,7 @@ export const COURSES = [
     href: '/auditing/',
     accent: '#2948aa',
     badge: '40 hồ sơ · ISA & ACCA AA',
-    stats: '40 bài · 11 mô phỏng · Hồ sơ Mộc',
+    stats: '40 bài · 11 lab · Hồ sơ Mộc',
     summary:
       'Trọng yếu, đánh giá rủi ro, lấy mẫu MUS, kiểm soát nội bộ, chu trình nghiệp vụ và đưa ý kiến kiểm toán dựa trên bằng chứng.',
     keywords: ['kiem toan', 'mus', 'audit', 'risk', 'isa', 'materiality'],

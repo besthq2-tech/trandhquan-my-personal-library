@@ -1,3 +1,4 @@
+import './style.css';
 import './redesign.css';
 import './library-nav.css';
 import { COURSES, readLibraryProgress } from './catalog.js';

@@ -341,10 +341,14 @@ dialog.pl-cmdk::backdrop {
     border-color 0.12s ease;
 }
 
-.pl-cmdk-item:hover,
+.pl-cmdk-item:hover {
+  background: var(--pl-surface);
+  border-color: var(--pl-line);
+}
+
 .pl-cmdk-item.is-selected {
   background: var(--pl-tint);
-  border-color: var(--pl-line);
+  border-color: color-mix(in srgb, var(--pl-accent) 42%, transparent);
 }
 
 .pl-cmdk-item .pl-dot {

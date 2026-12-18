@@ -57,11 +57,21 @@
   color-scheme: dark;
 }
 
+html {
+  background: var(--bg) !important;
+}
+
 body {
-  background: var(--bg);
-  color: var(--ink);
+  background: var(--bg) !important;
+  background-image: none !important;
+  color: var(--ink) !important;
   font-family: var(--font-ui);
   transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+body::before {
+  display: none !important;
+  content: none !important;
 }
 
 a:focus-visible,
@@ -108,19 +118,20 @@ summary:focus-visible {
 }
 
 .gate-showcase h1 {
-  font-family: var(--font-serif);
-  font-size: clamp(34px, 4.4vw, 56px);
-  font-weight: 600;
-  line-height: 1.08;
-  letter-spacing: -0.03em;
-  margin: 0 0 14px;
-  color: var(--ink);
+  font-family: var(--font-serif) !important;
+  font-size: clamp(34px, 4.4vw, 56px) !important;
+  font-weight: 600 !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.03em !important;
+  margin: 0 0 14px !important;
+  color: var(--ink) !important;
+  max-width: none !important;
 }
 
 .gate-showcase h1 em {
-  font-style: italic;
-  color: var(--accent);
-  font-weight: 500;
+  font-style: italic !important;
+  color: var(--accent) !important;
+  font-weight: 500 !important;
 }
 
 .gate-sub {
@@ -263,49 +274,55 @@ summary:focus-visible {
    2. SIDEBAR & STICKY TOPBAR
    ========================================================= */
 .app {
-  grid-template-columns: var(--sidebar) minmax(0, 1fr);
+  grid-template-columns: var(--sidebar) minmax(0, 1fr) !important;
 }
 
 .sidebar {
-  background: var(--paper-soft);
-  border-right: 1px solid var(--line);
+  background: var(--paper-soft) !important;
+  border-right: 1px solid var(--line) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
 }
 
 .brand {
-  padding: 20px 18px 16px;
-  border-bottom: 1px solid var(--line);
+  padding: 20px 18px 16px !important;
+  border-bottom: 1px solid var(--line) !important;
 }
 
 .brand .eyebrow {
   font-family: var(--font-mono);
   font-size: 9.5px;
   letter-spacing: 0.18em;
-  color: var(--accent);
+  color: var(--accent) !important;
   margin-bottom: 8px;
 }
 
 .brand h1 {
-  font-family: var(--font-serif);
-  font-size: 21px;
-  font-weight: 600;
-  letter-spacing: -0.025em;
-  line-height: 1.2;
-  margin: 0;
+  font-family: var(--font-serif) !important;
+  font-size: 21px !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.025em !important;
+  line-height: 1.2 !important;
+  margin: 0 !important;
+  color: var(--ink) !important;
+  max-width: none !important;
 }
 
 .brand h1 span {
-  font-family: var(--font-mono);
-  font-size: 9.5px;
-  letter-spacing: 0.15em;
-  color: var(--muted);
+  font-family: var(--font-mono) !important;
+  font-size: 9.5px !important;
+  letter-spacing: 0.15em !important;
+  color: var(--muted) !important;
   margin-top: 5px;
-  font-style: normal;
+  font-style: normal !important;
+  font-weight: 500 !important;
 }
 
 .brand p {
   margin-top: 8px;
-  font-size: 11.5px;
-  color: var(--muted);
+  font-size: 11.5px !important;
+  line-height: 1.5 !important;
+  color: var(--muted) !important;
 }
 
 .sidebar-search-wrap {
@@ -342,7 +359,7 @@ summary:focus-visible {
 }
 
 .nav {
-  padding: 8px 0 12px;
+  padding: 8px 0 12px !important;
 }
 
 .nav-group-label {
@@ -356,51 +373,98 @@ summary:focus-visible {
 }
 
 .nav-section summary {
-  padding: 9px 18px;
-  font-size: 10px;
+  padding: 9px 18px !important;
+  font-size: 10px !important;
   letter-spacing: 0.14em;
-  color: var(--soft);
-  border-top: 1px solid var(--line);
+  color: var(--soft) !important;
+  border-top: 1px solid var(--line) !important;
 }
 
-.nav-link {
-  padding: 6px 18px;
-  font-size: 12.5px;
-  color: var(--muted);
-  border-left: 2px solid transparent;
-  gap: 10px;
+.nav-link,
+a.nav-link[data-link-route='/home'] {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 6px 12px !important;
+  margin: 2px 8px !important;
+  min-height: 32px !important;
+  border-radius: 9px !important;
+  border-left: 0 !important;
+  font-size: 12.5px !important;
+  color: var(--muted) !important;
+}
+
+.nav-link > span:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nav-index {
+  min-width: 22px !important;
+  font-size: 9.5px !important;
+  color: var(--dim) !important;
+  flex-shrink: 0;
 }
 
 .nav-link:hover {
-  background: var(--paper-2);
-  color: var(--ink);
+  background: var(--paper-2) !important;
+  color: var(--ink) !important;
 }
 
 .nav-link.active {
-  background: var(--accent-2);
-  color: var(--accent);
-  border-left-color: var(--accent);
+  background: var(--accent-2) !important;
+  color: var(--accent) !important;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 26%, transparent) !important;
+  font-weight: 650 !important;
+}
+
+.nav-link.active .nav-index {
+  color: var(--accent) !important;
+}
+
+.nav-subchildren {
+  margin: 2px 0 6px 22px !important;
+  padding: 2px 0 2px 10px !important;
+  border-left: 1px solid var(--line) !important;
+}
+
+.nav-subchildren .nav-link {
+  padding: 5px 10px !important;
+  margin: 1px 0 !important;
+  min-height: 28px !important;
+  font-size: 12px !important;
 }
 
 .course-dot {
-  width: 7px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
   background: var(--dot, var(--accent));
   flex-shrink: 0;
 }
 
 .nav-badge {
-  margin-left: auto;
+  margin-left: auto !important;
+  flex-shrink: 0;
   font-family: var(--font-mono);
   font-size: 10px;
-  color: var(--dim);
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  padding: 1px 7px;
+  border-radius: 999px;
+  line-height: 1.4;
 }
 
-.ground-rules {
-  padding: 12px 18px 16px;
-  background: var(--paper-soft);
-  border-top: 1px solid var(--line);
+.ground-rules,
+.sidebar-footer {
+  padding: 12px 18px 16px !important;
+  background: var(--paper-soft) !important;
+  border-top: 1px solid var(--line) !important;
 }
 
 .lock-btn {
@@ -424,15 +488,16 @@ summary:focus-visible {
 }
 
 .topbar {
-  background: color-mix(in srgb, var(--bg) 86%, transparent);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--bg) 88%, transparent) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-bottom: 1px solid var(--line) !important;
 }
 
 .topbar-inner {
-  width: min(1080px, calc(100% - 48px));
-  height: 54px;
+  width: min(1080px, calc(100% - 48px)) !important;
+  max-width: none !important;
+  height: 54px !important;
 }
 
 .crumb-trail {
@@ -493,8 +558,9 @@ summary:focus-visible {
    3. FLAGSHIP HOME DESK
    ========================================================= */
 .page-shell {
-  width: min(1080px, calc(100% - 48px));
-  padding: 36px 0 88px;
+  width: min(1080px, calc(100% - 48px)) !important;
+  max-width: none !important;
+  padding: 36px 0 88px !important;
 }
 
 .desk-hero {
@@ -511,25 +577,26 @@ summary:focus-visible {
   font-size: 10.5px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent) !important;
   font-weight: 650;
   margin-bottom: 12px;
 }
 
 .desk-hero h1 {
-  font-family: var(--font-serif);
-  font-size: clamp(36px, 4.3vw, 58px);
-  line-height: 1.07;
-  letter-spacing: -0.03em;
-  font-weight: 600;
-  margin: 0 0 16px;
-  color: var(--ink);
+  font-family: var(--font-serif) !important;
+  font-size: clamp(36px, 4.3vw, 58px) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.03em !important;
+  font-weight: 600 !important;
+  margin: 0 0 16px !important;
+  color: var(--ink) !important;
+  max-width: none !important;
 }
 
 .desk-hero h1 em {
-  color: var(--accent);
-  font-style: italic;
-  font-weight: 500;
+  color: var(--accent) !important;
+  font-style: italic !important;
+  font-weight: 500 !important;
 }
 
 .desk-lead {
@@ -610,10 +677,44 @@ summary:focus-visible {
   margin-top: 4px;
 }
 
-.desk-telemetry .eye-panel {
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  box-shadow: var(--shadow-md);
+.desk-telemetry .eye-panel,
+.eye-panel {
+  background: var(--paper) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 14px !important;
+  box-shadow: var(--shadow-md) !important;
+}
+
+.terminal-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px !important;
+  background: var(--paper-2) !important;
+  border-bottom: 1px solid var(--line) !important;
+  color: var(--muted) !important;
+}
+
+.terminal-bar .dot {
+  margin-right: 46px !important;
+}
+
+.eye-metrics {
+  background: var(--paper-soft) !important;
+  border-top: 1px solid var(--line) !important;
+}
+
+.eye-metrics .metric {
+  border-right-color: var(--line) !important;
+  padding: 11px 13px !important;
+}
+
+.eye-metrics .metric b {
+  color: var(--ink) !important;
+}
+
+.eye-metrics .metric span {
+  color: var(--muted) !important;
 }
 
 .desk-filters {
@@ -761,9 +862,21 @@ summary:focus-visible {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 10px;
   color: var(--muted);
+  white-space: nowrap;
+}
+
+.course-foot-meta span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.course-foot-meta strong {
+  flex-shrink: 0;
 }
 
 .course-progress-bar {
@@ -1023,13 +1136,14 @@ summary:focus-visible {
 }
 
 .archive-head h1 {
-  font-family: var(--font-serif);
-  font-size: clamp(32px, 4.4vw, 52px);
-  line-height: 1.08;
-  letter-spacing: -0.03em;
-  font-weight: 600;
-  margin: 8px 0 12px;
-  color: var(--ink);
+  font-family: var(--font-serif) !important;
+  font-size: clamp(32px, 4.4vw, 52px) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.03em !important;
+  font-weight: 600 !important;
+  margin: 8px 0 12px !important;
+  color: var(--ink) !important;
+  max-width: none !important;
 }
 
 .archive-head p {
@@ -1151,6 +1265,18 @@ summary:focus-visible {
   color: var(--soft);
 }
 
+.archive-empty:not([hidden]) {
+  display: block !important;
+  margin-top: 16px;
+  padding: 28px 20px;
+  border-radius: var(--radius);
+  border: 1px dashed var(--line-2);
+  background: var(--paper);
+  color: var(--muted);
+  font-size: 13.5px;
+  text-align: center;
+}
+
 /* =========================================================
    5. BOOK READER & DARK-MODE COMPATIBILITY FOR 63 CHAPTERS
    ========================================================= */
@@ -1236,9 +1362,115 @@ summary:focus-visible {
   background: var(--paper-2) !important;
 }
 
+.pill,
+.copy-btn,
+.menu-btn,
+.button,
+.filter-btn {
+  background: var(--paper) !important;
+  border-color: var(--line-2) !important;
+  color: var(--soft) !important;
+  box-shadow: none !important;
+}
+
+.pill:hover,
+.copy-btn:hover,
+.menu-btn:hover,
+.button:hover,
+.filter-btn:hover {
+  background: var(--paper-2) !important;
+  border-color: var(--accent) !important;
+  color: var(--ink) !important;
+}
+
+.button.primary,
+.filter-btn.active {
+  background: var(--ink) !important;
+  border-color: var(--ink) !important;
+  color: var(--paper) !important;
+}
+
+:root[data-theme='dark'] .article-head {
+  border-bottom-color: var(--line) !important;
+}
+
+:root[data-theme='dark'] .article-head h1,
+:root[data-theme='dark'] .article-body h2,
+:root[data-theme='dark'] .article-body h3,
+:root[data-theme='dark'] .article-body h4 {
+  color: var(--ink) !important;
+}
+
+:root[data-theme='dark'] .article-body p {
+  color: var(--soft) !important;
+}
+
+:root[data-theme='dark'] blockquote {
+  background: var(--paper-2) !important;
+  border-left-color: var(--accent) !important;
+  color: var(--soft) !important;
+}
+
+:root[data-theme='dark'] code {
+  color: var(--accent) !important;
+}
+
+:root[data-theme='dark'] .collection-card,
+:root[data-theme='dark'] .card,
+:root[data-theme='dark'] .note-card,
+:root[data-theme='dark'] .about-box,
+:root[data-theme='dark'] .prop-card,
+:root[data-theme='dark'] .related a,
+:root[data-theme='dark'] .callout,
+:root[data-theme='dark'] .notion-hint,
+:root[data-theme='dark'] .next-link-card,
+:root[data-theme='dark'] .placeholder-section {
+  background: var(--paper) !important;
+  border-color: var(--line) !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+
+:root[data-theme='dark'] .tag-row span {
+  background: var(--paper-2) !important;
+  color: var(--muted) !important;
+}
+
 /* =========================================================
    6. RESPONSIVE BREAKPOINTS
    ========================================================= */
+@media (max-width: 1100px) {
+  .app {
+    display: block !important;
+  }
+  .sidebar {
+    position: sticky !important;
+    top: 0;
+    height: auto !important;
+    z-index: 30;
+    background: var(--paper-soft) !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid var(--line) !important;
+  }
+  .sidebar-search-wrap {
+    display: none !important;
+  }
+  body.menu-open .sidebar-search-wrap {
+    display: block !important;
+  }
+  .mobile-row {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+  }
+  .mobile-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+}
+
 @media (max-width: 1080px) {
   .course-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1255,30 +1487,15 @@ summary:focus-visible {
     grid-template-columns: 1fr;
     padding: 72px 20px 40px;
   }
-  .sidebar {
-    background: var(--paper-soft) !important;
-  }
   .desk-hero {
     grid-template-columns: 1fr;
-  }
-  .mobile-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 16px;
-  }
-  .mobile-actions {
-    display: flex;
-    align-items: center;
-    gap: 6px;
   }
 }
 
 @media (max-width: 720px) {
   .page-shell {
-    width: calc(100% - 28px);
-    padding-top: 22px;
+    width: calc(100% - 28px) !important;
+    padding-top: 22px !important;
   }
   .course-grid,
   .archive-grid,
@@ -1287,6 +1504,6 @@ summary:focus-visible {
     grid-template-columns: 1fr;
   }
   .topbar {
-    display: none;
+    display: none !important;
   }
 }
