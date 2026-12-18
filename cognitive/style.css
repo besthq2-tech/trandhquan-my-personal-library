@@ -93,6 +93,10 @@ header,
 footer {
   border-bottom: 1px solid var(--line);
 }
+header {
+  position: relative;
+  z-index: 20;
+}
 .bar,
 .brand,
 .tools,

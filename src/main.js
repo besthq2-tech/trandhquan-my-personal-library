@@ -1,3 +1,7 @@
+import './redesign.css';
+import './library-nav.css';
+import { COURSES, readLibraryProgress } from './catalog.js';
+import { mountLibraryNav, openCommandPalette } from './library-nav.js';
 import homeHTML from './pages/home.js';
 import mindsHTML from './pages/minds.js';
 import buffettHTML, { buffettPages } from './pages/buffett_berkshire.js';
@@ -75,13 +79,31 @@ import investingCh4HTML, { investingCh4Pages } from './pages/investing_notes4.js
 import { initScrollAnimations } from './animations.js';
 
 const correctPassword = '231197';
+const THEME_KEY = 'library-theme';
+
+function isDark() {
+  return localStorage.getItem(THEME_KEY) === 'dark';
+}
+
+function applyTheme(dark) {
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  try {
+    localStorage.setItem(THEME_KEY, dark ? 'dark' : 'light');
+  } catch {}
+  document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
+    btn.textContent = dark ? '☀ Sáng' : '☾ Tối';
+    btn.setAttribute('aria-label', dark ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối');
+  });
+}
+
+applyTheme(isDark());
 
 // Preserve old public chapter links without changing access to the original notes.
 function openInvestmentChapter() {
-  const match = location.hash.match(/^#\/investing(?:\/(ch(?:[1-9]|1\d|2[0-8])))?$/)
-  if (!match) return false
-  location.replace('/investing/' + (match[1] ? '#' + match[1] : ''))
-  return true
+  const match = location.hash.match(/^#\/investing(?:\/(ch(?:[1-9]|1\d|2[0-8])))?$/);
+  if (!match) return false;
+  location.replace('/investing/' + (match[1] ? '#' + match[1] : ''));
+  return true;
 }
 
 if (!openInvestmentChapter()) {
@@ -95,29 +117,61 @@ if (!openInvestmentChapter()) {
 
 function showLoginGate() {
   const gateHTML = `
-    <div class="gate-screen">
-      <div class="gate-card">
-        <div class="gate-header">
-          <div class="gate-icon">🔒</div>
-          <h2 class="gate-title">Private Archive</h2>
-          <p class="gate-desc">Tran Duc Hong Quan's Personal Library.<br>Enter the access key to unlock.</p>
+    <div class="gate-top-tools">
+      <button type="button" class="top-icon-btn" data-open-cmdk>Tìm nhanh <kbd class="pl-kbd">⌘K</kbd></button>
+      <button type="button" class="top-icon-btn" data-theme-toggle></button>
+    </div>
+    <div class="gate-shell">
+      <div class="gate-showcase">
+        <div class="gate-kicker">TRAN DUC HONG QUAN · DIGITAL LIBRARY</div>
+        <h1>Public Interactive Studio &amp; <em>Private</em> Reading Room.</h1>
+        <p class="gate-sub">
+          Tất cả 6 khóa học tương tác đều mở tự do không cần mật khẩu. Kho lưu trữ cá nhân (Độc thoại đầu tư, Tâm lý học &amp; Ghi chú) nằm sau khóa bảo mật bên cạnh.
+        </p>
+        <div class="gate-section-label">Public Interactive Courses · Open Access</div>
+        <div class="gate-course-grid">
+          ${COURSES.map(
+            (c) => `
+            <a class="gate-course" href="${c.href}" style="--dot:${c.accent}">
+              <span class="gate-course-dot"></span>
+              <span>
+                <strong>${c.viTitle}</strong>
+                <small>${c.stats}</small>
+              </span>
+            </a>`,
+          ).join('')}
         </div>
+      </div>
+
+      <div class="gate-access-card" id="gateCard">
+        <div>
+          <div class="gate-kicker" style="margin-bottom:6px">PRIVATE ARCHIVE</div>
+          <h2>Unlock Reading Room</h2>
+        </div>
+        <p class="gate-desc">Nhập mã truy cập để mở toàn bộ 36 hồ sơ độc thoại (Buffett, DCDS, VESAF) và 31 chương lưu trữ.</p>
         <div class="gate-input-wrapper">
-          <input type="password" id="gatePassword" class="gate-input" placeholder="••••••" autofocus />
+          <input type="password" id="gatePassword" class="gate-input" placeholder="••••••" autofocus aria-label="Access key" />
           <div class="gate-error" id="gateError"></div>
         </div>
-        <button id="gateUnlockBtn" class="button primary" style="width:100%; justify-content:center; padding:10px; font-weight:700;">Unlock Library</button>
-        <a href="/cognitive/" style="text-align:center;font-size:13px;color:#34624d">Cognitive Psychology · Interactive chapter ↗</a>
-        <a href="/storytelling/" style="text-align:center;font-size:13px;color:#384c7e">Storytelling · Nghệ thuật kể chuyện ↗</a>
-        <a href="/investing/" style="text-align:center;font-size:13px;color:#95411d">Investments · 28 chương đầu tư ↗</a>
+        <button id="gateUnlockBtn" class="gate-unlock-btn" type="button">Unlock Library →</button>
       </div>
     </div>
   `;
   document.body.innerHTML = gateHTML;
+  applyTheme(isDark());
+  mountLibraryNav({ current: 'gate', showSwitcher: false });
+
+  document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => applyTheme(!isDark()));
+  });
+  document.querySelectorAll('[data-open-cmdk]').forEach((btn) => {
+    btn.addEventListener('click', () => openCommandPalette());
+  });
 
   const passwordInput = document.getElementById('gatePassword');
   const unlockBtn = document.getElementById('gateUnlockBtn');
   const errorDiv = document.getElementById('gateError');
+  const gateCard = document.getElementById('gateCard');
 
   function tryUnlock() {
     const entered = passwordInput.value.trim();
@@ -127,6 +181,9 @@ function showLoginGate() {
       initApp();
     } else {
       errorDiv.textContent = 'Invalid access key. Decryption failed.';
+      gateCard.classList.remove('is-shake');
+      void gateCard.offsetWidth;
+      gateCard.classList.add('is-shake');
       passwordInput.value = '';
       passwordInput.focus();
     }
@@ -134,45 +191,97 @@ function showLoginGate() {
 
   unlockBtn.addEventListener('click', tryUnlock);
   passwordInput.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') {
-      tryUnlock();
-    }
+    if (e.key === 'Enter') tryUnlock();
   });
 }
 
+function buildCrumbTrail(hash) {
+  const clean = hash.replace(/^\/+/, '');
+  if (!clean || clean === 'home') {
+    return `<a href="#/home">Library</a> <span>/</span> <strong>Home Desk</strong>`;
+  }
+  const parts = clean.split('/');
+  const labels = {
+    minds: ['Minds', '#/minds'],
+    buffett: ['Warren Buffett', '#/minds/buffett'],
+    dcds: ['DCDS', '#/minds/dcds'],
+    vesaf: ['VESAF', '#/minds/vesaf'],
+    psychology: ['Dev Psychology', '#/psychology'],
+    cognitive: ['Cog Psychology', '#/cognitive'],
+    investing: ['Investments Notes', '#/investing/notes1'],
+  };
+  const nodes = [`<a href="#/home">Home</a>`];
+  if (parts[0] in labels) {
+    const [lbl, href] = labels[parts[0]];
+    if (parts.length === 1) {
+      nodes.push(`<span>/</span> <strong>${lbl}</strong>`);
+    } else {
+      nodes.push(`<span>/</span> <a href="${href}">${lbl}</a>`);
+      const sub = parts[1];
+      if (sub.startsWith('buffett-')) {
+        nodes.push(`<span>/</span> <a href="#/minds/buffett">Warren Buffett</a>`);
+        nodes.push(`<span>/</span> <strong>${sub.replace('buffett-', '')}</strong>`);
+      } else if (sub.startsWith('dcds-')) {
+        nodes.push(`<span>/</span> <a href="#/minds/dcds">DCDS</a>`);
+        nodes.push(`<span>/</span> <strong>${sub.replace('dcds-', '')}</strong>`);
+      } else if (sub.startsWith('vesaf-')) {
+        nodes.push(`<span>/</span> <a href="#/minds/vesaf">VESAF</a>`);
+        nodes.push(`<span>/</span> <strong>${sub.replace('vesaf-', '')}</strong>`);
+      } else {
+        nodes.push(`<span>/</span> <strong>${sub}</strong>`);
+      }
+    }
+  } else {
+    nodes.push(`<span>/</span> <strong>${clean}</strong>`);
+  }
+  return nodes.join(' ');
+}
+
 function initApp() {
-  // Application Layout Template
   const layoutHTML = `
   <div class="app">
     <aside class="sidebar">
       <div class="mobile-row">
         <div class="mobile-title">Hong Quan <span>Personal Library</span></div>
-        <button class="menu-btn" id="menuBtn" aria-expanded="false">Menu</button>
+        <div class="mobile-actions">
+          <button type="button" class="top-icon-btn" data-open-cmdk aria-label="Tìm nhanh">⌘K</button>
+          <button type="button" class="top-icon-btn" data-theme-toggle></button>
+          <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false">Menu</button>
+        </div>
       </div>
 
       <section class="brand">
-        <div class="eyebrow"><span class="pulse"></span>hongquan.library</div>
-        <h1><span>Hong Quan</span><br>Library</h1>
-        <p>A library of everything my mind create</p>
+        <div class="eyebrow">HONGQUAN · ARCHIVE</div>
+        <h1><span>Hong Quan</span>Library</h1>
+        <p>A library of everything my mind creates</p>
       </section>
 
-      <label class="search">
-        <span aria-hidden="true">&#9094;</span>
-        <input
-          id="searchInput"
-          type="search"
-          placeholder="Search books, papers, topics..."
-          autocomplete="off"
-        >
-      </label>
+      <div class="sidebar-search-wrap">
+        <button type="button" class="sidebar-search-btn" data-open-cmdk>
+          <span>⌕ Tìm nhanh toàn thư viện…</span>
+          <kbd class="pl-kbd">⌘K</kbd>
+        </button>
+      </div>
 
       <nav class="nav" id="sideNav" aria-label="Main navigation">
+        <div class="nav-group-label">Library Desk</div>
         <a class="nav-link active" href="#/home" data-link-route="/home">
-          <span class="nav-index">00</span><span>Preface</span>
+          <span class="nav-index">00</span><span>Home Desk &amp; Preface</span>
         </a>
-        <a class="nav-link" href="/storytelling/"><span class="nav-index">↗</span><span>Storytelling · Xưởng viết</span></a>
+
+        <div class="nav-group-label">Interactive Courses</div>
+        ${COURSES.map(
+          (c) => `
+          <a class="nav-link" href="${c.href}">
+            <span class="course-dot" style="--dot:${c.accent}"></span>
+            <span>${c.viTitle}</span>
+            <span class="nav-badge">${c.totalItems}</span>
+          </a>`,
+        ).join('')}
+
+        <div class="nav-group-label">Reading Archives</div>
         <details class="nav-section" data-default-open="true">
-          <summary><span>What's in their minds</span><span class="chev">⌄</span></summary>
+          <summary><span>Inner Monologues</span><span class="chev">⌄</span></summary>
           <div class="nav-children" style="padding-left: 8px;">
             <a class="nav-link" href="#/minds" data-link-route="/minds">
               <span class="nav-index">01</span><span>Minds Overview</span>
@@ -181,51 +290,25 @@ function initApp() {
             <details class="nav-section" style="border-top: none;">
               <summary><span>Warren Buffett</span><span class="chev">⌄</span></summary>
               <div class="nav-children">
-                <a class="nav-link" href="#/minds/buffett" data-link-route="/minds/buffett">
-                  <span class="nav-index">WB</span><span>Index</span>
-                </a>
-                <a class="nav-link" href="#/minds/buffett-berkshire" data-link-route="/minds/buffett-berkshire">
-                  <span class="nav-index">01</span><span>Berkshire Hathaway</span>
-                </a>
-                <a class="nav-link" href="#/minds/buffett-aftermath" data-link-route="/minds/buffett-aftermath">
-                  <span class="nav-index">02</span><span>The Aftermath</span>
-                </a>
-                <a class="nav-link" href="#/minds/buffett-sees-candies" data-link-route="/minds/buffett-sees-candies">
-                  <span class="nav-index">03</span><span>See's Candies</span>
-                </a>
-                <a class="nav-link" href="#/minds/buffett-nfm" data-link-route="/minds/buffett-nfm">
-                  <span class="nav-index">04</span><span>Nebraska Furniture Mart</span>
-                </a>
-                <a class="nav-link" href="#/minds/buffett-geico" data-link-route="/minds/buffett-geico">
-                  <span class="nav-index">05</span><span>GEICO</span>
-                </a>
-                <a class="nav-link" href="#/minds/buffett-gen-re" data-link-route="/minds/buffett-gen-re">
-                  <span class="nav-index">06</span><span>General Re</span>
-                </a>
-                <a class="nav-link" href="#/minds/buffett-midamerican" data-link-route="/minds/buffett-midamerican">
-                  <span class="nav-index">07</span><span>MidAmerican Energy</span>
-                </a>
-                <a class="nav-link" href="#/minds/buffett-bnsf" data-link-route="/minds/buffett-bnsf">
-                  <span class="nav-index">08</span><span>BNSF</span>
-                </a>
-                <a class="nav-link" href="#/minds/buffett-pcc" data-link-route="/minds/buffett-pcc">
-                  <span class="nav-index">09</span><span>Precision Castparts</span>
-                </a>
-                <a class="nav-link" href="#/minds/buffett-alleghany" data-link-route="/minds/buffett-alleghany">
-                  <span class="nav-index">10</span><span>Alleghany</span>
-                </a>
-                <a class="nav-link" href="#/minds/buffett-apple" data-link-route="/minds/buffett-apple">
-                  <span class="nav-index">11</span><span>Apple Inc.</span>
-                </a>
+                <a class="nav-link" href="#/minds/buffett" data-link-route="/minds/buffett"><span class="nav-index">WB</span><span>Index (11)</span></a>
+                <a class="nav-link" href="#/minds/buffett-berkshire" data-link-route="/minds/buffett-berkshire"><span class="nav-index">01</span><span>Berkshire Hathaway</span></a>
+                <a class="nav-link" href="#/minds/buffett-aftermath" data-link-route="/minds/buffett-aftermath"><span class="nav-index">02</span><span>The Aftermath</span></a>
+                <a class="nav-link" href="#/minds/buffett-sees-candies" data-link-route="/minds/buffett-sees-candies"><span class="nav-index">03</span><span>See's Candies</span></a>
+                <a class="nav-link" href="#/minds/buffett-nfm" data-link-route="/minds/buffett-nfm"><span class="nav-index">04</span><span>Nebraska Furniture Mart</span></a>
+                <a class="nav-link" href="#/minds/buffett-geico" data-link-route="/minds/buffett-geico"><span class="nav-index">05</span><span>GEICO</span></a>
+                <a class="nav-link" href="#/minds/buffett-gen-re" data-link-route="/minds/buffett-gen-re"><span class="nav-index">06</span><span>General Re</span></a>
+                <a class="nav-link" href="#/minds/buffett-midamerican" data-link-route="/minds/buffett-midamerican"><span class="nav-index">07</span><span>MidAmerican Energy</span></a>
+                <a class="nav-link" href="#/minds/buffett-bnsf" data-link-route="/minds/buffett-bnsf"><span class="nav-index">08</span><span>BNSF</span></a>
+                <a class="nav-link" href="#/minds/buffett-pcc" data-link-route="/minds/buffett-pcc"><span class="nav-index">09</span><span>Precision Castparts</span></a>
+                <a class="nav-link" href="#/minds/buffett-alleghany" data-link-route="/minds/buffett-alleghany"><span class="nav-index">10</span><span>Alleghany</span></a>
+                <a class="nav-link" href="#/minds/buffett-apple" data-link-route="/minds/buffett-apple"><span class="nav-index">11</span><span>Apple Inc.</span></a>
               </div>
             </details>
 
             <details class="nav-section" style="border-top: none;">
               <summary><span>DCDS Archive</span><span class="chev">⌄</span></summary>
               <div class="nav-children">
-                <a class="nav-link" href="#/minds/dcds" data-link-route="/minds/dcds">
-                  <span class="nav-index">DC</span><span>Index</span>
-                </a>
+                <a class="nav-link" href="#/minds/dcds" data-link-route="/minds/dcds"><span class="nav-index">DC</span><span>Index (15)</span></a>
                 <a class="nav-link" href="#/minds/dcds-2004" data-link-route="/minds/dcds-2004"><span class="nav-index">04</span><span>2004 Report</span></a>
                 <a class="nav-link" href="#/minds/dcds-2005" data-link-route="/minds/dcds-2005"><span class="nav-index">05</span><span>2005 Report</span></a>
                 <a class="nav-link" href="#/minds/dcds-2008" data-link-route="/minds/dcds-2008"><span class="nav-index">08</span><span>2008 Report</span></a>
@@ -247,9 +330,7 @@ function initApp() {
             <details class="nav-section" style="border-top: none;">
               <summary><span>VESAF Archive</span><span class="chev">⌄</span></summary>
               <div class="nav-children">
-                <a class="nav-link" href="#/minds/vesaf" data-link-route="/minds/vesaf">
-                  <span class="nav-index">VF</span><span>Index</span>
-                </a>
+                <a class="nav-link" href="#/minds/vesaf" data-link-route="/minds/vesaf"><span class="nav-index">VF</span><span>Index (10)</span></a>
                 <a class="nav-link" href="#/minds/vesaf-2017" data-link-route="/minds/vesaf-2017"><span class="nav-index">17</span><span>2017 Report</span></a>
                 <a class="nav-link" href="#/minds/vesaf-2018" data-link-route="/minds/vesaf-2018"><span class="nav-index">18</span><span>2018 Report</span></a>
                 <a class="nav-link" href="#/minds/vesaf-2019" data-link-route="/minds/vesaf-2019"><span class="nav-index">19</span><span>2019 Report</span></a>
@@ -268,24 +349,22 @@ function initApp() {
         <details class="nav-section" data-default-open="false">
           <summary><span>Psychology</span><span class="chev">⌄</span></summary>
           <div class="nav-children" style="padding-left: 8px;">
-            <a class="nav-link" href="#/psychology" data-link-route="/psychology">
-              <span class="nav-index">01</span><span>Dev. Psychology Index</span>
-            </a>
+            <a class="nav-link" href="#/psychology" data-link-route="/psychology"><span class="nav-index">01</span><span>Dev. Psychology Index</span></a>
             <details class="nav-section" style="border-top: none;">
-              <summary><span>Chapters</span><span class="chev">⌄</span></summary>
+              <summary><span>Chapters (15)</span><span class="chev">⌄</span></summary>
               <div class="nav-children">
                 <a class="nav-link" href="#/psychology/ch1" data-link-route="/psychology/ch1"><span class="nav-index">01</span><span>Human Development</span></a>
                 <a class="nav-link" href="#/psychology/ch3" data-link-route="/psychology/ch3"><span class="nav-index">03</span><span>Physical, Perceptual, Motor</span></a>
-                <a class="nav-link" href="#/psychology/ch4" data-link-route="/psychology/ch4"><span class="nav-index">04</span><span>Cognitive - Early Childhood</span></a>
-                <a class="nav-link" href="#/psychology/ch5" data-link-route="/psychology/ch5"><span class="nav-index">05</span><span>Socioemotional - Infancy</span></a>
-                <a class="nav-link" href="#/psychology/ch6" data-link-route="/psychology/ch6"><span class="nav-index">06</span><span>Cognitive & Physical Childhood</span></a>
+                <a class="nav-link" href="#/psychology/ch4" data-link-route="/psychology/ch4"><span class="nav-index">04</span><span>Cognitive · Early Childhood</span></a>
+                <a class="nav-link" href="#/psychology/ch5" data-link-route="/psychology/ch5"><span class="nav-index">05</span><span>Socioemotional · Infancy</span></a>
+                <a class="nav-link" href="#/psychology/ch6" data-link-route="/psychology/ch6"><span class="nav-index">06</span><span>Cognitive &amp; Physical Childhood</span></a>
                 <a class="nav-link" href="#/psychology/ch7" data-link-route="/psychology/ch7"><span class="nav-index">07</span><span>Socioemotional Childhood</span></a>
                 <a class="nav-link" href="#/psychology/ch8" data-link-route="/psychology/ch8"><span class="nav-index">08</span><span>Cognitive Adolescence</span></a>
                 <a class="nav-link" href="#/psychology/ch9" data-link-route="/psychology/ch9"><span class="nav-index">09</span><span>Socioemotional Adolescence</span></a>
                 <a class="nav-link" href="#/psychology/ch10" data-link-route="/psychology/ch10"><span class="nav-index">10</span><span>Cognitive Young Adulthood</span></a>
                 <a class="nav-link" href="#/psychology/ch11" data-link-route="/psychology/ch11"><span class="nav-index">11</span><span>Middle Adulthood</span></a>
                 <a class="nav-link" href="#/psychology/ch12" data-link-route="/psychology/ch12"><span class="nav-index">12</span><span>Work, Leisure, Retirement</span></a>
-                <a class="nav-link" href="#/psychology/ch13" data-link-route="/psychology/ch13"><span class="nav-index">13</span><span>Biosychosocial Middle Adulthood</span></a>
+                <a class="nav-link" href="#/psychology/ch13" data-link-route="/psychology/ch13"><span class="nav-index">13</span><span>Biopsychosocial Middle Adulthood</span></a>
                 <a class="nav-link" href="#/psychology/ch14" data-link-route="/psychology/ch14"><span class="nav-index">14</span><span>Cognitive Later Life</span></a>
                 <a class="nav-link" href="#/psychology/ch15" data-link-route="/psychology/ch15"><span class="nav-index">15</span><span>Social Aspects Later Life</span></a>
                 <a class="nav-link" href="#/psychology/ch16" data-link-route="/psychology/ch16"><span class="nav-index">16</span><span>Dying and Bereavement</span></a>
@@ -297,17 +376,14 @@ function initApp() {
         <details class="nav-section" data-default-open="false">
           <summary><span>Cognitive Psych</span><span class="chev">⌄</span></summary>
           <div class="nav-children" style="padding-left: 8px;">
-            <a class="nav-link" href="#/cognitive" data-link-route="/cognitive">
-              <span class="nav-index">02</span><span>Cognitive Index</span>
-            </a>
+            <a class="nav-link" href="#/cognitive" data-link-route="/cognitive"><span class="nav-index">02</span><span>Cognitive Index</span></a>
             <details class="nav-section" style="border-top: none;">
-              <summary><span>Chapters</span><span class="chev">⌄</span></summary>
+              <summary><span>Chapters (12)</span><span class="chev">⌄</span></summary>
               <div class="nav-children">
                 <a class="nav-link" href="#/cognitive/ch1" data-link-route="/cognitive/ch1"><span class="nav-index">01</span><span>Intro to Cognitive</span></a>
                 <a class="nav-link" href="#/cognitive/ch2" data-link-route="/cognitive/ch2"><span class="nav-index">02</span><span>Neuroscience</span></a>
                 <a class="nav-link" href="#/cognitive/ch3" data-link-route="/cognitive/ch3"><span class="nav-index">03</span><span>Visual Perception</span></a>
-                <a class="nav-link" href="#/cognitive/ch4" data-link-route="/cognitive/ch4"><span class="nav-index">04</span><span>Attention & Conscious</span></a>
-                <a class="nav-link" href="/cognitive/"><span class="nav-index">04+</span><span>Attention Lab ↗</span></a>
+                <a class="nav-link" href="#/cognitive/ch4" data-link-route="/cognitive/ch4"><span class="nav-index">04</span><span>Attention &amp; Conscious</span></a>
                 <a class="nav-link" href="#/cognitive/ch5" data-link-route="/cognitive/ch5"><span class="nav-index">05</span><span>Memory Models</span></a>
                 <a class="nav-link" href="#/cognitive/ch6" data-link-route="/cognitive/ch6"><span class="nav-index">06</span><span>Memory Processes</span></a>
                 <a class="nav-link" href="#/cognitive/ch7" data-link-route="/cognitive/ch7"><span class="nav-index">07</span><span>Landscape of Memory</span></a>
@@ -320,89 +396,22 @@ function initApp() {
             </details>
           </div>
         </details>
-
-        
-        <details class="nav-section" data-default-open="false">
-          <summary><span>Investments</span><span class="chev">⌄</span></summary>
-          <div class="nav-children" style="padding-left: 8px;">
-            <a class="nav-link" href="/investing/">
-              <span class="nav-index">03</span><span>Investing Index</span>
-            </a>
-            <details class="nav-section" style="border-top: none;">
-              <summary><span>Chapters 1-14</span><span class="chev">⌄</span></summary>
-              <div class="nav-children">
-                <a class="nav-link" href="/investing/#ch1"><span class="nav-index">01</span><span>Môi trường đầu tư</span></a>
-                <a class="nav-link" href="/investing/#ch2"><span class="nav-index">02</span><span>Các lớp tài sản</span></a>
-                <a class="nav-link" href="/investing/#ch3"><span class="nav-index">03</span><span>Cơ chế giao dịch</span></a>
-                <a class="nav-link" href="/investing/#ch4"><span class="nav-index">04</span><span>Quỹ và chi phí đầu tư</span></a>
-                <a class="nav-link" href="/investing/#ch5"><span class="nav-index">05</span><span>Rủi ro và lợi suất</span></a>
-                <a class="nav-link" href="/investing/#ch6"><span class="nav-index">06</span><span>Phân bổ vốn giữa an toàn và rủi ro</span></a>
-                <a class="nav-link" href="/investing/#ch7"><span class="nav-index">07</span><span>Danh mục rủi ro tối ưu</span></a>
-                <a class="nav-link" href="/investing/#ch8"><span class="nav-index">08</span><span>Mô hình chỉ số</span></a>
-                <a class="nav-link" href="/investing/#ch9"><span class="nav-index">09</span><span>Mô hình CAPM</span></a>
-                <a class="nav-link" href="/investing/#ch10"><span class="nav-index">10</span><span>Định giá đa nhân tố và APT</span></a>
-                <a class="nav-link" href="/investing/#ch11"><span class="nav-index">11</span><span>Giả thuyết thị trường hiệu quả</span></a>
-                <a class="nav-link" href="/investing/#ch12"><span class="nav-index">12</span><span>Hành vi và tín hiệu kỹ thuật</span></a>
-                <a class="nav-link" href="/investing/#ch13"><span class="nav-index">13</span><span>Bằng chứng thực nghiệm</span></a>
-                <a class="nav-link" href="/investing/#ch14"><span class="nav-index">14</span><span>Giá và lợi suất trái phiếu</span></a>
-              </div>
-            </details>
-            <details class="nav-section" style="border-top: none;">
-              <summary><span>Chapters 15-28</span><span class="chev">⌄</span></summary>
-              <div class="nav-children">
-                <a class="nav-link" href="/investing/#ch15"><span class="nav-index">15</span><span>Cấu trúc kỳ hạn lãi suất</span></a>
-                <a class="nav-link" href="/investing/#ch16"><span class="nav-index">16</span><span>Quản trị danh mục trái phiếu</span></a>
-                <a class="nav-link" href="/investing/#ch17"><span class="nav-index">17</span><span>Phân tích vĩ mô và ngành</span></a>
-                <a class="nav-link" href="/investing/#ch18"><span class="nav-index">18</span><span>Định giá cổ phiếu</span></a>
-                <a class="nav-link" href="/investing/#ch19"><span class="nav-index">19</span><span>Phân tích báo cáo tài chính</span></a>
-                <a class="nav-link" href="/investing/#ch20"><span class="nav-index">20</span><span>Thị trường quyền chọn</span></a>
-                <a class="nav-link" href="/investing/#ch21"><span class="nav-index">21</span><span>Định giá quyền chọn</span></a>
-                <a class="nav-link" href="/investing/#ch22"><span class="nav-index">22</span><span>Hợp đồng tương lai</span></a>
-                <a class="nav-link" href="/investing/#ch23"><span class="nav-index">23</span><span>Phòng hộ và hoán đổi</span></a>
-                <a class="nav-link" href="/investing/#ch24"><span class="nav-index">24</span><span>Đánh giá hiệu suất danh mục</span></a>
-                <a class="nav-link" href="/investing/#ch25"><span class="nav-index">25</span><span>Đa dạng hóa quốc tế</span></a>
-                <a class="nav-link" href="/investing/#ch26"><span class="nav-index">26</span><span>Quỹ phòng hộ</span></a>
-                <a class="nav-link" href="/investing/#ch27"><span class="nav-index">27</span><span>Quản lý danh mục chủ động</span></a>
-                <a class="nav-link" href="/investing/#ch28"><span class="nav-index">28</span><span>Chính sách đầu tư</span></a>
-              </div>
-            </details>
-          </div>
-        </details>
-
-        <details open class="nav-section" data-default-open="true">
-          <summary><span>Quick Navigation</span><span class="chev">⌄</span></summary>
-          <div class="nav-children">
-            <a class="nav-link" href="#/home" data-link-route="/home">
-              <span class="nav-index">01</span><span>Preface</span>
-            </a>
-            <a class="nav-link" href="#/minds" data-link-route="/minds">
-              <span class="nav-index">02</span><span>Minds</span>
-            </a>
-            <a class="nav-link" href="https://trandhquan-my-personal-vlsi-design-notebook.vercel.app/" target="_blank" rel="noopener">
-              <span class="nav-index">03</span><span>VLSI Notebook ↗</span>
-            </a>
-            <a class="nav-link" href="https://github.com/besthq2-tech/Quan-Tran-public-finance-research" target="_blank" rel="noopener">
-              <span class="nav-index">04</span><span>Finance Research ↗</span>
-            </a>
-          </div>
-        </details>
       </nav>
 
       <section class="ground-rules">
         <h3>Ground Rules</h3>
-        <p>A library of everything my mind create. Public-safe intuition only.</p>
-        <button id="lockLibraryBtn" class="pill" style="margin-top: 14px; width: 100%; border-color: var(--line-2); font-size: 10px; font-family: var(--font-mono); font-weight:700;">Lock Library</button>
+        <p>Public-safe intuition across systems &amp; capital allocation.</p>
+        <button id="lockLibraryBtn" class="lock-btn" type="button">Lock Library</button>
       </section>
     </aside>
 
     <main class="main">
       <div class="topbar">
         <div class="topbar-inner">
-          <code class="crumb" id="crumb">/ home</code>
+          <div class="crumb-trail" id="crumb"></div>
           <div class="actions top-actions">
-            <a class="pill" href="#/home">Preface</a>
-            <a class="pill" href="https://trandhquan-my-personal-vlsi-design-notebook.vercel.app/" target="_blank" rel="noopener">VLSI Design</a>
-            <a class="pill" href="https://github.com/besthq2-tech/Quan-Tran-public-finance-research" target="_blank" rel="noopener">Finance</a>
+            <button type="button" class="top-icon-btn" data-open-cmdk>Tìm nhanh <kbd class="pl-kbd">⌘K</kbd></button>
+            <button type="button" class="top-icon-btn" data-theme-toggle></button>
           </div>
         </div>
       </div>
@@ -411,8 +420,16 @@ function initApp() {
   </div>
   `;
 
-  // Inject base shell
   document.body.innerHTML = layoutHTML;
+  applyTheme(isDark());
+  mountLibraryNav({ current: 'home', showSwitcher: false });
+
+  document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      applyTheme(!isDark());
+      if ((location.hash || '#/home') === '#/home') initEyeCanvas();
+    });
+  });
 
   const routes = {
     '/home': homeHTML,
@@ -491,7 +508,144 @@ function initApp() {
     '/investing/notes4': investingCh4HTML,
   };
 
-  // Routing logic
+  const paginatedRoutes = {
+    '/minds/buffett-berkshire': buffettPages,
+    '/minds/buffett-aftermath': aftermathPages,
+    '/minds/buffett-sees-candies': seesPages,
+    '/minds/buffett-nfm': nfmPages,
+    '/minds/buffett-geico': geicoPages,
+    '/minds/buffett-gen-re': genrePages,
+    '/minds/buffett-midamerican': midamericanPages,
+    '/minds/buffett-bnsf': bnsfPages,
+    '/minds/buffett-pcc': pccPages,
+    '/minds/buffett-alleghany': alleghanyPages,
+    '/minds/buffett-apple': applePages,
+    '/minds/dcds-2004': dcds2004Pages,
+    '/minds/dcds-2005': dcds2005Pages,
+    '/minds/dcds-2008': dcds2008Pages,
+    '/minds/dcds-2009': dcds2009Pages,
+    '/minds/dcds-2011': dcds2011Pages,
+    '/minds/dcds-2014': dcds2014Pages,
+    '/minds/dcds-2015': dcds2015Pages,
+    '/minds/dcds-2018': dcds2018Pages,
+    '/minds/dcds-2020': dcds2020Pages,
+    '/minds/dcds-2021': dcds2021Pages,
+    '/minds/dcds-2022': dcds2022Pages,
+    '/minds/dcds-2023': dcds2023Pages,
+    '/minds/dcds-2024': dcds2024Pages,
+    '/minds/dcds-2025': dcds2025Pages,
+    '/minds/dcds-2026': dcds2026Pages,
+    '/minds/vesaf-2017': vesaf2017Pages,
+    '/minds/vesaf-2018': vesaf2018Pages,
+    '/minds/vesaf-2019': vesaf2019Pages,
+    '/minds/vesaf-2020': vesaf2020Pages,
+    '/minds/vesaf-2021': vesaf2021Pages,
+    '/minds/vesaf-2022': vesaf2022Pages,
+    '/minds/vesaf-2023': vesaf2023Pages,
+    '/minds/vesaf-2024': vesaf2024Pages,
+    '/minds/vesaf-2025': vesaf2025Pages,
+    '/minds/vesaf-2026': vesaf2026Pages,
+    '/psychology/ch1': psychCh1Pages,
+    '/psychology/ch3': psychCh3Pages,
+    '/psychology/ch4': psychCh4Pages,
+    '/psychology/ch5': psychCh5Pages,
+    '/psychology/ch6': psychCh6Pages,
+    '/psychology/ch7': psychCh7Pages,
+    '/psychology/ch8': psychCh8Pages,
+    '/psychology/ch9': psychCh9Pages,
+    '/psychology/ch10': psychCh10Pages,
+    '/psychology/ch11': psychCh11Pages,
+    '/psychology/ch12': psychCh12Pages,
+    '/psychology/ch13': psychCh13Pages,
+    '/psychology/ch14': psychCh14Pages,
+    '/psychology/ch15': psychCh15Pages,
+    '/psychology/ch16': psychCh16Pages,
+    '/cognitive/ch1': cognitiveCh1Pages,
+    '/cognitive/ch2': cognitiveCh2Pages,
+    '/cognitive/ch3': cognitiveCh3Pages,
+    '/cognitive/ch4': cognitiveCh4Pages,
+    '/cognitive/ch5': cognitiveCh5Pages,
+    '/cognitive/ch6': cognitiveCh6Pages,
+    '/cognitive/ch7': cognitiveCh7Pages,
+    '/cognitive/ch8': cognitiveCh8Pages,
+    '/cognitive/ch9': cognitiveCh9Pages,
+    '/cognitive/ch10': cognitiveCh10Pages,
+    '/cognitive/ch11': cognitiveCh11Pages,
+    '/cognitive/ch12': cognitiveCh12Pages,
+    '/investing/notes1': investingCh1Pages,
+    '/investing/notes2': investingCh2Pages,
+    '/investing/notes3': investingCh3Pages,
+    '/investing/notes4': investingCh4Pages,
+  };
+
+  function hydrateHomeDesk() {
+    const prog = readLibraryProgress();
+    document.querySelectorAll('[data-progress-course]').forEach((el) => {
+      const id = el.dataset.progressCourse;
+      const item = prog.courses[id];
+      if (!item) return;
+      const pct = Math.round((item.done / (item.total || 1)) * 100);
+      const lbl = el.querySelector('[data-progress-label]');
+      const fill = el.querySelector('[data-progress-fill]');
+      if (lbl) lbl.textContent = `${item.done} / ${item.total} xong`;
+      if (fill) fill.style.width = pct + '%';
+    });
+
+    const resumeSlot = document.getElementById('resumeSlot');
+    if (resumeSlot && prog.resume) {
+      resumeSlot.innerHTML = `<a class="resume-pill" href="${prog.resume.href}">Tiếp tục: ${prog.resume.title} (${prog.resume.label}) →</a>`;
+    }
+
+    document.querySelectorAll('[data-home-filter]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.homeFilter;
+        document.querySelectorAll('[data-home-filter]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        document.querySelectorAll('[data-home-section]').forEach((sec) => {
+          sec.hidden = filter !== 'all' && sec.dataset.homeSection !== filter;
+        });
+      });
+    });
+
+    document.querySelectorAll('#pageContainer [data-open-cmdk]').forEach((btn) => {
+      btn.addEventListener('click', () => openCommandPalette());
+    });
+
+    initEyeCanvas();
+  }
+
+  function hydrateArchiveIndex() {
+    const input = document.querySelector('[data-archive-filter]');
+    if (!input) return;
+    const cards = [...document.querySelectorAll('.archive-grid .archive-card')];
+    const countEl = document.querySelector('.archive-count');
+    const emptyEl = document.querySelector('.archive-empty');
+
+    const update = () => {
+      const q = input.value
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replaceAll('đ', 'd')
+        .trim();
+      let shown = 0;
+      cards.forEach((card) => {
+        const txt = card.textContent
+          .toLowerCase()
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .replaceAll('đ', 'd');
+        const ok = !q || txt.includes(q);
+        card.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      });
+      if (countEl) countEl.textContent = `${shown} / ${cards.length} mục`;
+      if (emptyEl) emptyEl.hidden = shown > 0;
+    };
+
+    input.addEventListener('input', update);
+    update();
+  }
+
   function handleRouting() {
     if (openInvestmentChapter()) return;
     let hash = window.location.hash.replace(/^#/, '');
@@ -500,169 +654,38 @@ function initApp() {
       window.location.hash = '#/home';
     }
 
-    // Update navbar active states
-    document.querySelectorAll('[data-link-route]').forEach(el => {
+    document.querySelectorAll('[data-link-route]').forEach((el) => {
       el.classList.toggle('active', el.getAttribute('data-link-route') === hash);
     });
 
     const crumb = document.getElementById('crumb');
-    if (crumb) {
-      crumb.textContent = hash === '/home' ? '/ home' : hash;
-    }
+    if (crumb) crumb.innerHTML = buildCrumbTrail(hash);
 
     const container = document.getElementById('pageContainer');
     if (container) {
       if (routes[hash]) {
         container.innerHTML = routes[hash];
-        // Mount canvas if on home
-        if (hash === '/home') {
-          initEyeCanvas();
-        }
-        if (hash === '/minds/buffett-berkshire') {
-          initBookPagination(buffettPages);
-        }
-        if (hash === '/minds/buffett-aftermath') {
-          initBookPagination(aftermathPages);
-        }
-        if (hash === '/minds/buffett-sees-candies') {
-          initBookPagination(seesPages);
-        }
-        if (hash === '/minds/buffett-nfm') {
-          initBookPagination(nfmPages);
-        }
-        if (hash === '/minds/buffett-geico') {
-          initBookPagination(geicoPages);
-        }
-        if (hash === '/minds/buffett-gen-re') {
-          initBookPagination(genrePages);
-        }
-        if (hash === '/minds/buffett-midamerican') {
-          initBookPagination(midamericanPages);
-        }
-        if (hash === '/minds/buffett-bnsf') {
-          initBookPagination(bnsfPages);
-        }
-        if (hash === '/minds/buffett-pcc') {
-          initBookPagination(pccPages);
-        }
-        if (hash === '/minds/buffett-alleghany') {
-          initBookPagination(alleghanyPages);
-        }
-        if (hash === '/minds/buffett-apple') {
-          initBookPagination(applePages);
-        }
-        if (hash === '/minds/dcds-2004') {
-          initBookPagination(dcds2004Pages);
-        }
-        if (hash === '/minds/dcds-2005') {
-          initBookPagination(dcds2005Pages);
-        }
-        if (hash === '/minds/dcds-2008') {
-          initBookPagination(dcds2008Pages);
-        }
-        if (hash === '/minds/dcds-2009') {
-          initBookPagination(dcds2009Pages);
-        }
-        if (hash === '/minds/dcds-2011') {
-          initBookPagination(dcds2011Pages);
-        }
-        if (hash === '/minds/dcds-2014') {
-          initBookPagination(dcds2014Pages);
-        }
-        if (hash === '/minds/dcds-2015') {
-          initBookPagination(dcds2015Pages);
-        }
-        if (hash === '/minds/dcds-2018') {
-          initBookPagination(dcds2018Pages);
-        }
-        if (hash === '/minds/dcds-2020') {
-          initBookPagination(dcds2020Pages);
-        }
-        if (hash === '/minds/dcds-2021') {
-          initBookPagination(dcds2021Pages);
-        }
-        if (hash === '/minds/dcds-2022') {
-          initBookPagination(dcds2022Pages);
-        }
-        if (hash === '/minds/dcds-2023') {
-          initBookPagination(dcds2023Pages);
-        }
-        if (hash === '/minds/dcds-2024') {
-          initBookPagination(dcds2024Pages);
-        }
-        if (hash === '/minds/dcds-2025') {
-          initBookPagination(dcds2025Pages);
-        }
-        if (hash === '/minds/dcds-2026') {
-          initBookPagination(dcds2026Pages);
-        }
-        if (hash === '/minds/vesaf-2017') initBookPagination(vesaf2017Pages);
-        if (hash === '/minds/vesaf-2018') initBookPagination(vesaf2018Pages);
-        if (hash === '/minds/vesaf-2019') initBookPagination(vesaf2019Pages);
-        if (hash === '/minds/vesaf-2020') initBookPagination(vesaf2020Pages);
-        if (hash === '/minds/vesaf-2021') initBookPagination(vesaf2021Pages);
-        if (hash === '/minds/vesaf-2022') initBookPagination(vesaf2022Pages);
-        if (hash === '/minds/vesaf-2023') initBookPagination(vesaf2023Pages);
-        if (hash === '/minds/vesaf-2024') initBookPagination(vesaf2024Pages);
-        if (hash === '/minds/vesaf-2025') initBookPagination(vesaf2025Pages);
-        if (hash === '/minds/vesaf-2026') initBookPagination(vesaf2026Pages);
-        
-        if (hash === '/psychology/ch1') initBookPagination(psychCh1Pages);
-        if (hash === '/psychology/ch3') initBookPagination(psychCh3Pages);
-        if (hash === '/psychology/ch4') initBookPagination(psychCh4Pages);
-        if (hash === '/psychology/ch5') initBookPagination(psychCh5Pages);
-        if (hash === '/psychology/ch6') initBookPagination(psychCh6Pages);
-        if (hash === '/psychology/ch7') initBookPagination(psychCh7Pages);
-        if (hash === '/psychology/ch8') initBookPagination(psychCh8Pages);
-        if (hash === '/psychology/ch9') initBookPagination(psychCh9Pages);
-        if (hash === '/psychology/ch10') initBookPagination(psychCh10Pages);
-        if (hash === '/psychology/ch11') initBookPagination(psychCh11Pages);
-        if (hash === '/psychology/ch12') initBookPagination(psychCh12Pages);
-        if (hash === '/psychology/ch13') initBookPagination(psychCh13Pages);
-        if (hash === '/psychology/ch14') initBookPagination(psychCh14Pages);
-        if (hash === '/psychology/ch15') initBookPagination(psychCh15Pages);
-        if (hash === '/psychology/ch16') initBookPagination(psychCh16Pages);
-        
-        if (hash === '/cognitive/ch1') initBookPagination(cognitiveCh1Pages);
-        if (hash === '/cognitive/ch2') initBookPagination(cognitiveCh2Pages);
-        if (hash === '/cognitive/ch3') initBookPagination(cognitiveCh3Pages);
-        if (hash === '/cognitive/ch4') initBookPagination(cognitiveCh4Pages);
-        if (hash === '/cognitive/ch5') initBookPagination(cognitiveCh5Pages);
-        if (hash === '/cognitive/ch6') initBookPagination(cognitiveCh6Pages);
-        if (hash === '/cognitive/ch7') initBookPagination(cognitiveCh7Pages);
-        if (hash === '/cognitive/ch8') initBookPagination(cognitiveCh8Pages);
-        if (hash === '/cognitive/ch9') initBookPagination(cognitiveCh9Pages);
-        if (hash === '/cognitive/ch10') initBookPagination(cognitiveCh10Pages);
-        if (hash === '/cognitive/ch11') initBookPagination(cognitiveCh11Pages);
-        if (hash === '/cognitive/ch12') initBookPagination(cognitiveCh12Pages);
-        if (hash === '/investing/notes1') initBookPagination(investingCh1Pages);
-        if (hash === '/investing/notes2') initBookPagination(investingCh2Pages);
-        if (hash === '/investing/notes3') initBookPagination(investingCh3Pages);
-        if (hash === '/investing/notes4') initBookPagination(investingCh4Pages);
-
+        if (hash === '/home') hydrateHomeDesk();
+        else hydrateArchiveIndex();
+        if (paginatedRoutes[hash]) initBookPagination(paginatedRoutes[hash]);
       } else {
         container.innerHTML = `
           <div class="page-shell">
             <h1>404</h1>
             <p class="lede">Page not found.</p>
-            <a class="button primary" href="#/home">Back to Preface</a>
+            <a class="button primary" href="#/home">Back to Home Desk</a>
           </div>
         `;
       }
     }
 
-    // Close mobile drawer on routing
     document.body.classList.remove('menu-open');
     const menuBtn = document.getElementById('menuBtn');
-    if (menuBtn) {
-      menuBtn.setAttribute('aria-expanded', 'false');
-    }
-    
-    // Initialize animations for the new route
+    if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+    window.scrollTo(0, 0);
     setTimeout(initScrollAnimations, 50);
   }
 
-  // Mobile hamburger drawer toggle
   const menuBtn = document.getElementById('menuBtn');
   if (menuBtn) {
     menuBtn.addEventListener('click', () => {
@@ -671,48 +694,10 @@ function initApp() {
     });
   }
 
-  // Search Filter functionality
-  const searchInput = document.getElementById('searchInput');
-  if (searchInput) {
-    searchInput.addEventListener('input', (e) => {
-      const query = e.target.value.toLowerCase().trim();
-      
-      // Filter main content cards
-      const cards = document.querySelectorAll('.card, .collection-card');
-      cards.forEach(card => {
-        const text = card.textContent.toLowerCase();
-        card.style.display = text.includes(query) ? '' : 'none';
-      });
+  document.querySelectorAll('[data-open-cmdk]').forEach((btn) => {
+    btn.addEventListener('click', () => openCommandPalette());
+  });
 
-      // Filter sidebar nav links
-      const navLinks = document.querySelectorAll('.nav-section .nav-link');
-      const detailsEls = document.querySelectorAll('details.nav-section');
-      
-      if (query === '') {
-        navLinks.forEach(link => link.style.display = '');
-        detailsEls.forEach(d => {
-            d.open = d.dataset.defaultOpen === 'true'; 
-        });
-        return;
-      }
-
-      // Hide all details initially, then open if children match
-      detailsEls.forEach(d => d.open = false);
-
-      navLinks.forEach(link => {
-        const text = link.textContent.toLowerCase();
-        if (text.includes(query)) {
-          link.style.display = '';
-          const parentDetails = link.closest('details');
-          if (parentDetails) parentDetails.open = true;
-        } else {
-          link.style.display = 'none';
-        }
-      });
-    });
-  }
-
-  // Lock library button click
   const lockBtn = document.getElementById('lockLibraryBtn');
   if (lockBtn) {
     lockBtn.addEventListener('click', () => {
@@ -721,15 +706,12 @@ function initApp() {
     });
   }
 
-  // Animated Eye Diagram Canvas (terracotta / teal theme)
   let cancelCanvasAnimation = null;
 
   function initEyeCanvas() {
     if (cancelCanvasAnimation) cancelCanvasAnimation();
-
     const canvas = document.getElementById('eyeCanvas');
     if (!canvas) return;
-
     const ctx = canvas.getContext('2d');
     let animationFrameId;
     let t = 0;
@@ -739,7 +721,7 @@ function initApp() {
       const rect = canvas.getBoundingClientRect();
       const width = Math.max(300, rect.width);
       canvas.width = width * dpr;
-      canvas.height = 180 * dpr; // Custom height for clean fit
+      canvas.height = 180 * dpr;
       canvas.style.height = '180px';
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     }
@@ -747,15 +729,14 @@ function initApp() {
     function draw() {
       const w = canvas.clientWidth || 300;
       const h = 180;
+      const dark = isDark();
       ctx.clearRect(0, 0, w, h);
 
-      // Draw background paper grid
-      ctx.fillStyle = 'rgba(253, 252, 248, 0.8)';
+      ctx.fillStyle = dark ? '#181614' : 'rgba(253, 252, 248, 0.92)';
       ctx.fillRect(0, 0, w, h);
-      ctx.strokeStyle = 'rgba(207, 198, 184, 0.2)';
+      ctx.strokeStyle = dark ? 'rgba(255, 255, 255, 0.06)' : 'rgba(180, 170, 154, 0.24)';
       ctx.lineWidth = 1;
 
-      // Grid lines
       for (let x = 0; x <= w; x += w / 8) {
         ctx.beginPath();
         ctx.moveTo(x, 0);
@@ -769,14 +750,13 @@ function initApp() {
         ctx.stroke();
       }
 
-      // Draw waves
       const period = w / 3.14;
       const bits = [0, 1, 1, 0, 1, 0, 0, 1, 1, 0, 1, 0, 1];
-      
-      for (let p = 0; p < 20; p++) {
-        const opacity = 0.05 + (p % 4) * 0.015;
-        ctx.strokeStyle = `rgba(184, 58, 34, ${opacity})`;
-        ctx.lineWidth = 1.2;
+
+      for (let p = 0; p < 18; p++) {
+        const opacity = (dark ? 0.08 : 0.06) + (p % 4) * 0.015;
+        ctx.strokeStyle = dark ? `rgba(235, 143, 103, ${opacity})` : `rgba(168, 60, 34, ${opacity})`;
+        ctx.lineWidth = 1.25;
         ctx.beginPath();
 
         const phase = (t * 0.4 + p * 12.3) % period;
@@ -814,16 +794,27 @@ function initApp() {
 
   function initBookPagination(pages) {
     let currentPage = 0;
+    const reader = document.querySelector('.book-reader');
     const contentDiv = document.getElementById('bookContent');
     const prevBtn = document.getElementById('prevPageBtn');
     const nextBtn = document.getElementById('nextPageBtn');
     const pageInput = document.getElementById('pageInput');
     const pageTotal = document.getElementById('pageTotal');
 
+    if (reader && !reader.querySelector('.read-progress-track')) {
+      const track = document.createElement('div');
+      track.className = 'read-progress-track';
+      track.innerHTML = '<div class="read-progress-fill"></div>';
+      reader.prepend(track);
+    }
+
     function renderPage() {
       if (!contentDiv) return;
       contentDiv.innerHTML = pages[currentPage];
-      
+
+      const fill = reader?.querySelector('.read-progress-fill');
+      if (fill) fill.style.width = `${((currentPage + 1) / pages.length) * 100}%`;
+
       if (pageInput) {
         pageInput.value = currentPage + 1;
         pageInput.max = pages.length;
@@ -831,15 +822,14 @@ function initApp() {
       if (pageTotal) {
         pageTotal.textContent = `/ ${pages.length}`;
       }
-      
+
       if (prevBtn) prevBtn.disabled = currentPage === 0;
       if (nextBtn) nextBtn.disabled = currentPage === pages.length - 1;
-      
-      // Initialize animations for the new page content
+
       setTimeout(() => {
         initScrollAnimations();
         if (window.mermaid) {
-          mermaid.run({ querySelector: '.mermaid' }).catch(err => console.error('Mermaid render error:', err));
+          mermaid.run({ querySelector: '.mermaid' }).catch((err) => console.error('Mermaid render error:', err));
         }
       }, 50);
     }
@@ -857,7 +847,7 @@ function initApp() {
           renderPage();
         }
       });
-      
+
       if (pageInput) {
         pageInput.addEventListener('change', (e) => {
           let val = parseInt(e.target.value, 10);
@@ -867,32 +857,22 @@ function initApp() {
           renderPage();
         });
       }
-      
+
       renderPage();
     }
   }
 
-  // Global Keyboard Pagination
   document.addEventListener('keydown', (e) => {
-    // Prevent triggering if user is typing in an input field
-    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') {
-      return;
-    }
-    
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
     if (e.key === 'ArrowLeft') {
       const prevBtn = document.getElementById('prevPageBtn');
-      if (prevBtn && !prevBtn.disabled) {
-        prevBtn.click();
-      }
+      if (prevBtn && !prevBtn.disabled) prevBtn.click();
     } else if (e.key === 'ArrowRight') {
       const nextBtn = document.getElementById('nextPageBtn');
-      if (nextBtn && !nextBtn.disabled) {
-        nextBtn.click();
-      }
+      if (nextBtn && !nextBtn.disabled) nextBtn.click();
     }
   });
 
-  // Start router
   window.addEventListener('hashchange', handleRouting);
   handleRouting();
 }

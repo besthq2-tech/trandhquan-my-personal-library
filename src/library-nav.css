@@ -1,0 +1,424 @@
+/* Shared Cross-Library Navigation & Command Palette (.pl-*)
+   Supports both :root[data-theme="dark"] and body.dark across all modules */
+
+:root {
+  --pl-bg: #fffefa;
+  --pl-surface: #f7f4ec;
+  --pl-ink: #1b1917;
+  --pl-soft: #645c54;
+  --pl-line: #dfd9cd;
+  --pl-accent: #a83c22;
+  --pl-tint: #f8e9e2;
+  --pl-shadow: 0 22px 60px -18px rgba(24, 20, 16, 0.25);
+}
+
+:root[data-theme='dark'],
+body.dark {
+  --pl-bg: #1c1a18;
+  --pl-surface: #262320;
+  --pl-ink: #f5efe6;
+  --pl-soft: #b9afa4;
+  --pl-line: #38332e;
+  --pl-accent: #eb8f67;
+  --pl-tint: #3b261e;
+  --pl-shadow: 0 26px 70px -16px rgba(0, 0, 0, 0.65);
+}
+
+.pl-header-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  margin-left: 6px;
+}
+
+.pl-header-tools button.pl-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: auto;
+  height: auto;
+  min-height: 32px;
+  padding: 6px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--pl-line);
+  background: var(--pl-bg);
+  color: var(--pl-ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 560;
+  line-height: 1.2;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.pl-header-tools button.pl-pill:hover,
+.pl-header-tools button.pl-pill[aria-expanded='true'] {
+  border-color: var(--pl-accent);
+  background: var(--pl-tint);
+  color: var(--pl-accent);
+}
+
+.pl-kbd {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 2px 5px;
+  border-radius: 4px;
+  border: 1px solid var(--pl-line);
+  background: var(--pl-surface);
+  color: var(--pl-soft);
+  line-height: 1.2;
+}
+
+.pl-switcher {
+  position: relative;
+}
+
+.pl-switcher-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  width: min(560px, 92vw);
+  background: var(--pl-bg);
+  color: var(--pl-ink);
+  border: 1px solid var(--pl-line);
+  border-radius: 14px;
+  box-shadow: var(--pl-shadow);
+  padding: 14px;
+  z-index: 100;
+  text-align: left;
+}
+
+.pl-switcher-menu[hidden] {
+  display: none !important;
+}
+
+.pl-menu-home {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: var(--pl-surface);
+  border: 1px solid var(--pl-line);
+  text-decoration: none;
+  color: var(--pl-ink);
+  margin-bottom: 12px;
+  transition: border-color 0.15s ease;
+}
+
+.pl-menu-home:hover {
+  border-color: var(--pl-accent);
+}
+
+.pl-menu-home strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 680;
+}
+
+.pl-menu-home small {
+  display: block;
+  font-size: 12px;
+  color: var(--pl-soft);
+  margin-top: 2px;
+}
+
+.pl-menu-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--pl-soft);
+  margin: 10px 4px 8px;
+}
+
+.pl-menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.pl-menu-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 9px 10px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  color: var(--pl-ink);
+  transition:
+    background 0.14s ease,
+    border-color 0.14s ease;
+}
+
+.pl-menu-item:hover {
+  background: var(--pl-surface);
+  border-color: var(--pl-line);
+}
+
+.pl-menu-item.is-current {
+  background: var(--pl-tint);
+  border-color: var(--pl-accent);
+}
+
+.pl-menu-item strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.pl-menu-item small {
+  display: block;
+  font-size: 11.5px;
+  color: var(--pl-soft);
+  margin-top: 2px;
+}
+
+.pl-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--dot, var(--pl-accent));
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.pl-menu-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pl-menu-chip {
+  font-size: 12px;
+  font-weight: 560;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--pl-line);
+  background: var(--pl-surface);
+  color: var(--pl-ink);
+  text-decoration: none;
+  transition:
+    border-color 0.14s ease,
+    color 0.14s ease;
+}
+
+.pl-menu-chip:hover {
+  border-color: var(--pl-accent);
+  color: var(--pl-accent);
+}
+
+/* Global Command Palette Dialog */
+dialog.pl-cmdk {
+  border: 0;
+  padding: 0;
+  margin: auto;
+  background: transparent;
+  width: min(640px, 94vw);
+  max-height: 82dvh;
+  overflow: visible;
+  color: var(--pl-ink);
+}
+
+dialog.pl-cmdk::backdrop {
+  background: rgba(15, 13, 11, 0.56);
+  backdrop-filter: blur(5px);
+}
+
+.pl-cmdk-box {
+  background: var(--pl-bg);
+  color: var(--pl-ink);
+  border: 1px solid var(--pl-line);
+  border-radius: 16px;
+  box-shadow: var(--pl-shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  max-height: 80dvh;
+}
+
+.pl-cmdk-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--pl-line);
+  color: var(--pl-soft);
+}
+
+.pl-cmdk-input {
+  flex: 1;
+  border: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  font-size: 15px !important;
+  color: var(--pl-ink) !important;
+  outline: none;
+  min-width: 0;
+}
+
+.pl-cmdk-input::placeholder {
+  color: var(--pl-soft);
+}
+
+.pl-cmdk-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  border: 0;
+  background: transparent;
+  color: var(--pl-soft);
+  cursor: pointer;
+}
+
+.pl-cmdk-close:hover {
+  background: var(--pl-surface);
+  color: var(--pl-ink);
+}
+
+.pl-cmdk-cats {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--pl-line);
+  background: var(--pl-surface);
+}
+
+.pl-cat {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--pl-line);
+  background: var(--pl-bg);
+  color: var(--pl-soft);
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+
+.pl-cat:hover {
+  color: var(--pl-ink);
+  border-color: var(--pl-ink);
+}
+
+.pl-cat[aria-selected='true'] {
+  background: var(--pl-accent);
+  border-color: var(--pl-accent);
+  color: #fff;
+}
+
+.pl-cmdk-list {
+  overflow-y: auto;
+  padding: 8px;
+  display: grid;
+  gap: 4px;
+  max-height: 440px;
+}
+
+.pl-cmdk-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--pl-ink);
+  border: 1px solid transparent;
+  transition:
+    background 0.12s ease,
+    border-color 0.12s ease;
+}
+
+.pl-cmdk-item:hover,
+.pl-cmdk-item.is-selected {
+  background: var(--pl-tint);
+  border-color: var(--pl-line);
+}
+
+.pl-cmdk-item .pl-dot {
+  margin-top: 0;
+}
+
+.pl-item-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.pl-item-main strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 640;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pl-item-main small {
+  display: block;
+  font-size: 12px;
+  color: var(--pl-soft);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pl-item-tag {
+  font-size: 11px;
+  font-weight: 650;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--pl-surface);
+  border: 1px solid var(--pl-line);
+  color: var(--pl-soft);
+  flex-shrink: 0;
+}
+
+.pl-cmdk-empty {
+  padding: 28px 18px;
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--pl-soft);
+}
+
+.pl-cmdk-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 9px 16px;
+  border-top: 1px solid var(--pl-line);
+  background: var(--pl-surface);
+  font-size: 11.5px;
+  color: var(--pl-soft);
+}
+
+@media (max-width: 680px) {
+  .pl-header-tools button.pl-pill span,
+  .pl-header-tools button.pl-pill .pl-kbd {
+    display: none;
+  }
+  .pl-header-tools button.pl-pill {
+    padding: 6px 8px;
+  }
+  .pl-menu-grid {
+    grid-template-columns: 1fr;
+  }
+  .pl-switcher-menu {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    top: 74px;
+    width: auto;
+  }
+}

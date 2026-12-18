@@ -111,6 +111,9 @@ footer {
 }
 header {
   border-bottom: 1px solid var(--line);
+  position: relative;
+  z-index: 20;
+  background: var(--paper);
 }
 .top {
   height: 74px;

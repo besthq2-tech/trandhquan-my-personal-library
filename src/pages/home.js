@@ -1,47 +1,43 @@
+import { COURSES, ARCHIVES, EXTERNAL_PROJECTS } from '../catalog.js'
+
+const mindArchives = ARCHIVES.filter((a) => a.group === 'minds')
+const psychArchives = ARCHIVES.filter((a) => a.group === 'psychology')
+
 export default `
 <section class="page active" id="page-home" data-route="/home" data-title="Preface">
   <div class="page-shell">
-    <div class="page-kicker" style="margin-top: 10px;">00 · preface</div>
-    <h1 style="margin-bottom: 24px;">Preface</h1>
-
-    <div style="display:flex;gap:12px;flex-wrap:wrap">
-      <a class="button" href="/storytelling/">Storytelling · Nghệ thuật kể chuyện ↗</a>
-      <a class="button" href="/accounting/">Accounting · Nguyên lý kế toán ↗</a>
-      <a class="button" href="/auditing/">Auditing · Nguyên lý kiểm toán ↗</a>
-      <a class="button" href="/business/">Business · Quản trị kinh doanh ↗</a>
-      <a class="button" href="/cognitive/">Cognitive Psychology · Chú ý và ý thức ↗</a>
-    </div>
-    <div class="about-grid" style="display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 28px; margin-bottom: 40px;">
-      <!-- Left Column: Preface & Philosophy -->
-      <div style="display: grid; gap: 20px;">
-        <div class="about-box" style="border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); padding: 28px; display: grid; gap: 16px;">
-          <h2 style="font-family: var(--font-ui); font-size: 20px; font-weight: 800; color: var(--ink); margin: 0; letter-spacing: -0.02em;">Preface</h2>
-          <p style="font-size: 15px; line-height: 1.8; color: var(--soft); margin: 0;">
-            Hello! I’m <strong style="color: var(--ink);">Quan</strong>, an analog designer based in Ho Chi Minh City. Since 2019, my day-to-day work has revolved around high-speed Die-to-Die communication and custom IC designs.
-          </p>
-          <p style="font-size: 15px; line-height: 1.8; color: var(--soft); margin: 0;">
-            This library acts as my digital bookshelf and personal notebook collection. It holds everything my mind creates — ranging from deep technical reads on circuit design, collections of academic papers, to personal insights on finance, market analysis, and wealth accumulation models.
-          </p>
+    <div class="desk-hero">
+      <div>
+        <div class="desk-kicker">CURATED KNOWLEDGE DESK · HCMC</div>
+        <h1>A library of <em>everything</em> my mind creates.</h1>
+        <p class="desk-lead">
+          Six interactive university-grade courses, investor inner monologues, cognitive psychology experiments, and analog circuit notes — organized for fast intuition and instant recall.
+        </p>
+        <div class="desk-actions">
+          <button type="button" class="desk-search-bar" data-open-cmdk>
+            <span>Tìm nhanh khóa học, Buffett, DCDS, NPV, Stroop…</span>
+            <kbd class="pl-kbd">⌘K</kbd>
+          </button>
+          <span id="resumeSlot"></span>
         </div>
-
-        <div class="about-box" style="border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); padding: 28px; display: grid; gap: 16px;">
-          <h2 style="font-family: var(--font-ui); font-size: 20px; font-weight: 800; color: var(--ink); margin: 0; letter-spacing: -0.02em;">Why does this library exist?</h2>
-          <p style="font-size: 15px; line-height: 1.8; color: var(--soft); margin: 0;">
-            Our brains are excellent for processing information but terrible at storing it. Over the years, I've compiled textbooks, papers, and personal summaries to prevent knowledge decay.
-          </p>
-          <p style="font-size: 15px; line-height: 1.8; color: var(--soft); margin: 0; border-left: 3px solid var(--accent); padding-left: 16px; font-style: italic;">
-            "A library of everything my mind create" — this is my commitment to writing down structured, visualized insights that bridge complex technical designs and financial intuition.
-          </p>
-          <p style="font-size: 15px; line-height: 1.8; color: var(--soft); margin: 0;">
-            This web app acts as my central repository, pulling together resources from my other notebooks, making them easily searchable and shareable.
-          </p>
+        <div class="desk-stats">
+          <div class="desk-stat">
+            <strong>163</strong>
+            <span>Bài tương tác · 6 khóa</span>
+          </div>
+          <div class="desk-stat">
+            <strong>36</strong>
+            <span>Hồ sơ độc thoại đầu tư</span>
+          </div>
+          <div class="desk-stat">
+            <strong>31</strong>
+            <span>Chương lưu trữ chuyên khảo</span>
+          </div>
         </div>
       </div>
 
-      <!-- Right Column: Canvas, Profile & Contact -->
-      <div style="display: grid; gap: 14px; align-content: start;">
-        <!-- Animated Eye Panel -->
-        <div class="eye-panel" style="margin-bottom: 8px;">
+      <div class="desk-telemetry">
+        <div class="eye-panel">
           <div class="terminal-bar">
             <div class="dot"></div>
             <span>rx_data_eye_diagram.log</span>
@@ -62,93 +58,133 @@ export default `
             </div>
           </div>
         </div>
-
-        <!-- Profile Photo -->
-        <div class="about-box" style="border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); padding: 8px; justify-self: start; max-width: 200px; display: grid; justify-items: center;">
-          <img src="/avatar.png" alt="Tran Duc Hong Quan" style="display: block; width: 100%; height: auto; border-radius: calc(var(--radius) - 4px);" />
-        </div>
-
-        <div class="about-box" style="border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); padding: 24px; display: grid; gap: 16px; max-width: 360px; justify-self: start;">
-          <div class="mini-label" style="font-family: var(--font-mono); font-size: 9px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0;">Contact</div>
-          <p style="font-size: 14px; color: var(--soft); margin: 0; line-height: 1.6;">If something here was useful, or wrong, or both — I'd genuinely like to know.</p>
-          
-          <div style="display: grid; gap: 10px;">
-            <a href="mailto:trandhquan@gmail.com" style="display: flex; align-items: center; gap: 12px; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; background: var(--paper-2); transition: border-color .15s ease; color: var(--ink); text-decoration: none;" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--line)'">
-              <span style="font-size: 20px; opacity: .8; color: var(--accent);">✉</span>
-              <div>
-                <div style="font-size: 9px; font-family: var(--font-mono); color: var(--muted); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 2px;">Email</div>
-                <div style="font-size: 14px; color: var(--cyan); font-weight: 600;">trandhquan@gmail.com</div>
-              </div>
-            </a>
-            
-            <a href="https://www.linkedin.com/in/h%E1%BB%93ng-qu%C3%A2n-6a0962196" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 12px; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; background: var(--paper-2); transition: border-color .15s ease; color: var(--ink); text-decoration: none;" onmouseover="this.style.borderColor='var(--cyan)'" onmouseout="this.style.borderColor='var(--line)'">
-              <span style="font-size: 20px; opacity: .8; color: var(--cyan);">in</span>
-              <div>
-                <div style="font-size: 9px; font-family: var(--font-mono); color: var(--muted); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 2px;">LinkedIn</div>
-                <div style="font-size: 14px; color: var(--cyan); font-weight: 600;">LinkedIn Profile</div>
-              </div>
-            </a>
-          </div>
-        </div>
       </div>
     </div>
 
-    <!-- ─── OTHER NOTEBOOKS & BLOGS ─── -->
-    <section class="section" style="margin-top: 40px;">
-      <div class="section-head">
-        <div>
-          <div class="mini-label">My Projects</div>
-          <h2 class="section-title">Other Notebooks.</h2>
-          <p class="section-desc">Explore my specialized notebooks and active blogs across different domains.</p>
-        </div>
-      </div>
-      <div class="collection-grid">
-        <a class="collection-card" href="/investing/">
-          <span style="color: #F59E0B;">Investments</span>
-          <h3>Bodie's Investments</h3>
-          <p>Portfolio theory, asset pricing, derivative markets, and applied portfolio management strategies based on the classic textbook.</p>
-        </a>
+    <div class="desk-filters" role="group" aria-label="Lọc nhanh theo mảng nội dung">
+      <button type="button" class="desk-filter-btn" data-home-filter="all" aria-pressed="true">Tất cả thư viện</button>
+      <button type="button" class="desk-filter-btn" data-home-filter="courses" aria-pressed="false">6 Khóa học tương tác</button>
+      <button type="button" class="desk-filter-btn" data-home-filter="minds" aria-pressed="false">Độc thoại đầu tư</button>
+      <button type="button" class="desk-filter-btn" data-home-filter="psychology" aria-pressed="false">Tâm lý học &amp; Ghi chú</button>
+      <button type="button" class="desk-filter-btn" data-home-filter="external" aria-pressed="false">Tác giả &amp; Dự án ngoài</button>
+    </div>
 
-        <a class="collection-card" href="https://trandhquan-my-personal-vlsi-design-notebook.vercel.app/" target="_blank" rel="noopener">
-          <span style="color: var(--accent);">VLSI</span>
-          <h3>VLSI Design Notebook</h3>
-          <p>An intuitive realization of design insights, circuit drawings, and transient simulations of high-speed SerDes blocks (equalizers, oscillators, CDRs).</p>
-        </a>
-        <a class="collection-card" href="https://github.com/besthq2-tech/Quan-Tran-public-finance-research" target="_blank" rel="noopener">
-          <span style="color: var(--cyan);">Finance</span>
-          <h3>Personal Finance Research</h3>
-          <p>Public financial research, ETF fund analyses, long-term asset models, and wealth accumulation tracking notebooks.</p>
-        </a>
-        <a class="collection-card" href="https://github.com/besthq2-tech/Qu-n-Tr-n-public-financial-data" target="_blank" rel="noopener">
-          <span style="color: var(--green);">Data</span>
-          <h3>Public Financial Data</h3>
-          <p>28 interactive chapters on risk, valuation, derivatives, and portfolio management.</p>
-        </a>
+    <section class="desk-section" data-home-section="courses">
+      <div class="desk-section-head">
+        <div>
+          <div class="mini-label">01 · Interactive Curriculum</div>
+          <h2>Six Interactive Courses.</h2>
+        </div>
+        <p>Tiến độ học tập được lưu tự động trên trình duyệt và đồng bộ trực tiếp vào từng thẻ.</p>
+      </div>
+      <div class="course-grid">
+        ${COURSES.map(
+          (c) => `
+          <a class="course-card" href="${c.href}" style="--card-accent:${c.accent}">
+            <div class="course-card-top">
+              <span class="course-idx">${c.index}</span>
+              <span class="course-badge">${c.badge}</span>
+            </div>
+            <h3>${c.viTitle}</h3>
+            <div class="course-en">${c.title}</div>
+            <p class="course-summary">${c.summary}</p>
+            <div class="course-foot" data-progress-course="${c.id}">
+              <div class="course-foot-meta">
+                <span>${c.stats}</span>
+                <strong data-progress-label>0 / ${c.totalItems}</strong>
+              </div>
+              <div class="course-progress-bar"><b data-progress-fill></b></div>
+            </div>
+          </a>`,
+        ).join('')}
       </div>
     </section>
 
-    <!-- ─── RECENT ACQUISITIONS ─── -->
-    <section class="section" style="margin-top: 56px;">
-      <div class="section-head">
+    <section class="desk-section" data-home-section="minds">
+      <div class="desk-section-head">
         <div>
-          <div class="mini-label">Catalog</div>
-          <h2 class="section-title">Recent Books & Papers.</h2>
-          <p class="section-desc">Key literature, notes, and references I'm currently studying or revisiting.</p>
+          <div class="mini-label">02 · Decision Simulation</div>
+          <h2>Inner Monologues.</h2>
+        </div>
+        <p>Tái dựng diễn biến tâm lý, kỳ vọng và kỷ luật phân bổ vốn qua những quyết định mang tính lịch sử.</p>
+      </div>
+      <div class="monologue-grid">
+        ${mindArchives
+          .map(
+            (a) => `
+          <a class="desk-card" href="${a.href}">
+            <div class="desk-card-meta"><b>ARCHIVE · ${a.count} CHƯƠNG</b><span>${a.id.toUpperCase()}</span></div>
+            <h3>${a.title}</h3>
+            <p>${a.subtitle}</p>
+            <div class="desk-tags">${a.tags.map((t) => `<span>${t}</span>`).join('')}</div>
+          </a>`,
+          )
+          .join('')}
+      </div>
+    </section>
+
+    <section class="desk-section" data-home-section="psychology">
+      <div class="desk-section-head">
+        <div>
+          <div class="mini-label">03 · Mind &amp; Reference Notes</div>
+          <h2>Psychology &amp; Study Archives.</h2>
+        </div>
+        <p>Các chuyên khảo lưu trữ về tâm lý học phát triển, khoa học nhận thức và sổ tay tài chính gốc.</p>
+      </div>
+      <div class="archive-strip">
+        ${psychArchives
+          .map(
+            (a) => `
+          <a class="desk-card" href="${a.href}">
+            <div class="desk-card-meta"><b>NOTEBOOK · ${a.count} CHƯƠNG</b><span>READER</span></div>
+            <h3>${a.title}</h3>
+            <p>${a.subtitle}</p>
+            <div class="desk-tags">${a.tags.map((t) => `<span>${t}</span>`).join('')}</div>
+          </a>`,
+          )
+          .join('')}
+      </div>
+    </section>
+
+    <section class="author-footer" data-home-section="external">
+      <div class="author-card">
+        <div class="author-bio">
+          <img src="/avatar.png" alt="Tran Duc Hong Quan" />
+          <div>
+            <div class="mini-label" style="margin-bottom:4px">About the Author</div>
+            <h3>Tran Duc Hong Quan</h3>
+            <p>Analog / High-Speed Die-to-Die IC Designer · HCMC (since 2019)</p>
+          </div>
+        </div>
+        <p class="author-quote">
+          “Our brains are excellent for processing information, terrible at storing it. Writing visual, structured intuition prevents knowledge decay across circuit design and capital allocation.”
+        </p>
+        <div class="contact-row">
+          <a class="contact-pill" href="mailto:trandhquan@gmail.com">✉ trandhquan@gmail.com</a>
+          <a class="contact-pill" href="https://www.linkedin.com/in/h%E1%BB%93ng-qu%C3%A2n-6a0962196" target="_blank" rel="noopener">in LinkedIn Profile ↗</a>
         </div>
       </div>
-      <div class="grid two">
-        <div class="card note-card" style="cursor: default;">
-          <div class="card-meta"><b>BOOK</b><span>Microelectronics</span></div>
-          <h3>Design of Analog CMOS Integrated Circuits</h3>
-          <p>By Behzad Razavi. My primary reference for small-signal analysis, single-stage amp modeling, and operational transconductance amplifiers.</p>
-          <div class="tag-row"><span>analog</span> <span>cmos</span> <span>design</span></div>
-        </div>
 
-        <div class="card note-card" style="cursor: default;">
-          <div class="card-meta"><b>BOOK</b><span>High-Speed SerDes</span></div>
-          <h3>Design of Integrated Circuits for Optical Communications</h3>
-          <p>By Behzad Razavi. Study notes on transimpedance amplifiers, limiting amplifiers, clock and data recovery circuits.</p>
-          <div class="tag-row"><span>optical</span> <span>tia</span> <span>cdr</span></div>
+      <div class="shelf-stack">
+        ${EXTERNAL_PROJECTS.map(
+          (p) => `
+          <a class="ext-card" href="${p.href}" target="_blank" rel="noopener">
+            <div>
+              <strong>${p.title} ↗</strong>
+              <p>${p.description}</p>
+            </div>
+            <span class="ext-tag">${p.tag}</span>
+          </a>`,
+        ).join('')}
+        <div class="shelf-books">
+          <div class="shelf-book">
+            <small>Microelectronics · Razavi</small>
+            <strong>Design of Analog CMOS Integrated Circuits</strong>
+          </div>
+          <div class="shelf-book">
+            <small>High-Speed SerDes · Razavi</small>
+            <strong>Design of Integrated Circuits for Optical Communications</strong>
+          </div>
         </div>
       </div>
     </section>

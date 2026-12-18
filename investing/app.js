@@ -2,6 +2,8 @@ import '@fontsource-variable/inter'
 import '@fontsource-variable/lora'
 import '@fontsource-variable/lora/wght-italic.css'
 import './style.css'
+import '../src/library-nav.css'
+import { mountLibraryNav } from '../src/library-nav.js'
 import {
   createIcons,
   BookOpen,
@@ -238,5 +240,6 @@ function render() {
   if (chapter) lesson(chapter)
   else home(/^#part[1-7]$/.test(location.hash) ? Number(location.hash.slice(-1)) - 1 : 0)
 }
+mountLibraryNav({ current: 'investing', headerSlot: document.querySelector('header .top') })
 window.addEventListener('hashchange', render)
 render()

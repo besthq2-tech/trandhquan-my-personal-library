@@ -2,6 +2,8 @@ import '@fontsource-variable/inter'
 import '@fontsource-variable/lora'
 import '@fontsource-variable/lora/wght-italic.css'
 import '../cognitive/style.css'
+import './library-nav.css'
+import { mountLibraryNav } from './library-nav.js'
 import {
   createIcons,
   BookOpen,
@@ -186,6 +188,10 @@ export function mountChapter({
       e.preventDefault()
       window.scrollTo(0, $('.intro').getBoundingClientRect().bottom + window.scrollY)
     }
+  })
+  mountLibraryNav({
+    current: key === 'attention' ? 'cognitive' : 'storytelling',
+    headerSlot: document.querySelector('header .bar'),
   })
   window.addEventListener('hashchange', () => render(true))
   render(Boolean(location.hash))

@@ -1,86 +1,100 @@
-
 const cognitiveIndexHTML = `
-<div class="page-shell">
-  <header class="section-header">
-    <div class="eyebrow" style="color: #4ECDC4;">COURSE SYLLABUS</div>
-    <h1 style="font-size: 3rem; margin-bottom: 0.5rem;">Cognitive Psychology</h1>
-    <p class="lede" style="max-width: 600px;">Explore the inner workings of the human mind. Understand how we perceive, remember, think, and make decisions through the lens of Cognitive Psychology.</p>
-  </header>
-  <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; margin-top: 3rem;">
-    
-    <a href="#/cognitive/ch1" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🧠</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #FF6B6B;">CH1: Introduction to Cognitive Psychology</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">The foundations of cognition and how we study the mind.</p>
-    </a>
-    
-    <a href="#/cognitive/ch2" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🧬</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #A8E6CF;">CH2: Cognitive Neuroscience</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Anatomy and mechanisms of the brain.</p>
-    </a>
-    
-    <a href="#/cognitive/ch3" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">👁️</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #FFD3B6;">CH3: Visual Perception</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">From sensation to representation and making sense of what we see.</p>
-    </a>
-    
-    <a href="#/cognitive/ch4" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🎯</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #FF8B94;">CH4: Attention and Consciousness</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Attending to signals, search, and automatic vs. controlled processes.</p>
-    </a>
-    
-    <a href="#/cognitive/ch5" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">💾</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #A8D8EA;">CH5: Memory: Models and Research Methods</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Tasks, traditional models, and working memory.</p>
-    </a>
-    
-    <a href="#/cognitive/ch6" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">⚙️</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #FCBAD3;">CH6: Memory Processes</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Encoding, retrieval, and the constructive nature of memory.</p>
-    </a>
-    
-    <a href="#/cognitive/ch7" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🗺️</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #00B8A9;">CH7: The Landscape of Memory</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Mental images, maps, and propositions.</p>
-    </a>
-    
-    <a href="#/cognitive/ch8" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🗂️</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #F6416C;">CH8: Organization of Knowledge in the Mind</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Declarative vs. procedural knowledge, concepts, and categories.</p>
-    </a>
-    
-    <a href="#/cognitive/ch9" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">💬</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #3B82F6;">CH9: Language</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Comprehension, reading, and deciphering text.</p>
-    </a>
-    
-    <a href="#/cognitive/ch10" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🌍</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #F59E0B;">CH10: Language in Context</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Language and thought, bilingualism, and social context.</p>
-    </a>
-    
-    <a href="#/cognitive/ch11" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">💡</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #10B981;">CH11: Problem Solving and Creativity</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">The problem-solving cycle, obstacles, aids, and expertise.</p>
-    </a>
-    
-    <a href="#/cognitive/ch12" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">⚖️</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #8B5CF6;">CH12: Decision Making and Reasoning</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Heuristics, biases, deductive, and inductive reasoning.</p>
-    </a>
-    
+<section class="page active" id="page-cognitive" data-route="/cognitive" data-title="Cognitive Psychology">
+  <div class="page-shell">
+    <header class="archive-head">
+      <div class="mini-label">03 · Academic Archive</div>
+      <h1>Cognitive Psychology</h1>
+      <p>Explore how the human mind perceives signals, filters attention, encodes memory, processes language, and makes decisions under uncertainty.</p>
+    </header>
+
+    <div class="archive-lab-banner">
+      <div>
+        <strong>Phiên bản tương tác · Chú ý &amp; Ý thức (/cognitive/)</strong>
+        <span>Tự thử 4 thí nghiệm đo mili-giây: Stroop, Visual Search, Signal Detection và Change Blindness.</span>
+      </div>
+      <a class="button primary" href="/cognitive/">Mở phòng thí nghiệm ↗</a>
+    </div>
+
+    <div class="archive-toolbar">
+      <input type="search" class="archive-search" data-archive-filter placeholder="Tìm chương (Attention, Memory, Language, Decision)…" aria-label="Lọc chương Tâm lý học nhận thức" />
+      <span class="archive-count">12 / 12 chương</span>
+    </div>
+
+    <div class="archive-grid">
+      <a href="#/cognitive/ch1" class="archive-card">
+        <div class="archive-card-meta"><b>CH 01</b><span>Foundations</span></div>
+        <h3>Introduction to Cognitive Psychology</h3>
+        <p>Historical roots from behaviorism to the cognitive revolution and experimental methods.</p>
+      </a>
+
+      <a href="#/cognitive/ch2" class="archive-card">
+        <div class="archive-card-meta"><b>CH 02</b><span>Neurobiology</span></div>
+        <h3>Cognitive Neuroscience</h3>
+        <p>Neuronal signaling, cortical localization, and functional brain imaging.</p>
+      </a>
+
+      <a href="#/cognitive/ch3" class="archive-card">
+        <div class="archive-card-meta"><b>CH 03</b><span>Perception</span></div>
+        <h3>Visual Perception</h3>
+        <p>From retinal transduction to Gestalt grouping and top-down object recognition.</p>
+      </a>
+
+      <a href="#/cognitive/ch4" class="archive-card">
+        <div class="archive-card-meta"><b>CH 04</b><span>Interactive Lab Available</span></div>
+        <h3>Attention and Consciousness</h3>
+        <p>Selective filters, visual search slopes, and automatic versus controlled processing.</p>
+      </a>
+
+      <a href="#/cognitive/ch5" class="archive-card">
+        <div class="archive-card-meta"><b>CH 05</b><span>Memory</span></div>
+        <h3>Memory: Models &amp; Research Methods</h3>
+        <p>Atkinson–Shiffrin modal model, working memory components, and laboratory paradigms.</p>
+      </a>
+
+      <a href="#/cognitive/ch6" class="archive-card">
+        <div class="archive-card-meta"><b>CH 06</b><span>Memory</span></div>
+        <h3>Memory Processes</h3>
+        <p>Levels of processing, encoding specificity, retrieval cues, and memory reconstruction.</p>
+      </a>
+
+      <a href="#/cognitive/ch7" class="archive-card">
+        <div class="archive-card-meta"><b>CH 07</b><span>Representation</span></div>
+        <h3>The Landscape of Memory</h3>
+        <p>Mental imagery, cognitive maps, schemas, and propositional networks.</p>
+      </a>
+
+      <a href="#/cognitive/ch8" class="archive-card">
+        <div class="archive-card-meta"><b>CH 08</b><span>Knowledge</span></div>
+        <h3>Organization of Knowledge</h3>
+        <p>Declarative versus procedural memory, prototypes, exemplars, and semantic categories.</p>
+      </a>
+
+      <a href="#/cognitive/ch9" class="archive-card">
+        <div class="archive-card-meta"><b>CH 09</b><span>Language</span></div>
+        <h3>Language</h3>
+        <p>Phonemes, lexical access, syntactic parsing, and discourse comprehension.</p>
+      </a>
+
+      <a href="#/cognitive/ch10" class="archive-card">
+        <div class="archive-card-meta"><b>CH 10</b><span>Language</span></div>
+        <h3>Language in Context</h3>
+        <p>Pragmatics, bilingual executive control, and linguistic relativity.</p>
+      </a>
+
+      <a href="#/cognitive/ch11" class="archive-card">
+        <div class="archive-card-meta"><b>CH 11</b><span>Cognition</span></div>
+        <h3>Problem Solving &amp; Creativity</h3>
+        <p>Means–ends analysis, functional fixedness, incubation, and expert mental models.</p>
+      </a>
+
+      <a href="#/cognitive/ch12" class="archive-card">
+        <div class="archive-card-meta"><b>CH 12</b><span>Judgment</span></div>
+        <h3>Decision Making &amp; Reasoning</h3>
+        <p>Heuristics, framing biases, deductive logic, and Bayesian intuition.</p>
+      </a>
+    </div>
+    <div class="empty archive-empty" hidden>Không tìm thấy chương phù hợp.</div>
   </div>
-</div>
+</section>
 `;
 export default cognitiveIndexHTML;

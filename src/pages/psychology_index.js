@@ -1,104 +1,110 @@
-
 const psychIndexHTML = `
-<div class="page-shell">
-  <header class="section-header">
-    <div class="eyebrow" style="color: #4ECDC4;">COURSE SYLLABUS</div>
-    <h1 style="font-size: 3rem; margin-bottom: 0.5rem;">Developmental Psychology</h1>
-    <p class="lede" style="max-width: 600px;">A journey through the human lifespan, from infancy to late adulthood. Understand the cognitive, physical, and socioemotional changes that shape who we are.</p>
-  </header>
-  <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; margin-top: 3rem;">
-    
-    <a href="#/psychology/ch1" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🌱</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #FF6B6B;">CH1: Human Development</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">The foundation of how we grow and change.</p>
-    </a>
-    
-    <a href="#/psychology/ch3" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🏃‍♂️</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #A8E6CF;">CH3: Physical, Perceptual, Motor</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">How babies learn to move and perceive.</p>
-    </a>
-    
-    <a href="#/psychology/ch4" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🧩</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #FFD3B6;">CH4: Cognitive - Early Childhood</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">The explosive growth of the infant mind.</p>
-    </a>
-    
-    <a href="#/psychology/ch5" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">💞</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #FF8B94;">CH5: Socioemotional - Infancy</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Attachment and the first bonds of love.</p>
-    </a>
-    
-    <a href="#/psychology/ch6" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🎒</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #A8D8EA;">CH6: Cognitive & Physical Childhood</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Growing up and going to school.</p>
-    </a>
-    
-    <a href="#/psychology/ch7" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🤝</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #FCBAD3;">CH7: Socioemotional Childhood</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Friendships, self-esteem, and peer groups.</p>
-    </a>
-    
-    <a href="#/psychology/ch8" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🧠</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #00B8A9;">CH8: Cognitive Adolescence</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Abstract thinking and the teenage brain.</p>
-    </a>
-    
-    <a href="#/psychology/ch9" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🎭</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #F6416C;">CH9: Socioemotional Adolescence</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Identity crisis and independence.</p>
-    </a>
-    
-    <a href="#/psychology/ch10" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🎓</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #3B82F6;">CH10: Cognitive - Young Adulthood</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Postformal thought and peak performance.</p>
-    </a>
-    
-    <a href="#/psychology/ch11" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">💼</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #F59E0B;">CH11: Middle Adulthood</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Generativity vs. Stagnation.</p>
-    </a>
-    
-    <a href="#/psychology/ch12" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🏖️</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #10B981;">CH12: Work, Leisure, & Retirement</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Redefining identity outside the workplace.</p>
-    </a>
-    
-    <a href="#/psychology/ch13" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">⚖️</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #8B5CF6;">CH13: Biosychosocial Middle Adulthood</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">The intersection of biology, psychology, and society.</p>
-    </a>
-    
-    <a href="#/psychology/ch14" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🦉</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #EC4899;">CH14: Cognitive Later In Life</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Wisdom vs. cognitive decline.</p>
-    </a>
-    
-    <a href="#/psychology/ch15" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">👵</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #14B8A6;">CH15: Social Aspects of Later Life</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">Integrity, looking back, and staying connected.</p>
-    </a>
-    
-    <a href="#/psychology/ch16" class="collection-card" style="background: linear-gradient(145deg, var(--bg-card), var(--bg-base)); color: var(--text-1); border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--line-2); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-      <span style="font-size: 2rem;">🕊️</span>
-      <h3 style="margin:0; font-size:1.1rem; color: #64748B;">CH16: Dying and Bereavement</h3>
-      <p style="margin:0; font-size:0.9rem; color:var(--text-2);">The final stage of the lifespan.</p>
-    </a>
-    
+<section class="page active" id="page-psychology" data-route="/psychology" data-title="Developmental Psychology">
+  <div class="page-shell">
+    <header class="archive-head">
+      <div class="mini-label">02 · Academic Archive</div>
+      <h1>Developmental Psychology</h1>
+      <p>A journey through the human lifespan, from infancy to late adulthood — cognitive, physical, and socioemotional transformation across every stage.</p>
+    </header>
+
+    <div class="archive-toolbar">
+      <input type="search" class="archive-search" data-archive-filter placeholder="Tìm chương (Infancy, Adolescence, Memory, Retirement)…" aria-label="Lọc chương Tâm lý học phát triển" />
+      <span class="archive-count">15 / 15 chương</span>
+    </div>
+
+    <div class="archive-grid">
+      <a href="#/psychology/ch1" class="archive-card">
+        <div class="archive-card-meta"><b>CH 01</b><span>Foundations</span></div>
+        <h3>Human Development</h3>
+        <p>The foundation of how we grow, research designs, and core developmental debates.</p>
+      </a>
+
+      <a href="#/psychology/ch3" class="archive-card">
+        <div class="archive-card-meta"><b>CH 03</b><span>Infancy</span></div>
+        <h3>Physical, Perceptual, Motor</h3>
+        <p>How infants wire sensory pathways, reflexes, and coordinated motor skills.</p>
+      </a>
+
+      <a href="#/psychology/ch4" class="archive-card">
+        <div class="archive-card-meta"><b>CH 04</b><span>Early Childhood</span></div>
+        <h3>Cognitive · Early Childhood</h3>
+        <p>Sensorimotor to preoperational thought, language bursts, and executive scaffolding.</p>
+      </a>
+
+      <a href="#/psychology/ch5" class="archive-card">
+        <div class="archive-card-meta"><b>CH 05</b><span>Infancy</span></div>
+        <h3>Socioemotional · Infancy</h3>
+        <p>Temperament, attachment theory, and the first social bonds of trust.</p>
+      </a>
+
+      <a href="#/psychology/ch6" class="archive-card">
+        <div class="archive-card-meta"><b>CH 06</b><span>Middle Childhood</span></div>
+        <h3>Cognitive &amp; Physical Childhood</h3>
+        <p>Concrete operational reasoning, working memory gains, and school-age learning.</p>
+      </a>
+
+      <a href="#/psychology/ch7" class="archive-card">
+        <div class="archive-card-meta"><b>CH 07</b><span>Middle Childhood</span></div>
+        <h3>Socioemotional Childhood</h3>
+        <p>Friendships, self-concept, emotional regulation, and peer ecosystems.</p>
+      </a>
+
+      <a href="#/psychology/ch8" class="archive-card">
+        <div class="archive-card-meta"><b>CH 08</b><span>Adolescence</span></div>
+        <h3>Cognitive Adolescence</h3>
+        <p>Abstract reasoning, prefrontal maturation, and risk–reward sensitivity.</p>
+      </a>
+
+      <a href="#/psychology/ch9" class="archive-card">
+        <div class="archive-card-meta"><b>CH 09</b><span>Adolescence</span></div>
+        <h3>Socioemotional Adolescence</h3>
+        <p>Identity formation, autonomy, and social belonging.</p>
+      </a>
+
+      <a href="#/psychology/ch10" class="archive-card">
+        <div class="archive-card-meta"><b>CH 10</b><span>Young Adulthood</span></div>
+        <h3>Cognitive · Young Adulthood</h3>
+        <p>Postformal thought, integrative judgment, and peak cognitive agility.</p>
+      </a>
+
+      <a href="#/psychology/ch11" class="archive-card">
+        <div class="archive-card-meta"><b>CH 11</b><span>Middle Adulthood</span></div>
+        <h3>Middle Adulthood</h3>
+        <p>Generativity versus stagnation, expertise, and shifting social roles.</p>
+      </a>
+
+      <a href="#/psychology/ch12" class="archive-card">
+        <div class="archive-card-meta"><b>CH 12</b><span>Midlife Transitions</span></div>
+        <h3>Work, Leisure &amp; Retirement</h3>
+        <p>Career plateaus, meaning outside work, and planning life transitions.</p>
+      </a>
+
+      <a href="#/psychology/ch13" class="archive-card">
+        <div class="archive-card-meta"><b>CH 13</b><span>Middle Adulthood</span></div>
+        <h3>Biopsychosocial Middle Adulthood</h3>
+        <p>The intersection of biological aging, coping resilience, and social clocks.</p>
+      </a>
+
+      <a href="#/psychology/ch14" class="archive-card">
+        <div class="archive-card-meta"><b>CH 14</b><span>Late Adulthood</span></div>
+        <h3>Cognitive Later in Life</h3>
+        <p>Fluid versus crystallized intelligence, wisdom, and neuroplasticity.</p>
+      </a>
+
+      <a href="#/psychology/ch15" class="archive-card">
+        <div class="archive-card-meta"><b>CH 15</b><span>Late Adulthood</span></div>
+        <h3>Social Aspects of Later Life</h3>
+        <p>Ego integrity, socioemotional selectivity, and staying connected.</p>
+      </a>
+
+      <a href="#/psychology/ch16" class="archive-card">
+        <div class="archive-card-meta"><b>CH 16</b><span>End of Lifespan</span></div>
+        <h3>Dying and Bereavement</h3>
+        <p>Loss, grief adaptation, and closure at the final stage of the lifespan.</p>
+      </a>
+    </div>
+    <div class="empty archive-empty" hidden>Không tìm thấy chương phù hợp.</div>
   </div>
-</div>
+</section>
 `;
 export default psychIndexHTML;

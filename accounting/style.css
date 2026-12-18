@@ -140,10 +140,12 @@ small,
 }
 header {
   border-bottom: 1px solid var(--line);
-  background: var(--paper);
+  background: color-mix(in srgb, var(--paper) 90%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   position: sticky;
   top: 0;
-  z-index: 5;
+  z-index: 20;
 }
 header .line {
   height: 73px;
@@ -165,6 +167,9 @@ header .line {
 .crumb {
   color: var(--soft);
   font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 #theme {
   margin-left: auto;

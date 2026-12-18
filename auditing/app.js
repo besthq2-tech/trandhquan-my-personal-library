@@ -2,6 +2,8 @@ import '@fontsource-variable/inter'
 import '@fontsource-variable/lora'
 import '@fontsource-variable/lora/wght-italic.css'
 import './style.css'
+import '../src/library-nav.css'
+import { mountLibraryNav } from '../src/library-nav.js'
 import {
   createIcons,
   Sun,
@@ -240,5 +242,6 @@ function render() {
   icons()
   window.scrollTo(0, 0)
 }
+mountLibraryNav({ current: 'auditing', headerSlot: document.querySelector('header .line') })
 window.addEventListener('hashchange', render)
 render()
