@@ -1,0 +1,99 @@
+Tập đoàn và công việc của người khác|Group audits & using others|ISA 600 sửa đổi · ISA 610 · ISA 620
+Công ty con mới mua có hệ thống khác và lãi bất thường. Để đánh giá bằng chứng cho báo cáo hợp nhất, nhóm tập đoàn cần gì?
+Ý kiến riêng không sửa đổi|Báo cáo riêng áp dụng trọng yếu khác và chưa xét bút toán hợp nhất.
+Số lượng nhân viên|Công ty con chỉ có 12 người.
+Hồ sơ rủi ro và thử nghiệm|Kiểm toán viên đơn vị thành viên chưa thử doanh thu nội bộ cuối năm theo chỉ dẫn tập đoàn.
+3|Yêu cầu công việc bổ sung và soát xét|Chấp nhận vì báo cáo riêng đã sạch|1|Trách nhiệm về ý kiến tập đoàn vẫn thuộc kiểm toán viên tập đoàn. Lấp khoảng trống bằng chỉ dẫn, tham gia thích hợp và đánh giá kết quả, kể cả việc loại trừ lãi nội bộ.
+Thiết kế theo rủi ro|Hiểu cấu trúc và hệ thống hợp nhất, cơ sở dữ liệu tập trung và khả năng tiếp cận. Chọn nơi thực hiện công việc theo rủi ro báo cáo tập đoàn. Xác định trọng yếu thực hiện cho đơn vị thành viên thích hợp để xử lý rủi ro cộng gộp. Trao đổi hai chiều và xem xét hồ sơ quan trọng.
+Kiểm tra hợp nhất|Đối chiếu gói số liệu với sổ, thống nhất kỳ và chính sách, kiểm tra quy đổi ngoại tệ, thay đổi sở hữu và giao dịch chéo. Nếu nội bộ bán 150 giá gốc 100 và còn 40%, lãi tồn phải loại là 20. Xem cả thuế liên quan và lợi ích không kiểm soát.
+Kiểm toán nội bộ và chuyên gia|Trước khi dùng công việc nội bộ, xét vị thế hỗ trợ khách quan, năng lực và phương pháp có hệ thống, thực hiện lại một phần thích hợp. Với chuyên gia định giá, xét năng lực, khả năng và khách quan, thống nhất phạm vi rồi đánh giá dữ liệu, phương pháp và kết quả. Không chuyển giao xét đoán trọng yếu.
+
+Tổng hợp sai sót và hoàn tất|Audit completion & representations|ISA 450 · ISA 520 · ISA 580
+Trọng yếu tổng thể 100 triệu. Ba sai sót chưa sửa làm lãi cao 55, 35 và 25. Không chồng lặp. Giấy tờ nào quyết định đánh giá chung?
+Bảng tổng hợp sai sót|Cả ba cùng chiều tạo ảnh hưởng 115. Chưa có bút toán sửa trên sổ cuối.
+Hồ sơ khoản lớn nhất|Khoản riêng lớn nhất chỉ 55.
+Lịch phát hành|Bên cho vay cần báo cáo sáng mai.
+1|Coi cả ba không đáng kể|Yêu cầu sửa và đánh giá tổng 115|2|Không kiểm tra từng khoản tách rời. Nếu không sửa, đánh giá tổng thể, bản chất và tính lan tỏa trước khi hình thành ý kiến. Xác minh mọi điều chỉnh đã thực sự vào báo cáo cuối.
+Tổ chức bảng sai sót|Tích lũy sai sót trừ khoản rõ ràng không đáng kể. Tách sai thực tế, sai do xét đoán và sai suy rộng. Ghi tài khoản, nguyên nhân, ảnh hưởng lãi, thuế, tài sản và thuyết minh, tác động kỳ trước, tình trạng sửa. Tránh cộng hai lần bút toán đối ứng hoặc mẫu và phần suy rộng.
+Soát xét cuối cùng|Đối chiếu bộ báo cáo với bảng cân đối thử cuối, kiểm tra cộng ngang dọc và tham chiếu thuyết minh. Làm phân tích tổng thể, rà câu hỏi tồn, kết luận rủi ro và đánh giá lại trọng yếu. Khi tổng sai sót tiếp cận ngưỡng, cân nhắc còn sai sót chưa phát hiện và cần mở rộng công việc.
+Giải trình bằng văn bản|Xin xác nhận trách nhiệm lập báo cáo, cung cấp thông tin và ghi đủ giao dịch cùng các giải trình cần thiết khác. Ngày càng sát ngày báo cáo kiểm toán càng tốt nhưng không muộn hơn. Giải trình hỗ trợ bằng chứng khác. Nếu thiếu giải trình nền tảng về trách nhiệm theo ISA 580, xem yêu cầu từ chối đưa ý kiến.
+
+Sự kiện sau ngày kết thúc kỳ|Subsequent events|ISA 560 · IAS 10 minh họa
+Báo cáo kết thúc 31/12. Một khách phá sản 20/01, trước ngày ký báo cáo kiểm toán. Bằng chứng nào giúp phân biệt điều chỉnh và chỉ thuyết minh?
+Thông cáo báo chí|Ngày công bố phá sản là 20/01.
+Hồ sơ tín dụng|Khách mất thanh khoản từ tháng 11, liên tiếp không trả nợ. Phá sản xác nhận khó khăn đã tồn tại cuối năm.
+Lịch họp cổ đông|Cuộc họp dự kiến tháng 4.
+2|Đánh giá lại giá trị phải thu cuối năm|Luôn ghi vào năm sau theo ngày công bố|1|Sự kiện mới cung cấp bằng chứng về điều kiện đã có. Kiểm tra giá trị thu hồi, cập nhật tổn thất và công bố thích hợp. Nếu nguyên nhân là sự cố mới hoàn toàn sau kỳ, cách xử lý sẽ khác.
+Bốn mốc thời gian|Tách ngày kết thúc kỳ, ngày báo cáo tài chính được phê duyệt theo định nghĩa áp dụng, ngày báo cáo kiểm toán và ngày phát hành ra ngoài. Ngày ký kiểm toán không thể trước khi có đủ bằng chứng và bên có thẩm quyền nhận trách nhiệm về bộ báo cáo hoàn chỉnh.
+Đến ngày ký|Thực hiện thủ tục để phát hiện sự kiện cần điều chỉnh hoặc công bố. Đọc biên bản họp sau kỳ, báo cáo giữa niên độ, trao đổi với quản lý và pháp chế. Vụ cháy kho do sét lần đầu sau ngày chốt thường không điều chỉnh số cũ nhưng có thể cần công bố bản chất và ước tính ảnh hưởng.
+Sau ngày ký|Không phải tiếp tục tìm kiếm liên tục. Nếu biết sự kiện mà khi biết trước có thể đổi báo cáo, trao đổi ngay, đánh giá sửa báo cáo và cách quản lý xử lý. Nếu sửa, thực hiện thủ tục phù hợp, xem ngày báo cáo mới và thông báo người đã nhận. Nếu bị từ chối, cân nhắc biện pháp ngăn tiếp tục dựa vào báo cáo.
+
+Hoạt động liên tục|Going concern|ISA 570
+Mộc thiếu 400 triệu để trả nợ trong ba tháng tới. Quản lý dựa vào khoản vay mới 500. Bằng chứng nào kiểm tra tính khả thi trực tiếp nhất?
+Bản thuyết trình gọi vốn|Quản lý cho rằng đối tác sẽ đồng ý.
+Dự toán doanh thu|Kịch bản tốt nhất tăng doanh thu 50%.
+Xác nhận từ bên tài trợ|Cam kết vẫn chưa được phê duyệt, chưa có nguồn thay thế. Có yếu tố không chắc chắn trọng yếu, cơ sở hoạt động liên tục vẫn phù hợp và thuyết minh đầy đủ.
+3|Ý kiến không sửa đổi cùng mục riêng về bất định|Luôn đưa ý kiến trái ngược|1|Khi điều kiện trong hồ sơ đã thỏa, nêu mục riêng về yếu tố không chắc chắn trọng yếu liên quan đến hoạt động liên tục. Nếu cơ sở lập không phù hợp hoặc thuyết minh thiếu, cách báo cáo khác.
+Nhận diện áp lực|Tìm dòng kinh doanh âm kéo dài, khoản nợ sắp đáo hạn, vi phạm điều khoản, mất nguồn cung hay giấy phép. Đọc đánh giá của quản lý, khoảng thời gian theo khuôn khổ và phiên bản chuẩn mực áp dụng. Hỏi về sự kiện ngoài khoảng được đánh giá.
+Thử sức chịu đựng|Từ tiền đầu cộng thu theo lịch, trừ chi bắt buộc và trả nợ theo tháng. Lùi ngày thu, giảm biên, tăng lãi. Xác định tháng đầu thiếu tiền, khoảng thiếu lớn nhất và dư địa tín dụng thực dùng. Kiểm tra khả năng lẫn ý định của bên hỗ trợ và điều kiện rút vốn.
+Bốn nhánh kết luận|Cơ sở phù hợp và không còn bất định trọng yếu thì đánh giá công bố theo khuôn khổ. Nếu còn bất định trọng yếu và công bố đủ, dùng mục riêng. Công bố thiếu có thể dẫn đến ngoại trừ hoặc trái ngược. Dùng cơ sở hoạt động liên tục không phù hợp dẫn đến trái ngược. Thiếu bằng chứng đi theo nhánh giới hạn phạm vi.
+
+Báo cáo kiểm toán độc lập|Audit report, KAM & other information|ISA 700 · 701 · 706 · 710 · 720
+Định giá thương hiệu cần nhiều giờ chuyên gia. Nhóm đã đủ bằng chứng và số liệu hợp lý. Với báo cáo thuộc diện có KAM, xem căn cứ nào để chọn vấn đề?
+Biên bản trao đổi với ban quản trị|Đây là một trong các vấn đề cần sự chú ý đáng kể và có tầm quan trọng nhất trong cuộc kiểm toán kỳ này.
+Số trang báo cáo|Thuyết minh thương hiệu dài nhất.
+Bảng phí|Đây là hạng mục có phí chuyên gia lớn.
+1|Nêu ý kiến riêng về thương hiệu|Mô tả vấn đề kiểm toán trọng yếu|2|Nêu vì sao vấn đề quan trọng, cách xử lý và dẫn thuyết minh liên quan. KAM không tạo ý kiến riêng, không thay cho sửa đổi ý kiến hoặc mục bất định hoạt động liên tục.
+Đọc cấu trúc|Xác định người nhận, bộ báo cáo và kỳ, ý kiến, cơ sở ý kiến, trách nhiệm của quản lý và kiểm toán viên, các nghĩa vụ báo cáo khác, chữ ký, địa chỉ và ngày. Phân biệt khuôn khổ trình bày hợp lý với khuôn khổ tuân thủ. Kiểm tra phần độc lập và tuyên bố đủ bằng chứng.
+Nhấn mạnh hay vấn đề khác?|Nhấn mạnh dẫn tới vấn đề đã trình bày hoặc thuyết minh phù hợp mà đặc biệt quan trọng để hiểu báo cáo. Vấn đề khác liên quan việc hiểu cuộc kiểm toán, trách nhiệm hoặc báo cáo và nằm ngoài thông tin đã trình bày trong báo cáo tài chính. Cả hai có giới hạn sử dụng khi áp dụng KAM.
+So sánh và thông tin khác|Phân biệt số liệu tương ứng với báo cáo tài chính so sánh để xác định phạm vi ý kiến qua kỳ. Đọc phần thông tin khác trong báo cáo thường niên để tìm mâu thuẫn trọng yếu với báo cáo đã kiểm toán hoặc hiểu biết thu được. Điều tra, yêu cầu sửa và báo cáo theo hoàn cảnh nếu không xử lý.
+
+Lựa chọn ý kiến sửa đổi|Modified opinions|ISA 705 sửa đổi
+Nhóm không thể tiếp cận hệ thống của đơn vị con, không có thủ tục thay thế. Tài liệu nào giúp chọn giữa ngoại trừ và từ chối đưa ý kiến?
+Phí hợp đồng|Phí đã thu đủ.
+Bản đồ ảnh hưởng|Đơn vị con chiếm 80% tài sản và doanh thu, nhiều thuyết minh thiết yếu phụ thuộc hệ thống bị chặn. Ảnh hưởng có thể có là trọng yếu và lan tỏa.
+Số nhân viên nhóm|Công việc do sáu người thực hiện.
+2|Ý kiến trái ngược|Từ chối đưa ý kiến|2|Nhóm thiếu bằng chứng nên chỉ biết ảnh hưởng có thể có. Trái ngược dành cho sai sót đã có đủ bằng chứng và vừa trọng yếu vừa lan tỏa. Xem nghĩa vụ rút khỏi hợp đồng nếu hoàn cảnh và luật yêu cầu hoặc cho phép.
+Trục thứ nhất|Tách sai sót đã xác định khỏi trường hợp không thể thu đủ bằng chứng thích hợp. Với sai sót, đề nghị sửa và đánh giá phần còn lại. Với giới hạn, yêu cầu gỡ, tìm thủ tục khác và đánh giá ảnh hưởng có thể có. Khác biệt này quyết định cách mô tả cơ sở.
+Trục thứ hai|Ảnh hưởng lan tỏa có thể không giới hạn ở một vài khoản mục, hoặc nằm trong một khoản nhưng chiếm phần đáng kể của báo cáo, hoặc liên quan công bố nền tảng cho việc hiểu báo cáo. Không có một tỷ lệ phần trăm đơn lẻ tự quyết định tính lan tỏa.
+Ma trận ý kiến|Trọng yếu nhưng không lan tỏa dẫn tới ngoại trừ cho cả hai nguồn vấn đề, dùng ảnh hưởng hay ảnh hưởng có thể có cho đúng. Trọng yếu và lan tỏa dẫn tới trái ngược nếu sai đã biết, từ chối nếu thiếu bằng chứng. Nêu cơ sở, định lượng khi khả thi và trao đổi với ban quản trị.
+
+Kiểm toán tích hợp và kiểm soát báo cáo|Integrated audit & ICFR|PCAOB AS 2201 · Bối cảnh Hoa Kỳ
+Một công ty thuộc diện kiểm toán tích hợp tại Mỹ đã sửa hết sai sót báo cáo. Muốn kết luận riêng về ICFR tại ngày đánh giá, cần xem gì?
+Bộ báo cáo đã sửa|Không còn sai sót trọng yếu chưa sửa.
+Bảng tổng số lỗi|Chỉ có một lỗi được phát hiện.
+Hồ sơ khiếm khuyết|Một điểm yếu trọng yếu về kiểm soát lập báo cáo vẫn tồn tại tại ngày đánh giá. Nhóm đủ bằng chứng.
+3|Đưa ý kiến bất lợi về ICFR|Tự động chấp nhận ICFR vì số đã sửa|1|Theo AS 2201, một điểm yếu trọng yếu đủ dẫn tới ý kiến bất lợi về ICFR. Báo cáo tài chính vẫn có thể nhận ý kiến chấp nhận toàn phần nếu đáp ứng yêu cầu riêng.
+Hai mục tiêu|Kiểm toán báo cáo tài chính theo ISA thường hiểu và thử kiểm soát để phục vụ ý kiến về báo cáo. Trong hợp đồng tích hợp, còn phải đưa ý kiến riêng về hiệu lực kiểm soát nội bộ đối với báo cáo tài chính tại ngày đánh giá theo tiêu chí phù hợp.
+Từ trên xuống|Bắt đầu từ rủi ro toàn doanh nghiệp và kiểm soát cấp đơn vị, xác định tài khoản, thuyết minh trọng yếu và cơ sở dẫn liệu. Lần từ khởi tạo giao dịch tới ghi sổ, tìm điểm có thể sai và chọn kiểm soát giải quyết đủ rủi ro, kể cả khóa sổ và bút toán thủ công.
+Đánh giá khiếm khuyết|Xem khả năng hợp lý kiểm soát không ngăn hoặc phát hiện kịp sai sót và độ lớn có thể có. Xét nhiều điểm yếu kết hợp, độ chính xác của kiểm soát bù đắp và thời gian vận hành sau khắc phục. Chỉ sửa số không chứng minh quy trình đã được sửa.
+
+Soát xét và dịch vụ liên quan|Reviews, attestation & related services|ISRE 2400 · ISAE 3000 · ISRS 4400 và 4410
+Nhà tài trợ yêu cầu đối chiếu đúng 25 hóa đơn với biên bản nghiệm thu và báo số dòng lệch. Họ tự đánh giá kết quả. Hồ sơ nào xác định đúng dịch vụ?
+Điều khoản công việc|Các bên đã thống nhất từng bước và chỉ cần kết quả thực tế, không yêu cầu kết luận đảm bảo.
+Số tiền tài trợ|Khoản tài trợ là 2 tỷ đồng.
+Tên dự án|Đơn vị gọi mọi việc kiểm tra là kiểm toán.
+1|Thủ tục thỏa thuận trước|Soát xét báo cáo tài chính|1|Báo rõ thủ tục, mẫu và phát hiện. Người sử dụng tự rút kết luận. Không suy từ 25 hóa đơn sang đảm bảo cho toàn bộ khoản tài trợ.
+Thông tin tài chính quá khứ|Kiểm toán đưa đảm bảo hợp lý. Soát xét theo ISRE 2400 thường dựa nhiều vào phỏng vấn và phân tích, bổ sung thủ tục khi có dấu hiệu sai trọng yếu, đưa đảm bảo giới hạn. ISRE 2410 đề cập soát xét thông tin giữa kỳ do kiểm toán viên độc lập của đơn vị thực hiện.
+Các dạng báo cáo khác|Dịch vụ tổng hợp theo ISRS 4410 dùng chuyên môn kế toán hỗ trợ lập và trình bày thông tin, không cung cấp đảm bảo. Với mục đích đặc biệt, khoản mục đơn lẻ hoặc báo cáo tóm tắt, lần lượt xem ISA 800, 805 và 810, chú ý tiêu chí và người dùng.
+Đối tượng ngoài báo cáo năm|ISAE 3000 áp dụng cho hợp đồng đảm bảo ngoài kiểm toán hay soát xét thông tin tài chính quá khứ trong phạm vi chuẩn mực. Phân biệt hợp đồng chứng thực khi bên khác đo lường với hợp đồng trực tiếp khi người hành nghề đo lường. Kiểm tra tiêu chí và quyền tiếp cận bằng chứng trước khi chọn mức đảm bảo.
+
+Kiểm toán nội bộ, hoạt động và tuân thủ|Internal, operational & public sector audits|Global Internal Audit Standards · ISSAI 100
+Một quỹ cấp học bổng dùng hết ngân sách với chi phí xử lý rất thấp. Hội đồng hỏi chương trình có đạt mục tiêu giúp người học tiếp tục đến trường không. Xem chỉ số nào?
+Chi phí mua máy tính|Mua rẻ hơn báo giá bình quân 8%.
+Tỷ lệ duy trì học tập|Chỉ 62% người nhận tiếp tục học so với mục tiêu 85%. Cần xác minh dữ liệu và nguyên nhân.
+Hồ sơ xử lý mỗi ngày|Mỗi nhân viên xử lý thêm 15 hồ sơ.
+2|Điều tra khoảng cách hiệu lực 23 điểm phần trăm|Kết luận thành công vì đã giải ngân|1|Chi phí đầu vào đo tính kinh tế, số hồ sơ trên nguồn lực đo hiệu suất, kết quả đạt mục tiêu đo hiệu lực. Chưa thể quy nguyên nhân cho chương trình nếu thiếu đối chứng và dữ liệu tin cậy.
+Vị thế và phạm vi|Kiểm toán nội bộ cung cấp đảm bảo và tư vấn, cần quyền tiếp cận và quan hệ báo cáo chức năng với hội đồng để bảo vệ khách quan. Quản lý vận hành sở hữu rủi ro, chức năng chuyên trách hỗ trợ giám sát, kiểm toán nội bộ đánh giá độc lập. Tránh tự đảm nhận quyết định quản lý.
+Công và phi lợi nhuận|Tách kiểm toán tài chính, tuân thủ và hoạt động. Kiểm tra tính đầy đủ của tiền quyên góp từ phiếu thu, dữ liệu cổng và sự kiện về sổ. Đối chiếu khoản chi với đối tượng, thời hạn và hạn chế nhà tài trợ. Hiểu yêu cầu ngân sách, đấu thầu và báo cáo theo thẩm quyền.
+Viết phát hiện hữu ích|Ghi tiêu chí, thực trạng, nguyên nhân, hậu quả và hành động khả thi. Ví dụ hồ sơ trùng do thiếu mã duy nhất dẫn tới chi hai lần. Thống nhất người phụ trách và thời hạn, kiểm tra bằng chứng khắc phục, theo dõi rủi ro còn lại và báo cấp phù hợp nếu vượt mức chấp nhận.
+
+Đảm bảo bền vững và điều tra|Sustainability assurance & forensic work|ISSA 5000 · IESBA · Phạm vi riêng
+Mộc công bố giảm 30% phát thải trên mỗi sản phẩm. Muốn kiểm tra việc thay đổi ranh giới báo cáo, tìm gì?
+Áp phích truyền thông|Áp phích nêu mục tiêu trung hòa.
+Đơn giá điện|Đơn giá bình quân giảm 5%.
+Danh sách cơ sở và đồng hồ|Một nhà máy dùng nhiều điện đã bị loại khỏi tử số năm nay nhưng sản lượng của nó vẫn nằm trong mẫu số.
+3|Chấp nhận vì hệ số phát thải không đổi|Tính lại theo cùng ranh giới và điều tra|2|Tử và mẫu khác phạm vi làm chỉ số thiên lệch. Đối chiếu tất cả cơ sở, kiểm tra tiêu chí và cách tính lại kỳ gốc. Bằng chứng này chưa đủ quy kết chủ ý gian lận.
+Từ tiêu chí đến số liệu|Xác định chỉ tiêu, ranh giới tổ chức, kỳ, đơn vị, phương pháp và tiêu chí công bố. Ví dụ 120.000 kWh × 0,5 kg CO₂e mỗi kWh = 60 tấn. Đối chiếu hóa đơn với đồng hồ, xác minh hệ số đúng vùng và năm, xem ước tính dữ liệu thiếu và rủi ro đếm trùng.
+Tổng và cường độ|Từ 100 tấn cho 1.000 sản phẩm lên 120 tấn cho 1.500, cường độ giảm từ 100 xuống 80 kg nhưng tổng tăng 20%. Phân biệt đảm bảo giới hạn và hợp lý, đọc phạm vi chỉ tiêu trong báo cáo. Đối chiếu ngày hiệu lực và việc áp dụng ISSA 5000 tại nơi thực hiện.
+Khi cần điều tra riêng|Kiểm toán báo cáo năm tập trung sai sót trọng yếu. Điều tra có thể nhắm một cáo buộc nhỏ, mục tiêu pháp lý và bảo toàn chứng cứ riêng. Xác định thẩm quyền, bảo vệ nguồn tin, ghi lịch sử ai tiếp nhận tài liệu và khi nào, lưu bản gốc, phân biệt dữ kiện với suy luận và phối hợp tư vấn pháp lý.

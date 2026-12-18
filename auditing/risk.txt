@@ -1,0 +1,99 @@
+Chiến lược và kế hoạch|Audit planning & business understanding|ISA 300 · ISA 315
+Mộc vừa chuyển một nửa doanh số sang sàn thương mại điện tử. Tài liệu nào làm thay đổi thiết kế chương trình kiểm toán doanh thu nhiều nhất?
+Ngân sách quảng cáo|Chi phí quảng cáo tăng 8% trong năm.
+Hợp đồng với sàn|Một phần hàng do đối tác giữ quyền kiểm soát tới khi bán. Mộc chỉ thu hoa hồng nhưng đang ghi toàn bộ giá bán.
+Sơ đồ chỗ ngồi|Nhóm thương mại điện tử đã chuyển tầng.
+2|Giữ nguyên thủ tục năm trước|Tách dòng bán hộ để kiểm tra ghi gộp|2|Đánh giá bên chính hay đại lý dựa trên quyền kiểm soát trước khi chuyển giao. Đọc trách nhiệm thực hiện, rủi ro hàng và quyền định giá. Ghi gộp có thể phóng đại doanh thu dù lãi giữ nguyên.
+Từ mô hình kinh doanh đến rủi ro|Hiểu ngành, nguồn tài trợ, công nghệ, chuỗi cung ứng, chính sách kế toán và chỉ số thưởng. Phỏng vấn nhiều cấp, quan sát quy trình và phân tích sơ bộ. Đặt câu hỏi điều gì có thể sai, sai ở đâu trên báo cáo và cơ chế nào tạo sai sót.
+Chiến lược và chương trình|Chiến lược tổng thể quyết định phạm vi, thời gian, hướng tiếp cận và nguồn lực. Kế hoạch chi tiết biến mỗi rủi ro thành công việc cụ thể. Ghi rõ cơ sở dẫn liệu, tổng thể, bản chất, thời điểm, phạm vi thử nghiệm, người làm và hạn soát xét.
+Điều chỉnh theo bằng chứng|Lập kế hoạch là quá trình lặp. Nếu phát hiện một kênh mới, tách dữ liệu theo kênh, kiểm tra đối soát với sàn và xét bổ sung chuyên gia hệ thống. Cập nhật kế hoạch và lý do thay đổi thay vì chỉ tăng mẫu trên luồng bán hàng cũ.
+
+Xác định trọng yếu|Materiality & performance materiality|ISA 320 · ISA 450
+Trọng yếu tổng thể minh họa là 100 triệu. Một chi phí 28 triệu bị bỏ sót. Muốn đánh giá ý nghĩa định tính, đọc gì?
+Hợp đồng tín dụng|Lợi nhuận báo cáo là 510. Điều khoản yêu cầu tối thiểu 500, nếu bổ sung chi phí chỉ còn 482.
+Danh sách nhân sự|Số nhân viên không đổi.
+Hướng dẫn làm tròn|Báo cáo trình bày đến triệu đồng.
+1|Bỏ qua vì thấp hơn 100|Đánh giá ảnh hưởng vi phạm cam kết|2|Sai sót có thể thay đổi quyết định của ngân hàng. Xét hệ quả đối với quyền trì hoãn thanh toán nợ và thuyết minh theo khuôn khổ, kể cả khi riêng số tiền dưới ngưỡng.
+Chọn cơ sở|Ước lượng mức có thể ảnh hưởng quyết định chung của người dùng. Lợi nhuận trước thuế ổn định thường phù hợp doanh nghiệp vì lợi nhuận. Khi lợi nhuận biến động, cân nhắc doanh thu, chi phí, tài sản hoặc số đã chuẩn hóa. Tỷ lệ phần trăm là điểm xuất phát có xét đoán.
+Ba mức sử dụng|Nếu cơ sở 2.000 và tỷ lệ giả định 5%, trọng yếu tổng thể bằng 100. Đặt trọng yếu thực hiện thấp hơn, ví dụ 70, nhằm giảm khả năng tổng sai sót chưa sửa và chưa phát hiện vượt 100. Ngưỡng sai sót rõ ràng không đáng kể, ví dụ 4, dùng để xem xét việc tích lũy. Đây là ba quyết định khác nhau.
+Cập nhật cuối năm|Có thể cần mức riêng cho giao dịch nhạy cảm hay thuyết minh cụ thể. Khi kết quả thực khác dự tính, tính lại ngưỡng, xem thủ tục đã làm còn đủ không và kiểm tra lại sai sót đã tích lũy. Không coi mọi chênh lệch dưới trọng yếu thực hiện là được phép bỏ qua.
+
+Rủi ro và phản ứng kiểm toán|Audit risk model|ISA 315 sửa đổi · ISA 330
+Bộ phận bảo hành đưa ra ước tính mới với biên dao động rất rộng. Dữ liệu nào giúp đánh giá rủi ro tiềm tàng trước tác dụng kiểm soát?
+Chữ ký phê duyệt|Giám đốc ký vào cuối bảng tính.
+Bằng chứng soát xét|Kiểm soát viên so sánh đơn giá với hợp đồng bảo trì.
+Lịch sử lỗi sản phẩm|Mẫu hàng mới chưa có dữ liệu sửa chữa. Chi phí giữa các kịch bản chênh nhau gấp bốn.
+3|Tăng đánh giá rủi ro tiềm tàng|Giảm rủi ro vì đã có chữ ký|1|Độ bất định, thay đổi và tính chủ quan làm ước tính dễ sai ngay cả trước khi xét kiểm soát. Hiệu quả soát xét là vấn đề tiếp theo.
+Hai cấp độ|Rủi ro cấp báo cáo như môi trường kiểm soát yếu có thể ảnh hưởng nhiều khoản mục, đòi hỏi nhân sự kinh nghiệm và giám sát cao hơn. Ở cấp cơ sở dẫn liệu, nối sai sót có thể xảy ra với từng giao dịch, số dư và thuyết minh cụ thể.
+Phân rã mô hình|Rủi ro kiểm toán là khả năng đưa ý kiến không phù hợp khi báo cáo sai trọng yếu. Mô hình học tập AR ≈ IR × CR × DR tách rủi ro tiềm tàng, kiểm soát và phát hiện. Hai yếu tố đầu gắn với đơn vị. Kiểm toán viên điều chỉnh thủ tục để giới hạn rủi ro phát hiện.
+Chuyển thành hành động|Đánh giá khả năng và quy mô, xác định rủi ro đáng kể trên phổ rủi ro tiềm tàng. Khi mức phát hiện chấp nhận giảm, dùng nguồn thuyết phục hơn, thử gần cuối kỳ hoặc mở rộng phạm vi. Thực hiện thủ tục cơ bản cho từng nhóm giao dịch, số dư và thuyết minh trọng yếu ngay cả khi tin cậy kiểm soát.
+
+Gian lận và hành vi không tuân thủ|Fraud & NOCLAR|ISA 240 · ISA 250
+Giám đốc được thưởng nếu đạt đúng lợi nhuận kế hoạch. Bút toán nào cần ưu tiên kiểm tra nguy cơ vượt kiểm soát?
+Lương định kỳ|Hệ thống hạch toán theo bảng công đã duyệt.
+Nhật ký thủ công|Tài khoản quản trị ghi Có doanh thu lúc 23 giờ 58 ngày 31/12, đảo vào 02/01, không có mã khách.
+Tiền điện tháng|Hóa đơn nhà cung cấp trùng số trên sổ.
+2|Mở rộng điều tra bút toán tương tự|Kết luận ngay giám đốc phạm tội|1|Dấu hiệu cho biết nơi cần tìm thêm. Xác thực ai đã thao tác, kiểm tra chứng từ và lý do kinh tế, xem các kỳ khác, trao đổi ở cấp không liên quan và đánh giá nghĩa vụ báo cáo.
+Động cơ, cơ hội, hợp lý hóa|Gian lận khác sai sót vô ý ở chủ đích. Phân biệt lập báo cáo gian lận và biển thủ tài sản. Áp lực thưởng, quyền sửa số không bị giám sát và quan niệm sẽ bù vào tháng sau tạo điều kiện nhưng chưa tự chứng minh hành vi.
+Phản ứng bắt buộc|Thảo luận trong nhóm, lồng yếu tố bất ngờ. Xuất phát từ giả định có rủi ro gian lận trong ghi nhận doanh thu, xác định luồng bị ảnh hưởng và ghi lý do nếu bác bỏ giả định. Xử lý nguy cơ ban giám đốc vượt kiểm soát bằng thử nhật ký, xem thiên lệch ước tính và lý do giao dịch lớn bất thường.
+Khi nghi vi phạm luật|Với luật tác động trực tiếp đến số liệu như thuế, tìm bằng chứng tuân thủ liên quan. Với luật khác, hỏi và đọc thư từ với cơ quan quản lý. Khi có dấu hiệu, tìm hiểu sự việc, cân nhắc tư vấn pháp lý, nghĩa vụ bảo mật, báo cáo bên ngoài và ảnh hưởng tới ý kiến.
+
+Quản trị và kiểm soát nội bộ|Corporate governance & COSO|ISA 265 · ISA 315
+Một nhân viên có thể tạo nhà cung cấp, sửa số tài khoản và phát lệnh thanh toán. Bằng chứng nào cho thấy cơ chế phòng ngừa thực sự hoạt động ngay lúc giao dịch?
+Nội quy công ty|Văn bản yêu cầu phải có hai người.
+Sơ đồ tổ chức|Phòng mua và phòng tài chính tách riêng.
+Nhật ký phê duyệt|Lệnh đổi tài khoản bị chặn cho tới khi người thứ hai xác minh qua số điện thoại đã lưu trước.
+3|Kiểm tra tiếp việc vận hành suốt kỳ|Kết luận hữu hiệu cả năm|1|Một lần bị chặn cho thấy cơ chế đang hiện hữu tại thời điểm thử. Muốn dựa vào kiểm soát cần kiểm tra nhất quán trong kỳ, quyền ngoại lệ và bằng chứng xác minh thực chất.
+Năm cấu phần COSO|Môi trường kiểm soát định hình trách nhiệm. Đánh giá rủi ro nhận diện điều cản trở mục tiêu. Hoạt động kiểm soát gồm phê duyệt, đối chiếu và phân nhiệm. Thông tin và truyền thông đưa dữ liệu tới đúng người. Giám sát phát hiện khi cơ chế xuống cấp.
+Quyền hạn và giám sát|Ban giám đốc thiết kế và vận hành. Hội đồng và ủy ban kiểm toán giám sát báo cáo, độc lập của kiểm toán viên và xử lý phản ánh. Tách chức năng cho phép giao dịch, giữ tài sản, ghi sổ và đối chiếu. Đơn vị nhỏ có thể cần chủ sở hữu trực tiếp kiểm tra sao kê gốc.
+Từ điểm yếu tới kiến nghị|Ghi điều kiện quan sát, rủi ro và hậu quả cụ thể, kiểm soát bù đắp, kiến nghị, người nhận và hạn xử lý. Phân biệt phòng ngừa với phát hiện. Khiếm khuyết đáng kể cần trao đổi bằng văn bản kịp thời với ban quản trị theo ISA 265.
+
+Hệ thống CNTT và dịch vụ thuê ngoài|ITGC, automated controls & service organisations|ISA 315 · ISA 402 · ISAE 3402
+Mộc thuê nhà cung cấp chạy bảng lương cả năm. Tài liệu nào hỗ trợ đánh giá kiểm soát đã vận hành trong kỳ?
+Báo cáo loại 2|Có mô tả thử nghiệm và kết quả cho tháng 1–9. Báo cáo yêu cầu Mộc đối chiếu danh sách nhân viên mỗi tháng.
+Báo cáo loại 1|Mô tả hệ thống và thiết kế tại một ngày.
+Tài liệu bán hàng|Nhà cung cấp ghi cam kết hệ thống luôn chính xác.
+1|Dựa ngay cho cả 12 tháng|Xử lý ba tháng trống và kiểm soát tại Mộc|2|Đánh giá phạm vi, mục tiêu kiểm soát, năng lực và độc lập của người báo cáo, ngoại lệ cùng nhà thầu phụ. Thu bằng chứng bổ sung cho tháng 10–12 và thử việc đối chiếu của khách hàng.
+Nền tảng CNTT|Kiểm soát chung gồm cấp và thu hồi quyền, quản lý thay đổi chương trình, phân tách môi trường, vận hành tác vụ và khôi phục. Nếu một người có thể vừa sửa công thức vừa triển khai, kết quả kiểm tra ứng dụng ở một ngày có thể không đại diện cả kỳ.
+Kiểm soát ứng dụng|Kiểm tra tính hợp lệ đầu vào, giới hạn tín dụng, chống hóa đơn trùng, kiểm soát giao diện và tổng đối soát đầu ra. Với báo cáo hệ thống dùng trong kiểm soát thủ công, xác minh tham số, nguồn dữ liệu, tính đầy đủ, chính xác và mức chi tiết của báo cáo.
+Ranh giới thuê ngoài|Vẽ dòng dữ liệu qua hai đơn vị. Báo cáo loại 1 tập trung mô tả và thiết kế tại thời điểm. Loại 2 bổ sung vận hành trong kỳ. Nếu không có bằng chứng hữu ích, cân nhắc tiếp cận trực tiếp, dùng kiểm toán viên khác hoặc thiết kế thủ tục cơ bản thay thế nếu khả thi.
+
+Thử nghiệm kiểm soát|Walkthrough & tests of controls|ISA 330 · ISA 265
+Mỗi tháng trưởng phòng phải điều tra chênh lệch đối soát trên 10 triệu. Thủ tục nào kiểm tra được độ sâu của việc soát xét?
+Đếm chữ ký|Cả 12 bảng đều có chữ ký.
+Thực hiện lại đối chiếu|Tháng 7 còn chênh 24 triệu vượt ngưỡng. Hồ sơ không có giải trình hoặc bằng chứng xử lý.
+Hỏi người ký|Trưởng phòng nói luôn xem kỹ số liệu.
+2|Ghi nhận ngoại lệ và tìm nguyên nhân|Chấp nhận vì đủ chữ ký|1|Lần lại tiêu chí và bằng chứng xử lý, xem có kiểm soát thay thế. Đánh giá mức dựa vào kiểm soát, điều chỉnh thử nghiệm cơ bản và xem xét trao đổi khiếm khuyết.
+Ba câu hỏi độc lập|Thiết kế có ngăn hoặc phát hiện và sửa sai kịp thời không? Kiểm soát đã được triển khai chưa? Có vận hành đều bởi đúng người trong suốt kỳ liên quan không? Walkthrough là lần một giao dịch xuyên quy trình, kết hợp hỏi, quan sát và kiểm tra để hiểu hai câu đầu.
+Khi nào phải thử?|Thử hiệu lực vận hành nếu định dựa vào kiểm soát hoặc chỉ dùng thủ tục cơ bản không thể cung cấp đủ bằng chứng thích hợp. Với thử giữa kỳ, đánh giá thay đổi và kỳ còn lại. Kiểm soát đối với rủi ro đáng kể mà nhóm dựa vào phải được thử trong kỳ hiện tại.
+Một mẫu, hai mục tiêu|Trên cùng hóa đơn có thể vừa kiểm tra phê duyệt vừa đối chiếu số tiền với hợp đồng. Thiếu phê duyệt là sai lệch kiểm soát ngay cả khi số tiền đúng. Theo dõi riêng hai loại kết quả vì tổng thể, tiêu chí và mức chấp nhận có thể khác.
+
+Lấy mẫu thuộc tính|Attribute sampling|ISA 530
+Nhóm kiểm tra 60 phê duyệt độc lập được chọn ngẫu nhiên, không thấy sai lệch. Tài liệu nào giúp đánh giá rủi ro còn lại với mức chịu đựng 4%?
+Bảng tổng giá trị|60 hóa đơn chiếm 55% tổng giá trị.
+Hóa đơn lớn nhất|Một hóa đơn chiếm 40% tổng giá trị.
+Cận trên một phía 95%|Theo mô hình nhị thức với 0 sai lệch, cận trên xấp xỉ 4,87%.
+3|Chưa đủ để dựa ở mức 4%|Khẳng định tỷ lệ thật bằng 0|1|Nếu tỷ lệ thật là 4%, xác suất gặp 0 sai lệch trong 60 lần vẫn là 0,96 mũ 60, khoảng 8,64%. Cần thiết kế thêm bằng chứng hoặc giảm mức dựa vào kiểm soát.
+Định nghĩa trước khi chọn|Xác định mục tiêu, thời kỳ, đơn vị, tổng thể đầy đủ và tiêu chí sai lệch. Tỷ lệ kỳ vọng càng cao hoặc tỷ lệ chịu đựng càng thấp thường cần mẫu lớn hơn. Tách các giao dịch rất lớn chọn đích danh khỏi phần muốn suy rộng.
+Chọn thế nào?|Chọn ngẫu nhiên hoặc hệ thống có điểm bắt đầu ngẫu nhiên, kiểm tra chu kỳ lặp trong dữ liệu. Chọn tùy ý phi thống kê vẫn phải tránh thiên lệch dễ lấy. Lấy một khối giao dịch liên tiếp dễ bỏ qua mùa vụ. Lấy mẫu thống kê đòi hỏi chọn ngẫu nhiên và dùng xác suất để đánh giá kết quả.
+Đọc kết quả|Dựa quá mức làm giảm hiệu quả phát hiện sai sót, dựa quá ít làm tăng công việc. Khi không thể thực hiện thủ tục hay thay thế phù hợp trên phần tử đã chọn, xử lý như sai lệch trong thử kiểm soát. Nhầm tiêu chí hoặc đọc sai chứng từ là rủi ro ngoài lấy mẫu.
+
+Lấy mẫu tiền tệ và suy rộng|MUS & variables sampling|ISA 530 · ISA 450
+Một khoản phải thu ghi 40 triệu, giá trị kiểm tra được là 30. Khoảng chọn mẫu tiền tệ 100 triệu, khoản nhỏ hơn khoảng chọn. Dùng dữ kiện nào để tính sai sót suy rộng cơ bản?
+Tỷ lệ sai trên khoản ghi sổ|Ghi cao 10 trên giá trị 40, tương đương 25%.
+Số khách của công ty|Danh mục có 300 khách hàng.
+Số hóa đơn của khách|Khách này có ba hóa đơn chưa tất toán.
+1|Dùng 10 làm cận trên tổng sai sót|Suy rộng 25 trước dự phòng rủi ro|2|Tỷ lệ 25% nhân khoảng chọn 100 cho 25. Muốn đánh giá tổng thể cần cộng các khoản thích hợp và xem mức dự phòng rủi ro lấy mẫu theo thiết kế. Một giá trị suy rộng chưa phải cận trên.
+Xác suất theo quy mô|MUS coi mỗi đơn vị tiền là một phần tử. Chọn điểm đầu ngẫu nhiên rồi đi theo khoảng trên giá trị lũy kế. Khoản lớn có nhiều cơ hội được chọn. Khoản bằng 0, số âm và khoản chưa ghi cần xử lý riêng. Phương pháp này phù hợp hơn khi tìm ghi cao.
+Ba cách ước lượng khác|Với mẫu ngẫu nhiên theo khoản, có thể ước lượng từ sai số trung bình nhân số phần tử, tỷ lệ sai trên giá trị sổ mẫu nhân giá trị sổ tổng thể, hoặc giá trị kiểm toán trung bình nhân quy mô tổng thể. Chọn phương pháp theo quan hệ giữa sai sót và quy mô khoản.
+Đánh giá tổng thể|Phân tầng để giảm độ biến thiên, xử lý riêng khoản kiểm tra 100%, suy rộng phần đại diện và xem độ chính xác. Chấp nhận sai có thể dẫn tới ý kiến không phù hợp. Bác bỏ sai gây thử nghiệm quá mức. Chỉ coi sai sót là cá biệt khi có mức chắc chắn cao và bằng chứng bổ sung.
+
+Phân tích và kiểm toán dữ liệu|Analytical procedures & audit data analytics|ISA 520 · ISA 500
+Mộc cho thuê 100 khoang giá 2 triệu mỗi tháng. Công suất xác minh độc lập đạt 90% cả năm, không có ưu đãi. Sổ ghi 2.400 triệu. Muốn lập kỳ vọng độc lập, ưu tiên gì?
+Doanh thu dự toán|Dự toán được lập bằng cách sao chép chỉ tiêu thưởng 2.400.
+Hợp đồng và nhật ký sử dụng|100 × 2 × 12 × 90% = 2.160 triệu. Chênh với sổ 240.
+Bảng tổng hợp doanh thu|Bảng tổng hợp lấy lại chính các bút toán đang kiểm tra.
+2|Tìm bằng chứng cho chênh 240|Tự động đề nghị giảm doanh thu 240|1|Kiểm tra độ tin cậy dữ liệu, dịch vụ phụ, thời điểm thay giá và hợp đồng bất thường. Chênh so với kỳ vọng là tín hiệu điều tra. Cần xác định sai sót thực trước khi yêu cầu sửa.
+Ba thời điểm|Phân tích trong đánh giá rủi ro để tìm vùng lạ. Phân tích cơ bản có thể cung cấp bằng chứng khi quan hệ đủ dự đoán, nguồn dữ liệu đáng tin và kỳ vọng đủ chính xác. Gần cuối cuộc kiểm toán, phân tích tổng thể xem báo cáo có nhất quán với hiểu biết đã cập nhật không.
+Thiết kế phép thử|Xác định trước chênh lệch có thể chấp nhận mà không cần điều tra. Tách theo cửa hàng, giá và tháng để tránh bù trừ. Phân tích dọc dùng tỷ trọng, phân tích ngang xem biến động, mô hình hợp lý nối số tài chính với sản lượng, nhân công hoặc diện tích.
+Dữ liệu lớn vẫn có điểm mù|Đối chiếu tổng tiền và số dòng với sổ, kiểm tra khóa trùng, dòng rỗng, kiểu ngày và thay đổi sau khi trích xuất. Lưu phiên bản, tham số lọc và logic nối bảng. Kiểm tra 100% dòng có trong tệp không phát hiện được tệp nguồn bị thiếu.

@@ -7,6 +7,7 @@ export default `
     <div style="display:flex;gap:12px;flex-wrap:wrap">
       <a class="button" href="/storytelling/">Storytelling · Nghệ thuật kể chuyện ↗</a>
       <a class="button" href="/accounting/">Accounting · Nguyên lý kế toán ↗</a>
+      <a class="button" href="/auditing/">Auditing · Nguyên lý kiểm toán ↗</a>
       <a class="button" href="/cognitive/">Cognitive Psychology · Chú ý và ý thức ↗</a>
     </div>
     <div class="about-grid" style="display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 28px; margin-bottom: 40px;">

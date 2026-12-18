@@ -1,0 +1,119 @@
+Doanh thu và khóa sổ|Revenue cycle & cutoff|ISA 240 · ISA 330
+Mộc ghi doanh thu 280 triệu ngày 29/12. Hợp đồng chuyển quyền khi khách ký nhận. Tài liệu nào quyết định kỳ ghi nhận?
+Hóa đơn điện tử|Hóa đơn lập 29/12, ngay khi đóng gói xong.
+Phiếu xuất kho|Xe rời kho ngày 30/12.
+Biên bản nhận hàng|Khách kiểm đủ và ký nhận ngày 03/01 năm sau, không có bàn giao nào sớm hơn.
+3|Ghi tháng 12 theo hóa đơn|Chuyển doanh thu sang tháng 1|2|Theo giả định, quyền kiểm soát chuyển ngày 03/01. Giảm doanh thu và phải thu tháng 12, đồng thời khôi phục hàng đang đi đường và đảo giá vốn nếu đã ghi.
+Theo một đơn hàng|Theo từ phê duyệt tín dụng, đặt hàng, giao, lập hóa đơn, ghi sổ chi tiết đến thu tiền. Tách phê duyệt giá khỏi giao hàng và thu tiền. Đối chiếu dãy số phiếu giao với hóa đơn để tìm bỏ sót, đối chiếu ngược doanh số với chứng từ giao để tìm ghi khống.
+Hai phía của ngày chốt|Lấy giao dịch ở cả hai phía ngày 31/12 theo độ trễ giao hàng. So điều khoản chuyển quyền, ngày xuất, ngày nhận, ngày lập hóa đơn và ngày ghi sổ. Đối chiếu số phiếu cuối với hồ sơ kiểm kê. Không mặc định ngày xuất hay ngày thu quyết định doanh thu.
+Giao dịch phức tạp|Kiểm tra phụ lục, quyền trả lại, chiết khấu theo sản lượng, ký gửi, hàng giữ hộ và nghĩa vụ bảo trì riêng. Đọc phiếu giảm giá và hàng trả đầu kỳ sau. Nếu bán 280, giá vốn 180 đều ghi sớm, lợi nhuận đang cao 100 dù doanh thu sai 280.
+
+Phải thu và thư xác nhận|Receivables & external confirmations|ISA 505 · ISA 540
+Khách hàng im lặng trước hai thư xác nhận dương tính về số dư 160 triệu. Thủ tục thay thế nào hữu ích nhất cho tính hiện hữu của khoản này?
+Đối chiếu thu sau kỳ|Sao kê nhận 160 từ đúng khách, ghi rõ số hóa đơn. Phiếu nhận xác nhận hàng giao trước ngày chốt.
+Bảng tuổi nợ|Kế toán xếp khách vào nhóm chưa quá hạn.
+Thư nhắc nợ nội bộ|Trưởng phòng đã yêu cầu nhân viên gọi khách.
+1|Ghi nhận bằng chứng thay thế và đánh giá tiếp|Xem im lặng là xác nhận đồng ý|1|Liên kết tiền thu với đúng khoản cũ giúp tránh nhầm tiền cho đơn mới. Nếu phản hồi trực tiếp là điều kiện cần để có bằng chứng thích hợp thì thủ tục thay thế không đủ cho mục tiêu đó.
+Kiểm soát quá trình xác nhận|Tự chọn đối tượng, xác minh địa chỉ, thiết kế và gửi yêu cầu, kiểm soát đường trả lời. Xác nhận dương tính cần phản hồi đồng ý hoặc bất đồng. Thư để trống số yêu cầu người nhận tự điền, giảm nguy cơ đồng ý máy móc nhưng có thể giảm hồi đáp.
+Khi có ngoại lệ|Xác minh phản hồi điện tử, đối chiếu khoản đang chuyển và hàng trả. Nếu ban giám đốc ngăn gửi, tìm lý do, đánh giá rủi ro gian lận, thử thay thế và cân nhắc báo quản trị. Chỉ dùng xác nhận âm tính làm thủ tục cơ bản duy nhất khi đủ điều kiện nghiêm ngặt về rủi ro thấp, kiểm soát, tính đồng nhất và phản hồi.
+Định giá số dư|Tính lại tuổi nợ từ ngày đến hạn, kiểm tra thu sau kỳ, tranh chấp và triển vọng từng nhóm khách. Với thương phiếu, xem bản gốc, kỳ hạn, lãi dồn tích và việc cầm cố hay chuyển nhượng. Xác nhận nợ gốc không tự chứng minh khả năng thu đủ.
+
+Mua hàng và nợ chưa ghi|Purchases & unrecorded liabilities|ISA 330 · ISA 500
+Chi phí tháng 12 có thể bị dời sang năm tới. Tổng thể nào giúp tìm nghĩa vụ chưa hiện trên sổ phải trả?
+Các khoản phải trả đã ghi|100 dòng được chọn đều có hóa đơn.
+Danh sách chi tiền tháng 1|Ngày 08/01 trả 95 triệu cho dịch vụ đã nghiệm thu tháng 12. Sổ cuối năm chưa ghi dồn tích.
+Sổ bán hàng|Doanh số tháng 12 tăng mạnh.
+2|Ghi chi phí khi thanh toán|Đề nghị dồn tích 95 vào tháng 12|2|Nghĩa vụ xuất hiện khi dịch vụ hoàn thành. Ghi Nợ Chi phí và Có Phải trả 95. Tháng 1 ghi giảm nợ khi chi tiền. Mở rộng tìm kiếm quanh nhà cung cấp và kỳ liên quan.
+Dòng mua đến trả|Kiểm tra đề nghị mua, đơn đặt hàng, phiếu nhận và hóa đơn. Đối chiếu ba bên trước khi duyệt chi, rà thay đổi dữ liệu nhà cung cấp và kiểm soát thanh toán trùng. Với dịch vụ, bằng chứng nghiệm thu quan trọng hơn phiếu nhập vật tư.
+Tìm ngoài sổ|Bắt đầu từ thanh toán sau kỳ, phiếu nhận chưa ghép hóa đơn, hóa đơn đến muộn, sao kê nhà cung cấp và thư luật sư. Chọn cả nhà cung cấp giao dịch lớn nhưng số dư bằng 0. Mở rộng khoảng tìm kiếm dựa trên thời gian thanh toán thông thường và dấu hiệu chậm ghi.
+Phân loại và thời điểm|Nếu hàng đã thuộc quyền đơn vị trước ngày chốt nhưng chưa bán, ghi tăng tồn và nợ, chưa chắc làm giảm lãi. Dịch vụ đã dùng lại tác động ngay vào chi phí. Tách trả trước, nợ thương mại, đề nghị bù trừ và nghĩa vụ bằng ngoại tệ.
+
+Kiểm kê hàng tồn và giá vốn|Inventory attendance & costing|ISA 501 · ISA 500
+Kho đếm được 120 kiện. Mục tiêu là phát hiện kiện có thật nhưng bị bỏ khỏi danh sách kiểm kê. Chọn hướng nào?
+Danh sách ra kệ|Các mã đã ghi đều được tìm thấy trên kệ.
+Tính lại tổng trên phiếu|Phép cộng của thủ kho khớp 120.
+Từ kệ vào danh sách|Có 6 kiện tại khu nhận hàng chưa vào danh sách, cần xác định quyền sở hữu.
+3|Kiểm tra phiếu nhận và hàng giữ hộ|Cộng ngay 6 kiện vào tồn|1|Quan sát giải quyết sự hiện diện vật chất. Nếu là hàng khách gửi, cộng vào sẽ ghi thừa. Xem hợp đồng và quyền kiểm soát trước khi đối chiếu số cuối.
+Trước và trong ngày đếm|Đánh giá hướng dẫn đếm, kho trọng yếu, hàng đang luân chuyển và mã phiếu. Khi tồn trọng yếu, tham dự kiểm kê trừ trường hợp không thể thực hiện theo chuẩn mực. Quan sát cách quản lý đếm, kiểm tra tình trạng, đếm thử hai chiều và giữ thông tin nhận dạng để đối chiếu.
+Nối tới ngày báo cáo|Đối chiếu kết quả đếm thử với bảng cuối đã chỉnh, kiểm tra mọi điều chỉnh và phiếu nhập xuất giáp ngày. Nếu đếm sớm, cộng nhập trừ xuất giữa hai ngày và thử biến động đó. Với hàng ở kho ngoài, xác nhận trực tiếp hoặc kiểm tra thích hợp theo rủi ro.
+Từ lượng đến giá|Thử hóa đơn mua, tính lại FIFO hay bình quân, phân bổ chi phí chung và đánh giá dở dang. So với giá trị thuần có thể thực hiện nếu khuôn khổ yêu cầu. Khi tồn cuối ghi cao 30, giá vốn thường thấp 30 và lãi trước thuế cao 30 nếu yếu tố khác giữ nguyên.
+
+Tiền lương và nhân sự|Payroll & personnel cycle|ISA 315 · ISA 330
+Chi phí nhân công tăng dù số người đi làm giảm. Để tìm nhân viên đã nghỉ nhưng vẫn nhận lương, ghép tệp nào?
+Hồ sơ nghỉ việc và lệnh trả|Mã NV41 đã nghỉ từ tháng 8 vẫn nhận lương đều đến tháng 12. Không có quyết định trợ cấp trong hồ sơ.
+Bảng lương và sổ cái|Tổng hai bên khớp vì cùng lấy từ phần mềm lương.
+Ngân sách nhân công|Chi cả năm chưa vượt dự toán.
+1|Điều tra người hưởng và các khoản sau ngày nghỉ|Xác nhận toàn bộ vì sổ khớp|1|Loại trừ khoản quyết toán hợp lệ, xác minh chủ tài khoản và người duyệt thay đổi. Nếu có bốn kỳ chi sai 12 mỗi kỳ, lượng tiền liên quan là 48 trước xem xét thu hồi và phân loại.
+Phân nhiệm trong chu trình|Nhân sự phê duyệt tuyển, nghỉ và mức lương. Quản lý xác nhận thời gian. Kế toán tính lương và khấu trừ. Người độc lập duyệt tệp ngân hàng. Kiểm tra phản hồi ngân hàng và đối soát khoản bị trả lại để tìm thay đổi sau khi duyệt.
+Kiểm tra lại một người|Đối chiếu hợp đồng, ngày công, giờ làm thêm với quy định, tính lại lương gộp, các khoản người lao động chịu, phần doanh nghiệp chịu và thực lĩnh. Lần từ phân xưởng lên danh sách để tìm thiếu, từ danh sách về hồ sơ để kiểm tra thực có.
+Điểm cắt kỳ|Kiểm tra ngày công đã làm chưa trả, thưởng theo nghĩa vụ hiện tại, phép tích lũy và khoản phải nộp. Xem nhân công trực tiếp phân vào hàng dở dang hay chi phí kỳ. Dùng tài khoản nhận lương trùng làm tín hiệu, xác minh trường hợp hợp pháp trước khi kết luận.
+
+Tiền và đối chiếu ngân hàng|Cash, bank reconciliation & transfers|ISA 505 · ISA 330
+Mộc chuyển 300 triệu giữa hai ngân hàng sát ngày khóa sổ. Tài liệu nào phát hiện cùng một khoản bị tính hai lần?
+Giấy báo Có bên nhận|Bên nhận ghi tăng ngày 31/12.
+Bảng chuyển tiền liên ngân hàng|Sổ bên nhận ghi tăng 31/12, sổ bên gửi ghi giảm 02/01. Sao kê bên gửi đã giảm từ 31/12.
+Phiếu thu bán lẻ|Tổng doanh thu tiền mặt khớp báo cáo thu ngân.
+2|Không ảnh hưởng vì cùng chủ tài khoản|Điều tra ghi trùng tiền 300 cuối kỳ|2|Kiểm tra bốn ngày ghi sổ và sao kê hai bên. Trong tình huống này cả hai sổ cùng chứa 300 cuối kỳ. Xác định tài khoản đối ứng trước khi đề nghị sửa và đánh giá chủ ý.
+Đối chiếu hai phía|Từ số dư sao kê cộng tiền đang chuyển vào, trừ séc đã phát hành chưa trình và xử lý lỗi ngân hàng. Từ sổ thêm khoản ngân hàng thu hộ, trừ phí, séc bị trả và sửa lỗi đơn vị. Hai số phải gặp nhau, chưa đủ nếu khoản treo không có thật.
+Tìm khoản treo giả|Lấy xác nhận ngân hàng do nhóm kiểm soát, đối chiếu sao kê sau kỳ, ngày nộp tiền và séc được thanh toán. Với tài khoản đóng trong năm, xem dấu hiệu nợ, bảo lãnh và cầm cố còn lại. Kiểm kê tiền mặt bất ngờ và đồng thời nếu có thể chuyển tiền giữa quỹ.
+Hai kiểu che giấu|Ghi nhận chuyển tiền lệch kỳ có thể làm tiền xuất hiện hai lần. Biển thủ thu nợ có thể bị che bởi dùng tiền khách sau bù khách trước. Đối chiếu ngày và tên trên giấy nộp với chi tiết phải thu, xác nhận khách và điều tra độ trễ có hệ thống.
+
+Tài sản dài hạn và chi phí|PPE, intangibles & expenses|ISA 500 · ISA 540
+Mộc vốn hóa 120 triệu cho một dự án nâng cấp. Bằng chứng nào giúp tách chi phí kỳ khỏi nguyên giá?
+Đề nghị đầu tư|Ban giám đốc phê duyệt ngân sách 120.
+Bảng khấu hao|Phần mềm đang phân bổ 120 trong năm năm.
+Biên bản nghiệm thu chi tiết|90 triệu lắp bộ phận đủ điều kiện ghi nhận, 30 triệu đào tạo nhân viên sau khi máy sẵn sàng.
+3|Loại 30 đào tạo khỏi nguyên giá|Giữ 120 do được phê duyệt|1|Trong ví dụ theo IAS 16, đào tạo được ghi chi phí. Xem lại khấu hao trên phần ghi thừa và giá trị còn lại của bộ phận cũ cần loại bỏ. Quyết định đầu tư không quyết định chính sách ghi nhận.
+Bảng biến động|Nối nguyên giá đầu kỳ, tăng mới, chuyển từ xây dựng dở dang, giảm do bán và số cuối. Lập bảng tương tự cho hao mòn. Từ sổ xuống nhà máy để tìm tài sản không còn, từ hiện trường và chi phí sửa chữa về sổ để tìm tài sản bỏ sót.
+Ngày bắt đầu và phương pháp|Kiểm tra khi tài sản sẵn sàng sử dụng, giá trị thu hồi và thời gian hữu ích theo từng bộ phận. Tính lại theo thời gian hoặc sản lượng. Với tài nguyên, kiểm tra trữ lượng và sản lượng khai thác. Với tài sản vô hình, kiểm tra quyền pháp lý và điều kiện vốn hóa chi phí phát triển.
+Giảm và suy giảm|Đối chiếu hợp đồng bán, tiền thu và xóa nguyên giá cùng hao mòn. Kiểm tra máy ngừng chạy, công nghệ lỗi thời, kế hoạch đóng cơ sở và dự báo dòng tiền. Phân tích tài khoản bảo trì, thuê và phí tư vấn để tìm chi phí vốn hóa sai hoặc nợ chưa ghi.
+
+Đầu tư và công cụ tài chính|Investments & fair value|ISA 505 · ISA 540
+Đơn vị nắm 10.000 cổ phiếu có thị trường hoạt động. Để thử định giá cuối năm, dùng nguồn nào?
+Giá đóng cửa độc lập|Giá trên thị trường chính là 21.000 đồng mỗi cổ phiếu tại ngày đo lường, sổ dùng 24.000.
+Giấy lưu ký|Xác nhận đúng 10.000 cổ phiếu thuộc tài khoản của Mộc.
+Giấy báo cổ tức|Tiền đã về đúng tỷ lệ công bố.
+1|Xác nhận giá vì lượng đúng|Điều tra chênh giá trị 30 triệu|2|Giá trị theo giá niêm yết là 210 triệu, sổ 240. Kiểm tra mã, thời điểm, cơ sở đo lường và nơi ghi chênh lệch vào lãi lỗ hay thu nhập toàn diện khác theo phân loại.
+Tách quyền và đo lường|Xác nhận chứng khoán với bên lưu ký, xem quyền định đoạt và điều khoản thế chấp. Đối chiếu mua bán giáp kỳ với báo cáo môi giới, ngày giao dịch và ngày thanh toán theo chính sách. Kiểm tra thu nhập lãi và cổ tức tách khỏi tiền bán.
+Mức độ quan sát được|Với giá niêm yết tài sản đồng nhất trên thị trường hoạt động, thử nguồn và ngày giá. Với dữ liệu quan sát gián tiếp, kiểm tra tính so sánh và điều chỉnh. Khi đầu vào khó quan sát, kiểm tra mô hình, độ nhạy, thiên lệch và nhu cầu chuyên gia.
+Rủi ro phức tạp|Tìm hợp đồng phái sinh qua xác nhận ngân hàng và biên bản quản trị kể cả khi giá trị ban đầu nhỏ. Xem mục đích, đối tác, tài sản bảo đảm và điều kiện áp dụng kế toán phòng ngừa. Kiểm tra thuyết minh rủi ro tín dụng, thị trường và thanh khoản.
+
+Vay nợ, thuê và vốn chủ|Financing & capital cycle|ISA 505 · ISA 570
+Khoản vay 900 triệu còn ba năm theo lịch gốc. Để đánh giá phân loại nợ cuối năm theo IAS 1, cần đọc gì?
+Lịch trả gốc cũ|Lịch dự kiến không yêu cầu trả trong 12 tháng tới.
+Hợp đồng và thư miễn trừ|Đơn vị vi phạm điều kiện ngày 31/12 làm nợ thành phải trả theo yêu cầu. Ngân hàng chỉ cấp miễn trừ lần đầu vào tháng 2.
+Sổ cổ đông|Không có tăng vốn trong năm.
+2|Giữ dài hạn vì ngân hàng đã đồng ý sau đó|Xem xét phân loại ngắn hạn tại 31/12|2|Với các giả định này đơn vị không có quyền trì hoãn thanh toán ít nhất 12 tháng tại ngày chốt. Đánh giá sự kiện sau kỳ, thông tin cần công bố và hệ quả với dòng tiền.
+Tìm nguồn tài trợ|Đọc biên bản hội đồng, xác nhận với bên cho vay, rà thu chi lãi và tài sản thế chấp. Lập bảng đầu kỳ cộng giải ngân, lãi vốn hóa vào dư nợ, biến động tỷ giá, trừ trả nợ. Tính lại lãi theo dư nợ và thời gian, kiểm tra điều khoản hạn chế.
+Tìm thuê bị bỏ sót|Rà chi định kỳ, hợp đồng dịch vụ có tài sản xác định và quyền kiểm soát sử dụng. Kiểm tra kỳ thuê, quyền gia hạn, suất chiết khấu, hiện giá khoản chưa trả và đối chiếu quyền sử dụng. Phân tách tiền gốc và lãi trong bảng theo dõi.
+Vốn và phân phối|Đối chiếu phát hành, mua lại, quyền chọn và chia cổ tức với nghị quyết, xác nhận đăng ký, dòng tiền và giới hạn pháp lý. Tính lại cổ phiếu bình quân cho EPS. So thay đổi lợi nhuận giữ lại với lãi kỳ, cổ tức và điều chỉnh hồi tố.
+
+Dự phòng, thuế và tranh chấp|Contingencies, litigation & tax|ISA 501 · ISA 250
+Một vụ kiện từ tháng 9 chưa xuất hiện trong báo cáo. Tìm đánh giá độc lập về khả năng chi trả ở đâu?
+Sổ cái dự phòng|Chưa ghi khoản nào.
+Dự toán tiền|Giám đốc không phân bổ tiền cho vụ kiện.
+Thư luật sư gửi trực tiếp|Nghĩa vụ hiện tại từ sự kiện đã xảy ra, khả năng phải chi cao và ước tính tốt nhất đáng tin cậy là 75 triệu.
+3|Đánh giá ghi dự phòng 75|Chờ phán quyết cuối mới xét|1|Theo giả định IAS 37 đã thỏa điều kiện ghi dự phòng. Xem phạm vi thư, thời điểm cập nhật, độ bất định và yêu cầu thuyết minh. Giải trình miệng không đủ để gạt thư luật sư.
+Tìm nghĩa vụ chưa lộ diện|Hỏi quản lý và pháp chế, đọc biên bản họp, thư cơ quan quản lý, phí luật sư, bảo lãnh và nghĩa vụ hợp đồng. Khi có rủi ro thích hợp, sắp xếp thư do quản lý chuẩn bị và nhóm gửi trực tiếp cho cố vấn ngoài theo thủ tục áp dụng.
+Ba cách xử lý|Phân biệt nghĩa vụ hiện tại cần dự phòng, nghĩa vụ có thể cần thuyết minh và trường hợp dòng ra rất khó xảy ra. Với quần thể bảo hành lớn, cân nhắc giá trị kỳ vọng. Với vụ kiện riêng, đánh giá các kết quả có thể, thời điểm và chiết khấu nếu trọng yếu.
+Đối chiếu thuế|Nối lãi kế toán sang thu nhập chịu thuế, tách chênh vĩnh viễn khỏi tạm thời. So số dư kế toán với cơ sở thuế, kiểm tra thuế suất áp dụng khi đảo và khả năng thu hồi tài sản thuế hoãn lại. Đọc biên bản thanh tra và xem nghĩa vụ chưa chắc chắn.
+
+Ước tính và thiên lệch|Accounting estimates & bias|ISA 540 sửa đổi · ISA 620
+Dự phòng nợ xấu ghi 40 triệu. Để phản biện giả định lịch sử còn phù hợp, chọn dữ liệu nào?
+Dòng thu và thông tin ngành|Khách lớn mất khả năng thanh toán từ trước ngày chốt. Khoảng độc lập có đủ căn cứ là 65–85 triệu.
+Bản in công thức|Bảng tính không có lỗi cộng.
+Thư của giám đốc|Giám đốc muốn giữ tỷ lệ cũ.
+1|Ghi nhận chênh tối thiểu 25 để đánh giá|Mặc định sai 45 vì phải dùng cận trên|1|Nếu khoảng của nhóm chỉ chứa các giá trị hợp lý và số quản lý nằm ngoài, khoảng cách đến điểm hợp lý gần nhất là 25. Xem thêm thuyết minh bất định và thiên lệch tích lũy.
+Ba nguồn bất định|Tách phương pháp, giả định quan trọng và dữ liệu. Công thức đúng vẫn cho kết quả sai nếu lấy nhầm nhóm nợ. Đánh giá độ phức tạp, chủ quan, thay đổi và khoảng kết quả có thể. Phân biệt sai sót với thay đổi do thông tin mới.
+Ba cách đáp ứng|Dùng bằng chứng từ sự kiện đến ngày báo cáo kiểm toán, thử quy trình ước tính của ban giám đốc hoặc xây điểm hay khoảng độc lập, có thể kết hợp. Đánh giá nguồn dữ liệu và tính phù hợp của mô hình, kiểm tra nhất quán với ngân sách, công suất và hợp đồng.
+Tìm thiên lệch|So ước tính kỳ trước với kết quả thực để nhận diện xu hướng, tránh dùng thông tin về sau để phán xét vô điều kiện. Nhiều lựa chọn sát cùng một phía của các khoảng hợp lý có thể cho thấy thiên lệch. Đánh giá ảnh hưởng cộng dồn và nhu cầu chuyên gia.
+
+Bên liên quan và giao dịch bất thường|Related parties|ISA 550 · ISA 240
+Một nhà cung cấp mới nhận 70% đơn mua mà không qua đấu giá. Để kiểm tra khả năng có quan hệ chưa công bố, xem gì trước?
+Hóa đơn mua|Mã số hóa đơn hợp lệ.
+Đăng ký sở hữu và biên bản họp|Nhà cung cấp thuộc quyền kiểm soát của vợ tổng giám đốc. Danh sách bên liên quan chưa nêu quan hệ này.
+Phiếu nhập kho|Hàng đã về đủ.
+2|Bỏ qua quan hệ vì hàng đã về|Mở rộng tìm giao dịch và đánh giá công bố|2|Tính có thật của hàng và tính đầy đủ thuyết minh là hai cơ sở dẫn liệu khác nhau. Kiểm tra định nghĩa bên liên quan của khuôn khổ, số dư, cam kết, điều kiện giá và người phê duyệt.
+Lập bản đồ quan hệ|Bắt đầu từ cấu trúc sở hữu, quyền kiểm soát và ảnh hưởng, nhân sự quản lý chủ chốt cùng người thân liên quan. So khai báo với hồ sơ đăng ký, xác nhận ngân hàng, luật sư và biên bản quản trị. Địa chỉ trùng chỉ là tín hiệu để kiểm chứng.
+Giao dịch ngoài thông lệ|Xác định giao dịch trọng yếu với bên liên quan ngoài hoạt động bình thường là rủi ro đáng kể. Đọc thỏa thuận gốc và phụ lục, đánh giá mục đích kinh tế, thẩm quyền và dòng tiền vòng. Nếu đơn vị tuyên bố giá thị trường, tìm bằng chứng về điều khoản tương đương.
+Khi phát hiện quan hệ mới|Thông báo cho nhóm, yêu cầu ban giám đốc xác định đầy đủ giao dịch, tìm nguyên nhân kiểm soát không phát hiện. Rà các bên khác và nguy cơ che giấu có chủ ý. Đối chiếu số phải thu, phải trả, phân phối lợi ích và khoản bảo lãnh không thu phí.

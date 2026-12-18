@@ -1,0 +1,79 @@
+Bản chất của kiểm toán|Assurance & agency|ISA 200 · Khung đảm bảo
+Ngân hàng muốn biết liệu báo cáo năm của Mộc có đáng tin trước khi gia hạn khoản vay. Hồ sơ nào xác định điều kiểm toán viên thực sự cam kết?
+Dự toán dòng tiền|Ban giám đốc kỳ vọng doanh số tăng 20%. Dự báo tương lai chưa thuộc phạm vi được thuê.
+Thư hợp đồng|Đối tượng là bộ báo cáo tài chính theo khuôn khổ đã xác định. Mục tiêu là đảm bảo hợp lý về sai sót trọng yếu.
+Hạn mức tín dụng|Ngân hàng cân nhắc cấp 800 triệu. Đây là quyết định sử dụng thông tin.
+2|Bảo đảm Mộc trả được nợ|Đưa ý kiến về báo cáo năm|2|Chất lượng thông tin và khả năng trả nợ là hai câu hỏi khác nhau. Ngân hàng còn phải đánh giá dòng tiền, tài sản bảo đảm và điều kiện ngành.
+Vì sao cần bên độc lập?|Người quản lý có thông tin mà chủ vốn không quan sát được. Thưởng theo lợi nhuận còn làm lợi ích hai bên lệch nhau. Kiểm toán giảm rủi ro thông tin bằng cách đối chiếu phát biểu của người lập với tiêu chí thích hợp và bằng chứng có thể kiểm tra.
+Năm thành phần|Một hợp đồng đảm bảo có quan hệ ba bên, đối tượng phù hợp, tiêu chí thích hợp, bằng chứng đầy đủ và thích hợp, cùng báo cáo bằng văn bản. Xác định rõ bên chịu trách nhiệm, người sử dụng dự kiến và người hành nghề. Tiêu chí cần phù hợp, đầy đủ, đáng tin, trung lập và dễ hiểu.
+Khoảng cách kỳ vọng|Đảm bảo hợp lý là mức cao nhưng vẫn còn rủi ro do ước tính, chọn mẫu, thông đồng và giới hạn của bằng chứng. Đảm bảo có giới hạn dùng thủ tục ít sâu hơn và kết luận theo dạng liệu có điều gì khiến người hành nghề cho rằng thông tin sai trọng yếu. Trách nhiệm lập báo cáo luôn thuộc đơn vị.
+
+Nghề nghiệp và chuẩn mực|Professional standards|ISA 200 · ISA 210
+Mộc lập báo cáo theo chuẩn mực địa phương. Một trợ lý đề nghị thay chính sách hàng tồn kho chỉ vì nhóm làm việc theo ISA. Tra cứu gì trước?
+Khuôn khổ lập báo cáo|Hợp đồng xác định khuôn khổ địa phương được chấp nhận và áp dụng cho kỳ này.
+Sổ tay phương pháp|Công ty kiểm toán dùng một phần mềm hồ sơ chung cho nhiều nước.
+Lịch kiểm kê|Ngày đếm hàng đã thống nhất với thủ kho.
+1|Đo sai sót theo khuôn khổ đã chọn|Dùng ISA để định giá hàng|1|Chuẩn mực kế toán quy định cách đo lường. Chuẩn mực kiểm toán điều chỉnh cách nhóm thu thập bằng chứng và hình thành ý kiến.
+Ai đặt ra quy tắc?|IAASB ban hành chuẩn mực quốc tế về kiểm toán, đảm bảo và quản lý chất lượng. IESBA xây dựng quy tắc đạo đức. Cơ quan có thẩm quyền từng nước quy định việc áp dụng, cấp phép và giám sát. Khi học bối cảnh Mỹ, phân biệt PCAOB đối với cuộc kiểm toán thuộc thẩm quyền với ASB của AICPA trong khu vực ngoài phạm vi đó.
+Đọc một ISA|Bắt đầu từ phạm vi và ngày hiệu lực, đọc mục tiêu, định nghĩa, yêu cầu và hướng dẫn áp dụng cùng nhau. Xác định yêu cầu nào có điều kiện. Khi gặp ngoại lệ hiếm cần đi khác một thủ tục bắt buộc, phải có thủ tục thay thế đạt mục đích và hồ sơ giải thích theo chuẩn mực.
+Ba loại câu hỏi|Kiểm toán tài chính xét báo cáo theo tiêu chí lập báo cáo. Kiểm toán tuân thủ xét hành vi theo luật hoặc hợp đồng. Kiểm toán hoạt động xét tính kinh tế, hiệu suất và hiệu lực. Một kho có thể ghi giá đúng, mua sai thẩm quyền và vận hành lãng phí cùng lúc.
+
+Đạo đức và tính độc lập|Ethics & independence|IESBA Code · Phần 1 và 4A
+Trợ lý được phân công kiểm toán Mộc vừa mua cổ phần trực tiếp của Mộc. Tài liệu nào xác minh nguy cơ rõ nhất?
+Điểm đánh giá năm|Trợ lý có kết quả công việc tốt.
+Cam kết miệng|Trợ lý hứa không thiên vị khách hàng.
+Sao kê lưu ký|Trợ lý vẫn nắm cổ phần trực tiếp khi chuẩn bị tham gia nhóm.
+3|Tạm dừng phân công và xử lý lợi ích bị cấm|Chỉ yêu cầu một người đọc lại|1|Soát xét thêm không loại bỏ lợi ích tài chính trực tiếp bị cấm với thành viên nhóm. Báo bộ phận độc lập, xem việc thoái vốn hoặc loại khỏi nhóm và đánh giá vi phạm đã phát sinh.
+Năm nguyên tắc|Chính trực, khách quan, năng lực và sự thận trọng nghề nghiệp, bảo mật, tư cách nghề nghiệp là nền tảng. Độc lập gồm cả độc lập trong tư tưởng và biểu hiện bên ngoài. Hỏi liệu bên thứ ba hợp lý có đủ thông tin còn tin vào sự khách quan hay không.
+Nhận diện nguy cơ|Tự lợi khi phụ thuộc phí, tự kiểm tra khi đánh giá công việc mình đã lập, bênh vực khi quảng bá cổ phiếu khách hàng, thân thuộc do quan hệ lâu năm và bị đe dọa khi khách ép thay kết luận. Một sự kiện có thể tạo nhiều nguy cơ.
+Xử lý trong hồ sơ|Đánh giá mức chấp nhận, loại bỏ nguyên nhân, áp dụng biện pháp bảo vệ hữu hiệu nếu được phép hoặc từ chối hay chấm dứt công việc. Ghi kết luận, trao đổi và căn cứ. Kiểm tra quy tắc chặt hơn đối với đơn vị có lợi ích công chúng, dịch vụ ngoài kiểm toán, phí và luân chuyển nhân sự.
+
+Trách nhiệm pháp lý|Legal liability & due care|ISA 200 · ISA 250
+Sau khi Mộc mất khách hàng lớn, bên cho vay đòi bồi thường. Muốn đánh giá nhóm đã thận trọng tại ngày ký hay chưa, ưu tiên xem gì?
+Giá cổ phiếu hôm nay|Mức giá giảm mạnh sau khi tin xấu xuất hiện.
+Hồ sơ tại ngày báo cáo|Nhóm đã nhận cảnh báo trước khi ký nhưng không lưu bất kỳ đánh giá hay thủ tục tiếp theo nào.
+Dự báo ngành năm tới|Giới phân tích hiện dự đoán suy thoái.
+2|Kết luận ngay nhóm phải bồi thường|Điều tra thiếu sót và quan hệ nhân quả|2|Cảnh báo chưa được xử lý là điểm cần làm rõ. Trách nhiệm trước một người cho vay cụ thể còn tùy nghĩa vụ pháp lý, hành vi, sự phụ thuộc vào báo cáo và nguyên nhân thiệt hại.
+Tách các căn cứ|Trách nhiệm hợp đồng xuất phát từ cam kết với khách hàng. Trách nhiệm ngoài hợp đồng với bên thứ ba và trách nhiệm theo luật chứng khoán tùy khu vực pháp lý. Kỷ luật nghề nghiệp, xử phạt hành chính và trách nhiệm hình sự có căn cứ riêng. Không suy diễn một chế độ pháp luật cho mọi nước.
+Lập luận về sơ suất|Phân tích nghĩa vụ, mức thận trọng được kỳ vọng, hành vi vi phạm, quan hệ nhân quả và thiệt hại. Tách tổn thất do biến động kinh doanh khỏi tổn thất gắn với báo cáo sai. Phân biệt sơ suất với cố tình xuyên tạc và kiểm tra ai có nghĩa vụ chứng minh.
+Phòng ngừa và phản ứng|Chọn khách hàng thận trọng, thống nhất phạm vi, bố trí chuyên môn và lưu bằng chứng phản biện. Nếu có tranh chấp, bảo toàn hồ sơ gốc, chuyển vấn đề cho người có trách nhiệm và tư vấn pháp lý. Mọi bổ sung cần có lý do, ngày và người thực hiện.
+
+Quản lý chất lượng|Quality management|ISQM 1 · ISQM 2 · ISA 220 sửa đổi
+Hợp đồng cần soát xét chất lượng độc lập. Ban giám đốc muốn nhận báo cáo ngay sáng nay. Kiểm tra điều kiện phát hành nào?
+Nhật ký soát xét|Người soát xét còn câu hỏi trọng yếu về định giá và chưa xác nhận hoàn tất.
+Bảng chấm công|Nhóm đã dùng hết số giờ theo ngân sách.
+Phiếu thanh toán|Khách hàng đã trả phí theo hợp đồng.
+1|Chờ giải quyết và hoàn tất soát xét|Ký rồi hoàn tất sau|1|Ngày báo cáo không được sớm hơn việc hoàn tất soát xét chất lượng bắt buộc. Xử lý bất đồng và cung cấp căn cứ trước khi người phụ trách xác định đủ điều kiện ký.
+Ở cấp công ty|ISQM 1 đặt mục tiêu chất lượng, nhận diện rủi ro và thiết kế phản ứng. Hệ thống bao gồm quản trị, đạo đức, chấp nhận khách hàng, thực hiện hợp đồng, nguồn lực, thông tin, quy trình đánh giá rủi ro và giám sát khắc phục. Ví dụ, sai lặp lại do mẫu hồ sơ cũ cần sửa mẫu và kiểm tra hiệu quả.
+Ở cấp hợp đồng|Thành viên phụ trách chịu trách nhiệm tổng thể về chất lượng. Phân công theo năng lực, hướng dẫn, giám sát, soát xét xét đoán quan trọng và tổ chức tham vấn. Nếu chuyên gia dùng mô hình khó hiểu, nhóm vẫn phải hiểu đủ để đánh giá đầu vào và kết quả.
+Soát xét độc lập|ISQM 2 điều chỉnh việc bổ nhiệm, đủ điều kiện, thực hiện và lập hồ sơ soát xét chất lượng. Người soát xét đứng ngoài nhóm, đánh giá khách quan các xét đoán quan trọng. Phân biệt hoạt động này với kiểm tra hồ sơ sau phát hành để phát hiện nguyên nhân sai sót hệ thống.
+
+Chấp nhận và duy trì khách hàng|Client acceptance & engagement letter|ISA 210 · ISA 510
+Mộc đề nghị thuê lần đầu nhưng cấm nhóm tiếp cận mọi hồ sơ kho. Hàng tồn kho chiếm 70% tài sản. Xác minh điều gì trước khi ký?
+Mức phí dự kiến|Khách đề xuất trả thêm vì thời gian gấp.
+Số lượng chi nhánh|Có bốn kho tại ba tỉnh.
+Xác nhận phạm vi bằng văn bản|Ban giám đốc giữ nguyên hạn chế và không cho tiếp xúc thủ kho. Nhóm dự kiến không có thủ tục thay thế, ảnh hưởng có thể lan tỏa.
+3|Ký trước và dự kiến ngoại trừ|Từ chối nếu luật không buộc nhận|2|Hạn chế do ban giám đốc áp đặt trước khi nhận, dự kiến dẫn đến từ chối đưa ý kiến, thường ngăn nhận hợp đồng tự nguyện. Cần trao đổi để gỡ bỏ giới hạn trước.
+Điều kiện tiên quyết|Xác định khuôn khổ có thể chấp nhận. Ban giám đốc thừa nhận trách nhiệm lập báo cáo, kiểm soát cần thiết và cung cấp thông tin, tài liệu bổ sung cùng quyền tiếp cận người thích hợp. Kiểm tra tính chính trực, độc lập, nhân lực, thời hạn và khả năng sử dụng chuyên gia.
+Thư hợp đồng|Nêu mục tiêu, phạm vi, trách nhiệm hai bên, khuôn khổ, hình thức báo cáo dự kiến và khả năng báo cáo thực tế khác dự kiến. Với khách cũ, xem thay đổi sở hữu, quản lý hay luật có làm điều khoản cũ không còn phù hợp. Làm rõ lý do nếu khách đề nghị giảm mức đảm bảo.
+Năm đầu tiên|Theo yêu cầu đạo đức và bảo mật, xin phép trao đổi với kiểm toán viên tiền nhiệm. Đối chiếu số đầu kỳ với số cuối kỳ đã chốt, xem chính sách và đọc báo cáo trước. Thu tiền sau kỳ hỗ trợ phải thu đầu kỳ nhưng kiểm kê cuối năm chưa tự chứng minh hàng đầu năm.
+
+Cơ sở dẫn liệu và hướng kiểm tra|Assertions, vouching & tracing|ISA 315 sửa đổi · ISA 330
+Thưởng phụ thuộc doanh số. Nhóm nghi một phần doanh thu ghi trên sổ chưa phát sinh. Bắt đầu từ đâu?
+Từ phiếu giao tới sổ|Cách này tìm phiếu đã giao nhưng còn thiếu trên sổ.
+Từ sổ tới bên nhận|Dòng doanh thu 280 triệu đã ghi nhưng khách phủ nhận từng nhận hàng.
+Từ tổng sổ tới bảng cân đối|Tổng số giữa hai báo cáo khớp vì cùng xuất phát từ một cơ sở dữ liệu.
+2|Điều tra khả năng ghi khống|Kết luận đã kiểm tra đủ tính đầy đủ|1|Xuất phát từ giao dịch đã ghi giúp kiểm tra phát sinh. Xác thực phản hồi của khách, kiểm tra điều khoản và giao nhận trước khi kết luận sai sót.
+Giao dịch và thuyết minh|Hỏi giao dịch có phát sinh và thuộc đơn vị, đã ghi đủ, chính xác, đúng kỳ, đúng phân loại và được trình bày thích hợp chưa. Ví dụ bán máy ghi vào doanh thu hàng hóa có thể đúng số, đúng ngày nhưng sai phân loại.
+Số dư cuối kỳ|Xem hiện hữu, quyền và nghĩa vụ, đầy đủ, chính xác cùng đánh giá và phân bổ, phân loại và trình bày. Nhìn thấy máy trong xưởng hỗ trợ hiện hữu. Hợp đồng thuê, hóa đơn mua và đăng ký tài sản mới giúp phân tích quyền.
+Đảo chiều phép thử|Vouching lần từ sổ về bằng chứng gốc để tìm ghi thừa. Tracing lần từ nguồn độc lập tới sổ để tìm ghi thiếu. Nếu sổ chứa 100 hóa đơn và bỏ sót 5, kiểm tra cả 100 dòng trên sổ vẫn có thể bỏ qua cả 5. Chọn tổng thể theo sai sót muốn tìm.
+
+Bằng chứng và giấy tờ làm việc|Evidence & documentation|ISA 230 · ISA 500
+Giám đốc nói Mộc có 600 triệu tiền gửi tự do sử dụng. Muốn kiểm tra cả số dư và việc cầm cố, nguồn nào phù hợp nhất?
+Phản hồi trực tiếp của ngân hàng|Ngân hàng xác nhận 600, trong đó 400 đang phong tỏa bảo đảm khoản vay.
+Ảnh số dư từ kế toán|Ảnh hiển thị 600 và không có trường hạn chế sử dụng.
+Bảng cộng quỹ|Nhân viên cộng lại các tài khoản trên sổ được 600.
+1|Đóng hồ sơ vì số dư khớp|Kiểm tra phân loại và thuyết minh|2|Bằng chứng khớp về lượng tiền nhưng mâu thuẫn về quyền sử dụng. Đọc điều khoản phong tỏa, thời hạn và yêu cầu trình bày rồi đánh giá ảnh hưởng đến thanh khoản.
+Lượng và chất|Đầy đủ nói về lượng, thích hợp nói về tính liên quan và đáng tin. Tăng số bản sao cùng nguồn yếu khó chữa thiếu liên quan. Bằng chứng độc lập thu trực tiếp thường đáng tin hơn, nhưng phải đánh giá người trả lời, kênh truyền và tính xác thực.
+Chọn công cụ|Kiểm tra tài liệu hoặc tài sản, quan sát, phỏng vấn, xác nhận ngoài, tính toán lại, thực hiện lại và phân tích phục vụ mục tiêu khác nhau. Quan sát chỉ phản ánh thời điểm quan sát. Phỏng vấn riêng lẻ thường chưa đủ để kết luận kiểm soát vận hành hữu hiệu.
+Dấu vết có thể tái hiện|Ghi mục tiêu, tổng thể, cách chọn, đặc điểm nhận dạng mẫu, công việc, kết quả, mâu thuẫn và kết luận. Gắn mã tham chiếu giữa bảng tổng hợp và giấy chi tiết, người lập và soát xét cùng thời điểm. Một kiểm toán viên có kinh nghiệm chưa tham gia phải hiểu được xét đoán trọng yếu.

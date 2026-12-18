@@ -9,6 +9,7 @@ export default defineConfig({
         'storytelling/index.html',
         'investing/index.html',
         'accounting/index.html',
+        'auditing/index.html',
       ],
     },
   },
