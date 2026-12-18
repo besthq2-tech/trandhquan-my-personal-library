@@ -1,0 +1,127 @@
+Vai trò kế toán và đạo đức
+Mộc vừa nhận tiền của chủ, tiền vay và tiền đặt cọc. Ba khoản cùng tăng số dư ngân hàng. Có khoản nào là doanh thu?
+Ranh giới của đơn vị|Kế toán thu thập bằng chứng, đo lường và truyền đạt thông tin về một đơn vị cụ thể. Tách tài sản của cửa hàng khỏi tài sản cá nhân kể cả khi chỉ có một chủ. Số tiền chủ lấy trả học phí thường là khoản rút vốn của chủ doanh nghiệp cá thể. Đưa nó vào chi phí bán hàng sẽ làm sai cả biên lợi nhuận lẫn đánh giá nhân viên.
+Ai dùng con số này?|Ngân hàng xem khả năng trả nợ. Nhà đầu tư quan tâm lợi nhuận bền vững và dòng tiền tương lai. Quản lý cần lãi theo đơn hàng ngay hôm nay. Báo cáo tài chính phục vụ người dùng bên ngoài theo khuôn khổ áp dụng, còn báo cáo quản trị có thể thiết kế riêng. Kiểm toán độc lập cung cấp sự đảm bảo hợp lý, không bảo đảm tuyệt đối.
+Khi số liệu chịu áp lực|Thông tin hữu ích phải thích hợp và phản ánh trung thực. So sánh được, kiểm chứng được, kịp thời và dễ hiểu làm tăng ích lợi. Nếu quản lý đề nghị ghi trước doanh số để đạt thưởng, đối chiếu thời điểm giao hàng, giữ bằng chứng, ghi lại bất đồng và báo cáo qua tuyến giám sát thích hợp. Một khoản nhỏ vẫn trọng yếu nếu làm đổi quyết định.
+Phân loại theo bản chất|Góp vốn → vốn chủ · Vay → nợ · Khách ứng trước → nghĩa vụ giao hàng|Giả định hoạt động liên tục và chia kỳ cho phép phân bổ chi phí theo thời gian hưởng lợi. Nguồn gốc tiền và điều kiện hợp đồng quyết định cách ghi nhận.
+Mộc thu 80 vốn góp, 30 tiền vay và 10 cọc cho đơn chưa giao. Nợ phải trả tăng bao nhiêu triệu?|40|Nợ tăng 30 + 10 = 40. Vốn chủ tăng 80. Tổng tài sản tăng 120, doanh thu bằng 0. Ghi toàn bộ tiền thu thành doanh thu sẽ che giấu nghĩa vụ hoàn trả và giao hàng.
+
+Bốn báo cáo tài chính
+Vì sao một công ty có lãi trên báo cáo kết quả nhưng vẫn thiếu tiền trả lương?
+Bức ảnh và đoạn phim|Bảng tình hình tài chính đo tài sản, nợ phải trả và vốn chủ tại một ngày. Tài sản là nguồn lực kinh tế hiện tại do đơn vị kiểm soát từ sự kiện đã qua. Nợ là nghĩa vụ hiện tại phải chuyển giao nguồn lực. Vốn chủ là phần còn lại. Báo cáo kết quả kinh doanh lại đo doanh thu và chi phí trong một khoảng thời gian.
+Lần theo một đồng lợi nhuận|Lãi ròng đi vào báo cáo biến động vốn chủ. Cổ tức hay khoản rút vốn giảm trực tiếp vốn chủ. Với công ty có thu nhập toàn diện khác, phần này cần theo dõi riêng. Số dư vốn cuối nối sang bảng tình hình tài chính. Báo cáo lưu chuyển tiền giải thích thay đổi tiền qua kinh doanh, đầu tư và tài trợ. Thuyết minh cho biết chính sách và rủi ro sau các tổng số.
+Đọc thứ tự thanh khoản|Chu kỳ kinh doanh bắt đầu khi mua đầu vào và kết thúc khi thu tiền. Phân loại ngắn hạn thường xét chu kỳ thông thường hoặc 12 tháng cùng các tiêu chí cụ thể của chuẩn mực. Hàng bán chậm và khoản phải thu khó đòi làm tỷ số thanh toán hiện hành trông tốt hơn khả năng trả tiền thực tế.
+Liên kết cuối kỳ|Tài sản = Nợ phải trả + Vốn chủ|Trong ví dụ không có thu nhập toàn diện khác, vốn cuối bằng vốn đầu cộng góp mới và lãi ròng, trừ phân phối cho chủ.
+Vốn đầu 70, góp thêm 10. Doanh thu 60, chi phí 42, trả cổ tức 5. Cuối kỳ nợ 37. Tài sản cuối kỳ bằng bao nhiêu?|130|Lãi 18 làm vốn cuối thành 70 + 10 + 18 − 5 = 93. Cộng nợ 37 được 130. Chưa thể suy số dư tiền vì không biết khoản nào đã thu, đã trả.
+
+Tài khoản, ghi kép và sổ cái
+Khi mua hàng chưa trả tiền, vì sao lại ghi Có một tài khoản có tên “Phải trả”?
+Đọc chữ Nợ và Có|Nợ là bên trái của tài khoản chữ T, Có là bên phải. Tài sản, chi phí và rút vốn thường tăng bên Nợ. Nợ phải trả, vốn góp và doanh thu thường tăng bên Có. Suy ra bằng cách chuyển chi phí và phân phối sang vế trái của phương trình mở rộng. Tài khoản điều chỉnh như hao mòn lũy kế mang số dư ngược tài khoản gốc.
+Từ chứng từ tới bảng cân đối thử|Đọc hợp đồng, biên bản giao nhận và hóa đơn để xác định sự kiện. Định khoản vào nhật ký theo thời gian kèm diễn giải. Chuyển từng dòng vào sổ cái theo tài khoản, đối chiếu sổ chi tiết khách hàng, rồi lập bảng cân đối thử từ số dư cuối. Bút toán phức hợp có nhiều dòng nhưng tổng Nợ phải bằng tổng Có.
+Cân chưa chắc đúng|Bỏ sót cả nghiệp vụ, ghi hai lần hoặc ghi sai tài khoản cùng bên vẫn có thể cân. Khi lệch, đối chiếu tổng nhật ký với sổ cái, kiểm tra chuyển số dư và rà chứng từ theo trình tự. Đảo vị trí hai chữ số thường tạo ra chênh lệch chia hết cho 9, chỉ là gợi ý để tìm lỗi.
+Mua chịu 30, trả 12|Nợ Hàng hóa 30 / Có Phải trả 30 → Nợ Phải trả 12 / Có Tiền 12|Trên sổ cái phải trả, bên Có ghi nghĩa vụ phát sinh và bên Nợ ghi phần đã thanh toán. Không dùng chi phí để tất toán công nợ.
+Phải trả đầu kỳ dư Có 8. Nhập chịu 30, trả lại 3 hàng lỗi và thanh toán 12. Cuối kỳ còn nợ bao nhiêu?|23|8 + 30 − 3 − 12 = 23 dư Có. Trả lại hàng theo kê khai thường xuyên ghi Nợ Phải trả và Có Hàng hóa. Đối chiếu 23 với xác nhận của nhà cung cấp.
+
+Kế toán dồn tích và điều chỉnh
+Ngày 31/3, kỳ kế toán khép lại giữa một hợp đồng thuê và một kỳ trả lương. Phần nào thuộc tháng 3?
+Bốn trường hợp lệch thời điểm|Tiền đi trước chi phí tạo tài sản trả trước. Tiền vào trước doanh thu tạo nghĩa vụ. Chi phí đến trước tiền ra tạo khoản phải trả. Doanh thu đến trước tiền vào tạo khoản phải thu nếu quyền đòi tiền đã vô điều kiện ngoài việc chờ thời gian. Xác định phần đã tiêu dùng hoặc nghĩa vụ đã thực hiện tại ngày báo cáo.
+Từ hợp đồng đến doanh thu|Xác định hợp đồng có hiệu lực, nghĩa vụ thực hiện, giá giao dịch, phân bổ theo giá bán riêng tương đối rồi ghi khi nghĩa vụ được hoàn thành. Với dịch vụ trải đều trong thời gian, thời gian có thể đo tiến độ phù hợp. Với hàng giao tại một thời điểm, xem quyền kiểm soát, điều khoản chấp nhận và quyền trả lại.
+Kiểm tra sai kỳ|Lập lịch phân bổ cho bảo hiểm, thuê và khấu hao. Đối chiếu bảng chấm công cuối tháng với ngày thanh toán sau kỳ. Bỏ sót lương dồn tích khiến chi phí và nợ thấp, lợi nhuận cao. Bút toán điều chỉnh định kỳ thường không đụng tới tiền, vì tiền đã được ghi hoặc sẽ ghi vào ngày khác.
+Ghi nhận phần đã làm|Nợ Doanh thu chưa thực hiện / Có Doanh thu dịch vụ|Thu 24 cho 6 tháng dịch vụ đều. Mỗi tháng giải phóng 4 khỏi nghĩa vụ hợp đồng. Nếu đã ghi Có doanh thu toàn bộ lúc thu, phải điều chỉnh phần chưa làm về nợ.
+Ngày 1/11 thu 24 cho sáu tháng dịch vụ từ ngày đó. Đến 31/12 còn nghĩa vụ bao nhiêu?|16|Hai tháng hoàn thành tạo doanh thu 8. Tiền thu là 24 nhưng dư Có nghĩa vụ còn 16. Nếu quên điều chỉnh từ tài khoản nợ, cả lãi và vốn cuối kỳ bị ghi thấp 8.
+
+Khóa sổ và hoàn tất chu trình
+Tại sao doanh thu ngày 1/4 bắt đầu từ 0 nhưng khoản phải thu tháng 3 vẫn còn?
+Ba lần đối chiếu|Bảng cân đối thử trước điều chỉnh giúp phát hiện lỗi chuyển sổ. Sau điều chỉnh, lập lại bảng để lấy số cho báo cáo. Có thể dùng bảng tính nhiều cột tách số dư, điều chỉnh và kết quả. Sau khóa sổ lập bảng lần ba chỉ còn tài khoản thường xuyên. Bảng tính hỗ trợ kiểm tra, không thay cho việc ghi vào sổ cái.
+Tài khoản tạm thời|Ghi Nợ doanh thu để đưa số dư Có về 0, đồng thời ghi Có tài khoản tổng hợp kết quả. Ghi Nợ tổng hợp và Có các chi phí. Chuyển phần lãi còn lại sang lợi nhuận giữ lại, đảo chiều nếu lỗ. Khóa cổ tức trực tiếp vào vốn. Có thể thực hiện bút toán gộp tương đương như trong xưởng.
+Bút toán đảo và sửa sai|Đầu kỳ sau có thể đảo một số khoản dồn tích để hệ thống lương ghi trọn bảng lương mà không nhân đôi chi phí. Nếu không đảo, khi trả hãy tất toán phần nợ cũ trước. Với lỗi ghi nhầm trong kỳ, so bút toán đúng với bút toán đã ghi và chỉ điều chỉnh phần chênh. Sai sót trọng yếu kỳ trước cần xem yêu cầu hồi tố.
+Cầu nối hai kỳ|Lợi nhuận giữ lại cuối = Đầu kỳ + Lãi ròng − Cổ tức|Sau khi khóa doanh thu 52 và chi phí 38, tài khoản doanh thu về 0. Báo cáo kết quả vẫn trình bày 52 vì nó tổng hợp hoạt động trong kỳ trước bút toán khóa.
+Lương tháng 3 đã dồn tích 7. Ngày 5/4 trả chung 11 cho cả hai tháng. Không dùng bút toán đảo. Chi phí tháng 4 là bao nhiêu?|4|Ghi Nợ Lương phải trả 7, Nợ Chi phí lương 4, Có Tiền 11. Nếu ghi Nợ toàn bộ 11 vào chi phí, tháng 4 bị tăng chi phí 7 và nợ cũ vẫn treo.
+
+Mua bán hàng hóa
+Bán được 100 triệu chưa cho biết cửa hàng giữ lại bao nhiêu. Hàng trả lại, chiết khấu và giá vốn đi qua những tài khoản nào?
+Theo hàng từ kho tới khách|Với kê khai thường xuyên, mua làm tăng hàng tồn kho và chi phí vận chuyển đầu vào đủ điều kiện được tính vào giá gốc. Hàng mua trả lại giảm tồn kho. Đọc điều khoản giao nhận để xác định quyền kiểm soát hàng đang đi đường. Hàng ký gửi chưa bán thường vẫn thuộc bên giao. Chi phí giao cho khách thường là chi phí bán hàng trong ví dụ bán lẻ đơn giản.
+Hai mặt của một lần bán|Bán chịu ghi Nợ Phải thu, Có Doanh thu. Đồng thời ghi Nợ Giá vốn, Có Hàng hóa. Khách trả lại hàng có thể bán tiếp thì giảm doanh thu, giảm phải thu và nhập lại hàng theo giá gốc, đảo phần giá vốn. Nếu dự kiến trả hàng đáng kể, cần ước tính ngay nghĩa vụ hoàn tiền và quyền thu hồi hàng theo chuẩn áp dụng.
+Từ doanh số tới lãi gộp|Báo cáo nhiều bước tách doanh thu thuần, giá vốn, lãi gộp rồi chi phí hoạt động. Điều khoản 2/10, n/30 minh họa giảm 2% nếu trả trong 10 ngày, nếu không trả đủ trong 30 ngày. Cách phân loại chiết khấu thanh toán tùy khuôn khổ. Ví dụ dưới dùng phương pháp ghi gộp trong giáo trình Mỹ.
+Kiểm kê định kỳ|Giá vốn = Tồn đầu + Mua thuần + Vận chuyển mua − Tồn cuối|Trong hệ định kỳ, lúc bán chỉ ghi doanh thu. Cuối kỳ kiểm kê xác định giá vốn. Hao hụt chưa phát hiện có thể bị gộp vào giá vốn.
+Tồn đầu 10, mua 60, trả lại nhà cung cấp 5, cước mua 3, tồn cuối 18. Doanh thu sau giảm trừ 80. Lãi gộp bao nhiêu?|30|Hàng sẵn bán là 68. Trừ tồn cuối 18 còn giá vốn 50. Lãi gộp là 80 − 50 = 30, biên gộp 37,5%. Chưa trừ chi phí cửa hàng.
+
+Hệ thống thông tin và chứng từ
+Một hóa đơn được nhập hai lần vẫn tạo hai bút toán cân. Làm sao ngăn hệ thống thanh toán trùng?
+Dấu vết kiểm toán|Mỗi sự kiện cần mã chứng từ, ngày, đối tác, nội dung, đơn vị, số tiền và người chịu trách nhiệm. Từ báo cáo truy ngược về chứng từ để kiểm tra nghiệp vụ có thật. Từ phiếu giao hàng truy xuôi vào sổ để kiểm tra tính đầy đủ. Lưu cả lịch sử sửa thay vì ghi đè âm thầm.
+Tổ chức sổ|Nhật ký chung nhận nghiệp vụ không thường xuyên. Nhật ký bán chịu, mua chịu, thu và chi tiền gom giao dịch lặp lại. Sổ chi tiết theo từng khách hoặc nhà cung cấp cho biết ai còn nợ. Tài khoản tổng hợp trên sổ cái phải bằng tổng chi tiết sau khi chuyển sổ. Phần mềm có thể cập nhật đồng thời nhưng vẫn phải đối chiếu.
+Thiết kế chu trình mua|Người yêu cầu mua khác người phê duyệt. Trước khi trả tiền, so đơn đặt hàng, phiếu nhận và hóa đơn theo mã hàng, số lượng, đơn giá. Tạo khóa kiểm tra trùng theo nhà cung cấp và số hóa đơn. Phân quyền tạo nhà cung cấp tách khỏi quyền trả tiền, lưu nhật ký truy cập và kiểm thử phục hồi bản sao lưu.
+Tổng kiểm soát|Phải thu tổng hợp = Tổng số dư phải thu từng khách|Chênh lệch bằng 0 chỉ kiểm tra sự nhất quán. Cùng một hóa đơn sai được cập nhật vào cả hai nơi vẫn qua phép thử.
+Sổ cái phải thu 75. Sổ chi tiết A là 30, B là 28, C là 12. Sổ cái cao hơn tổng chi tiết bao nhiêu?|5|Chi tiết cộng 70, lệch 5. Kiểm tra các dòng ghi trực tiếp lên sổ cái và lô chứng từ chưa chuyển. Không ghi khoản chênh vào chi phí chỉ để ép hai bên bằng nhau.
+
+Kiểm soát nội bộ và tiền
+Số dư ngân hàng khác sổ công ty. Lệch do giao dịch chưa tới ngân hàng hay do kế toán bỏ sót?
+Động cơ và cơ hội|Áp lực, cơ hội và sự hợp lý hóa thường được dùng để phân tích gian lận. Tách người giữ tiền, người ghi sổ và người đối chiếu. Đặt giới hạn phê duyệt, đánh số chứng từ, kiểm kê đột xuất và gửi sao kê cho người độc lập. Thông đồng và việc quản lý bỏ qua kiểm soát vẫn tạo rủi ro.
+Đối chiếu hai phía|Phía ngân hàng cộng tiền gửi đang chuyển, trừ séc đã phát hành chưa trình và điều chỉnh lỗi ngân hàng. Phía doanh nghiệp cộng lãi và thu hộ, trừ phí và séc khách bị từ chối rồi sửa lỗi sổ. Chỉ ghi nhật ký các khoản ảnh hưởng sổ doanh nghiệp mà chưa được ghi đúng.
+Quỹ tiền mặt nhỏ|Với quỹ định mức, tiền còn cộng chứng từ hợp lệ phải bằng hạn mức. Khi hoàn quỹ ghi Nợ các khoản chi, xử lý thừa thiếu riêng, Có tiền ngân hàng. Không ghi tăng tài khoản quỹ định mức mỗi lần bổ sung nếu hạn mức không đổi. Tương đương tiền cần thanh khoản cao và rủi ro thay đổi giá trị không đáng kể.
+Séc bị trả lại|Nợ Phải thu / Có Tiền|Séc khách bị từ chối phục hồi khoản khách nợ. Một séc do doanh nghiệp phát hành đang chờ thanh toán không tạo bút toán lần hai.
+Sao kê 85, tiền gửi đang chuyển 12, séc chưa trình 7. Sổ 94, ngân hàng thu phí 1 và trả lại séc khách 3. Tiền đúng là bao nhiêu?|90|Ngân hàng 85 + 12 − 7 = 90. Sổ 94 − 1 − 3 = 90. Ghi phí 1 và phục hồi phải thu 3. Hai khoản thời điểm ở phía ngân hàng sẽ tự khớp khi thanh toán.
+
+Phải thu và tổn thất tín dụng
+Khách chưa trả 100 triệu. Báo cáo có nên trình bày cả 100 như số tiền chắc chắn thu được?
+Từ tín dụng đến dự phòng|Bán chịu tạo rủi ro vỡ nợ. Sổ tuổi nợ phân nhóm chưa quá hạn, quá hạn ngắn và quá hạn dài. Nhân dư nợ từng nhóm với tỷ lệ tổn thất phản ánh kinh nghiệm, điều kiện hiện tại và dự báo thích hợp. Cộng lại được số dư dự phòng cần có. Dự phòng là tài khoản điều chỉnh giảm phải thu, có số dư Có.
+Ước tính khác xóa nợ|Khi tăng dự phòng, Nợ Chi phí tổn thất và Có Dự phòng. Khi khoản cụ thể không thể thu hồi, Nợ Dự phòng và Có Phải thu. Việc xóa theo dự phòng không phát sinh chi phí lần nữa. Nếu thu được sau xóa, cách dạy hai bước là phục hồi khoản phải thu rồi ghi nhận tiền. Xóa trực tiếp có thể làm sai kỳ nếu tổn thất trọng yếu.
+Thương phiếu phải thu|Giấy nhận nợ xác định gốc, ngày đáo hạn và lãi. Lãi đơn bằng gốc nhân lãi suất năm nhân phần năm. Qua ngày báo cáo, dồn tích phần lãi đã kiếm. Chỉ số vòng quay phải thu dùng doanh thu bán chịu thuần chia phải thu bình quân. Kỳ thu kéo dài có thể báo hiệu nới tín dụng hoặc chất lượng khách giảm.
+Dự phòng theo số dư|Chi phí điều chỉnh = Dự phòng mục tiêu − Dư Có hiện có|Nếu dự phòng hiện có dư Nợ, dùng giá trị âm. Phương pháp tỷ lệ trên doanh thu bán chịu lại ước lượng trực tiếp chi phí kỳ này.
+Nợ chưa quá hạn 80 với tỷ lệ 2,5%, nợ quá hạn 20 với tỷ lệ 20%. Dự phòng đang dư Có 1. Cần bổ sung bao nhiêu?|5|Mục tiêu là 80 × 2,5% + 20 × 20% = 6. Bổ sung 5 để đạt 6. Giá trị phải thu thuần còn 94.
+
+Hàng tồn kho và giá vốn
+Cùng mua và bán một số lượng hàng, vì sao hai cửa hàng báo lãi khác nhau khi giá nhập tăng?
+Chọn dòng chi phí|Đích danh theo từng món phù hợp tài sản phân biệt được. FIFO đẩy giá lô cũ vào giá vốn trước. Bình quân cuối kỳ chia tổng giá trị sẵn bán cho tổng số lượng. Bình quân di động tính lại sau mỗi lần nhập. LIFO thường xuất hiện trong giáo trình Mỹ nhưng IAS 2 không cho phép. Dòng chi phí có thể khác chuyển động vật lý.
+Định giá cuối kỳ|Giá gốc gồm mua, chế biến và chi phí cần thiết đưa hàng về trạng thái, địa điểm hiện tại. Loại hao hụt bất thường và chi phí bán. Theo IAS 2, so giá gốc với giá trị thuần có thể thực hiện, tức giá bán dự tính trừ chi phí hoàn thiện và bán. Ghi giảm khi giá trị thuần thấp hơn và xem xét hoàn nhập trong giới hạn khi phục hồi.
+Sai một kỳ, lệch hai kỳ|Đếm thừa tồn cuối 5 làm giá vốn thấp 5 và lãi cao 5. Sang kỳ sau tồn đầu cao 5, làm lãi thấp nếu tồn cuối mới được đếm đúng. Khi kiểm kê, đối chiếu phiếu xuất nhập sát ngày khóa sổ và kiểm tra cả hàng đi đường, hàng gửi bán và hàng nhận giữ hộ.
+Kiểm tra bảo toàn giá gốc|Giá vốn + Tồn cuối trước giảm giá = Giá gốc sẵn bán|Hai phương pháp phân bổ khác nhau phải cùng giải thích một tổng giá gốc khi không có tổn thất riêng.
+Mua 10 món giá 2 rồi 10 món giá 4. Bán 12 món sau cả hai lần mua. Theo FIFO, tồn cuối trị giá bao nhiêu?|32|Xuất 10 × 2 + 2 × 4 = 28. Còn 8 × 4 = 32. Bình quân là 3 mỗi món, tồn 24. Tổng mỗi phương pháp đều bằng 60.
+
+Tài sản dài hạn và khấu hao
+Chi tiền mua máy hôm nay, nhưng máy tạo sản phẩm trong nhiều năm. Khi nào khoản chi đi vào lợi nhuận?
+Xác định nguyên giá|Cộng giá mua sau giảm trừ, thuế không hoàn lại, vận chuyển, lắp đặt và thử nghiệm cần thiết để sẵn sàng sử dụng. Đào tạo nhân viên và bảo dưỡng thường xuyên thường là chi phí kỳ. Phân bổ giá mua gộp đất và nhà theo giá trị hợp lý tương đối. Đất có thời gian sử dụng không xác định thường không khấu hao, công trình trên đất được xem riêng.
+Phân bổ theo cách tiêu dùng|Đường thẳng cho chi phí đều. Theo sản lượng dùng mức khấu hao mỗi đơn vị nhân số đơn vị thực tế. Số dư giảm dần áp tỷ lệ nhanh lên giá trị còn lại và chặn tại giá trị thu hồi. Cập nhật thời gian hữu ích là thay đổi ước tính cho hiện tại và tương lai. Tài nguyên dùng phân bổ theo trữ lượng khai thác, tài sản vô hình hữu hạn dùng phân bổ theo thời gian hữu ích.
+Suy giảm và thanh lý|Theo IAS 36, khi có dấu hiệu, so giá trị ghi sổ với giá trị có thể thu hồi là mức cao hơn giữa giá trị sử dụng và giá trị hợp lý trừ chi phí thanh lý. Khi bán, cập nhật khấu hao tới ngày bán, xóa nguyên giá và hao mòn. Lãi hoặc lỗ bằng khoản thu ròng trừ giá trị ghi sổ. Khấu hao không phải quỹ tiền thay máy.
+Đường thẳng|Khấu hao năm = (Nguyên giá − Giá trị thu hồi cuối đời) / Số năm hữu ích|Bắt đầu khi sẵn sàng sử dụng. Nếu sản phẩm chưa bán, khấu hao máy sản xuất có thể nằm trong giá thành tồn kho trước khi vào giá vốn.
+Máy giá 90, lắp đặt 10, thu hồi cuối đời 10, dùng 5 năm. Sau hai năm tròn bán với giá 70, không chi phí bán. Lãi bao nhiêu?|6|Nguyên giá 100. Khấu hao năm 18, hai năm 36. Giá trị ghi sổ 64. Nhận 70, xóa thiết bị 100 cùng hao mòn 36 và ghi Có lãi 6.
+
+Nợ ngắn hạn và tiền lương
+Một bảng lương 50 triệu có thể khiến công ty chi nhiều hơn 50 dù nhân viên chỉ nhận về 45. Phần chênh đi đâu?
+Nghĩa vụ ngắn hạn|Theo dõi phải trả thương mại, vay ngắn hạn, lãi dồn tích, phần nợ dài hạn đến hạn và khoản nhận trước. Với giấy nợ, phân biệt nợ gốc và chi phí lãi theo thời gian. Thời điểm thanh toán khác thời điểm phát sinh chi phí. Việc có quyền hoãn trả tại ngày báo cáo ảnh hưởng phân loại nợ.
+Từ lương gộp đến tiền thực nhận|Ghi Nợ chi phí hoặc giá thành bằng lương gộp, Có nghĩa vụ khấu trừ và Có lương phải trả ròng. Khoản người lao động chịu được giữ hộ để nộp. Phần doanh nghiệp đóng thêm làm tăng chi phí và nghĩa vụ của doanh nghiệp. Khi chuyển tiền, tất toán từng khoản phải trả. Mọi tỷ lệ trong bài là giả định.
+Dự phòng hay thuyết minh?|Theo IAS 37, nghĩa vụ hiện tại từ sự kiện quá khứ có khả năng dẫn đến dòng nguồn lực ra và ước tính đáng tin cậy thường cần ghi dự phòng. Ví dụ bảo hành dạng đảm bảo chất lượng. Nghĩa vụ có thể có hoặc chưa thỏa tiêu chí ghi nhận thường cần thuyết minh trừ khi khả năng dòng ra rất thấp. Không lập quỹ tùy ý cho kế hoạch chi tương lai.
+Ước lượng bảo hành|Chi phí kỳ vọng = Số sản phẩm × Xác suất sửa × Chi phí mỗi lần|Khi bán ghi Nợ Chi phí bảo hành và Có Dự phòng. Khi thực hiện nghĩa vụ, giảm dự phòng đối ứng vật tư, tiền hoặc khoản phải trả.
+Lương gộp 50, khấu trừ của nhân viên 5, phần doanh nghiệp đóng thêm 8. Tổng chi phí nhân sự bao nhiêu?|58|Chi phí 50 + 8. Người lao động nhận 45, số nộp các bên khác là 5 + 8 = 13. Tổng dòng tiền sau khi tất toán đủ là 58.
+
+Vay dài hạn và trái phiếu
+Trái phiếu mệnh giá 100 phát hành chỉ thu 95. Vì sao chi phí lãi lớn hơn coupon phải trả?
+Hiện giá của lời hứa|Chiết khấu coupon và gốc bằng lợi suất thị trường tại ngày phát hành với cùng đơn vị kỳ. Coupon thấp hơn lợi suất đòi hỏi dẫn đến giá phát hành dưới mệnh giá. Khi coupon cao hơn, công ty nhận phụ trội. Lãi suất danh nghĩa ghép nửa năm cần đổi cả lãi mỗi kỳ và số kỳ.
+Lập bảng lãi thực|Mỗi kỳ, nhân dư nợ ghi sổ đầu kỳ với lãi suất hiệu lực để tính chi phí. Tiền lãi trả theo mệnh giá nhân tỷ lệ coupon. Cộng chênh lệch vào số dư đầu. Với chiết khấu, giá trị ghi sổ tăng dần đến mệnh giá. Với phụ trội, coupon lớn hơn chi phí làm số dư giảm.
+Khoản vay trả góp|Tách từng lần trả thành lãi tính trên gốc còn lại và phần giảm gốc. Phần gốc sẽ trả trong 12 tháng thường được tách thành nợ ngắn hạn. Khi tất toán trái phiếu trước hạn, so giá mua lại với nợ ghi sổ đã cập nhật. Đọc điều khoản thế chấp và cam kết tỷ lệ nợ trước khi đánh giá khả năng huy động thêm.
+Giá trị phân bổ|Nợ cuối = Nợ đầu + Chi phí lãi hiệu lực − Tiền trả kỳ này|Ví dụ bỏ qua phí giao dịch và giả định chỉ thanh toán coupon cuối mỗi năm cho tới kỳ cuối. Dư nợ kế toán có thể khác giá thị trường hiện hành.
+Đầu kỳ nợ ghi sổ 95, lãi hiệu lực 8%, trả coupon 6. Nợ cuối kỳ trước thanh toán gốc là bao nhiêu?|96.6|Chi phí 95 × 8% = 7,6. Trả 6 tiền, 1,6 làm tăng dư nợ lên 96,6. Ghi Nợ Chi phí lãi 7,6, Có Tiền 6 và Có khoản nợ 1,6.
+
+Vốn cổ phần và cổ tức
+Công ty thu 150 từ phát hành cổ phiếu rồi chi 30 mua lại. Có khoản nào làm thay đổi lợi nhuận?
+Cấu trúc vốn|Phân biệt số được phép phát hành, đã phát hành và đang lưu hành. Cổ phiếu quỹ bị loại khỏi số đang lưu hành. Khi phát hành có mệnh giá, chia khoản thu giữa vốn theo mệnh giá và thặng dư. Cổ phần ưu đãi có thể có quyền cổ tức tích lũy. Việc phân loại vốn hay nợ còn phụ thuộc nghĩa vụ thanh toán bắt buộc.
+Giao dịch với chủ sở hữu|Theo phương pháp giá gốc trong ví dụ, mua lại ghi Nợ cổ phiếu quỹ, Có tiền. Đây là khoản giảm vốn chủ. Tái phát hành chênh lệch xử lý trong vốn theo quy định phù hợp. Ngày tuyên bố cổ tức tiền khi nghĩa vụ hình thành làm giảm lợi nhuận giữ lại và tăng phải trả. Ngày chốt danh sách thường không ghi bút toán. Ngày trả làm giảm nợ và tiền.
+Chia nhỏ và thu nhập mỗi cổ phiếu|Chia tách điều chỉnh số lượng và đơn giá danh nghĩa nhưng không tự tạo giá trị. Cổ tức bằng cổ phiếu có thể chuyển dịch giữa các khoản vốn. EPS cơ bản dùng lợi nhuận thuộc cổ đông phổ thông sau cổ tức ưu đãi liên quan, chia số cổ phần phổ thông bình quân theo thời gian. Xét điều chỉnh hồi tố khi chia tách.
+Biến động vốn chủ|Vốn cuối = Vốn đầu + Phát hành + Lãi − Phân phối − Mua lại|Bỏ qua thu nhập toàn diện khác và các giao dịch vốn khác. Cổ tức đã công bố nhưng chưa trả là nợ khi đã phát sinh nghĩa vụ.
+Vốn đầu 200, phát hành thu 150, lãi 40, công bố cổ tức tiền 12 và mua lại 30. Vốn cuối bằng bao nhiêu?|348|200 + 150 + 40 − 12 − 30 = 348. Chỉ 40 là kết quả hoạt động trong các khoản trên. Không đưa tiền mua lại vào chi phí.
+
+Hợp danh và phân chia lợi nhuận
+Hai người góp vốn khác nhau và làm việc khác nhau. Chia lãi thế nào khi lãi thực tế thấp hơn các khoản ưu tiên đã thỏa thuận?
+Vốn riêng từng thành viên|Ghi nhận tài sản góp theo giá trị thỏa thuận hợp lý trong ví dụ, trừ nợ mà hợp danh nhận. Mỗi thành viên có tài khoản vốn và khoản rút riêng. Thỏa thuận nên xác định tỷ lệ lãi lỗ, thù lao phân bổ, mức ưu tiên theo vốn và điều khoản gia nhập, rút lui. Trách nhiệm pháp lý phụ thuộc loại hình và luật sở tại.
+Phân chia theo thứ tự|Trong mô hình hợp danh của bài, khoản ưu tiên cho công sức và lãi trên vốn là cách chia kết quả sau khi xác định lợi nhuận. Tính ưu tiên, trừ tổng ưu tiên khỏi lãi chung rồi chia phần dư theo tỷ lệ. Nếu thỏa thuận cho phép, phần dư âm cũng chia như lỗ. Tổng các phần phải quay về đúng lợi nhuận.
+Thay thành viên và thanh lý|Mua phần vốn trực tiếp từ thành viên cũ thường không làm tăng tiền của hợp danh. Góp mới vào đơn vị thì có. Với phương pháp thưởng, chênh lệch giữa tiền góp và vốn được ghi điều chỉnh các tài khoản vốn. Khi giải thể, bán tài sản, phân bổ lãi lỗ thanh lý, thanh toán chủ nợ rồi mới chia tiền theo số dư vốn sau xử lý thiếu hụt.
+Kiểm tra số dư vốn|Vốn thành viên cuối = Đầu + Góp thêm + Lãi được chia − Rút|Không dùng tỷ lệ phân chia lợi nhuận để chia trực tiếp tiền thanh lý khi vốn còn lại khác nhau.
+Lãi chung 30. Ưu tiên A 24 và B 16. Phần còn lại chia đều kể cả khi âm. A nhận bao nhiêu?|19|Sau ưu tiên còn 30 − 40 = −10. Mỗi người chịu 5. A nhận 19 và B nhận 11. Tổng vẫn là 30.
+
+Báo cáo lưu chuyển tiền tệ
+Lợi nhuận của Mộc là 14 triệu nhưng dòng tiền kinh doanh tháng đầu là bao nhiêu? Hãy đối chiếu hai cách lập.
+Phân loại dòng tiền|Kinh doanh gồm thu khách và chi cho người lao động, nhà cung cấp trong hoạt động thường ngày. Đầu tư gồm mua bán tài sản dài hạn. Tài trợ gồm góp vốn, vay và trả gốc. Giao dịch phi tiền như đổi cổ phiếu lấy máy cần xem thuyết minh riêng. Cách xếp lãi và cổ tức phụ thuộc khuôn khổ, kỳ áp dụng và bản chất hoạt động.
+Phương pháp trực tiếp|Từ sổ tiền, gom khoản thu và chi theo bản chất. Với Mộc, khách trả ngay 32, trả nợ 8 và ứng trước 6. Cửa hàng trả tiền thuê 12 và trả nhà cung cấp 15. Dòng kinh doanh là 46 − 27 = 19. Thiết bị 36 là chi đầu tư. Góp vốn và vay làm tiền tài trợ tăng 140.
+Phương pháp gián tiếp|Bắt đầu từ lãi 14. Cộng khấu hao 1. Trừ phần tăng phải thu 12, hàng 4 và trả trước 8. Cộng phải trả người bán 15, lương 7 và khách ứng 6. Kết quả cũng là 19. Khi bán máy có lãi, loại lãi khỏi dòng kinh doanh và trình bày toàn bộ tiền bán ở dòng đầu tư.
+Đối chiếu cuối cùng|Tiền cuối = Tiền đầu + CFO + CFI + CFF + Ảnh hưởng tỷ giá lên tiền|CFO, CFI, CFF lần lượt là dòng tiền kinh doanh, đầu tư và tài trợ. Ví dụ này không có ngoại tệ. Tiền cuối phải khớp số dư tiền trên bảng tình hình tài chính.
+Mộc bắt đầu với 0. Dòng tiền kinh doanh 19, chi thiết bị 36, nhận tài trợ 140. Tiền cuối bằng bao nhiêu?|123|19 − 36 + 140 = 123. Nếu chỉ xem tiền tăng 123 thì dễ đánh giá quá cao khả năng tự tạo tiền. Hoạt động còn thiếu 17 để tự trả khoản mua máy.

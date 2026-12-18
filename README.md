@@ -53,3 +53,9 @@ Run `node investing/models.test.js` and `npm run build`. Check the index, chapte
 The Investments reader starts with a visual experiment. Each entry in `investing/experiments.js` defines three guided stops, a goal, its numerical check and a hint. The SVG renderer in `investing/scenes.js` receives the same inputs and computed outputs as the sensitivity chart. `investing/lab.js` interpolates controls during playback, pauses for manual interaction and disposes of animations on navigation. The reduced-motion setting skips automatic playback and transitions.
 
 Run `node investing/models.test.js` to check every scenario, including whether challenge solutions are reachable on the slider grids.
+
+## Principles of Accounting
+
+Open `/accounting/` from the Vite server. This public Vietnamese chapter contains 36 interactive lessons covering the chapter sequence in the two OpenStax Principles of Accounting volumes, followed by seven extensions. Each lesson has a two-variable sensitivity plot, live calculations, a decision case and a numeric exercise. The `/accounting/#workshop` simulator posts 16 journal entries to a ledger, trial balance and four financial statements. Monetary examples use hypothetical amounts, generally in millions of VND.
+
+Run `node --test accounting/course.test.js` to check course data, scenarios and financial statement reconciliation. Reading progress, bookmarks, theme and notes use browser local storage. Simulated journal entries reset when leaving the workshop.

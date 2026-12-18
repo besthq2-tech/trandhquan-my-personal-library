@@ -1,0 +1,55 @@
+Phân tích báo cáo tài chính
+Doanh thu tăng 25% nhưng tiền kinh doanh giảm. Làm cách nào tìm dòng gây ra chênh lệch?
+Đọc ngang và dọc|Phân tích ngang so mức thay đổi tuyệt đối và tỷ lệ qua kỳ, kiểm tra nền nhỏ hoặc âm. Phân tích dọc chia từng khoản kết quả cho doanh thu thuần và từng khoản tài sản cho tổng tài sản. Đặt cạnh đối thủ cùng mô hình kinh doanh sau khi xem khác biệt chính sách ghi nhận và mùa vụ.
+Thanh khoản và chu kỳ tiền|Tỷ số hiện hành bằng tài sản ngắn hạn chia nợ ngắn hạn. Tỷ số nhanh loại tồn kho và các khoản kém thanh khoản như trả trước. Số ngày tồn dùng tồn bình quân chia giá vốn nhân số ngày. Số ngày thu dùng phải thu bình quân trên doanh thu tín dụng, số ngày trả dùng phải trả bình quân trên mua chịu. Tăng ngày trả có thể là thương lượng tốt hoặc dấu hiệu khó trả.
+Sinh lời và khả năng trả nợ|Phân rã ROE thành biên ròng, vòng quay tài sản và hệ số nhân vốn chủ. Dùng số bình quân cho đại lượng thời điểm khi so với một dòng cả năm. Kiểm tra EBIT trên chi phí lãi và dòng tiền kinh doanh trên lãi ròng. ROE tăng do vốn chủ co lại không chứng minh doanh nghiệp hiệu quả hơn.
+Chu kỳ chuyển đổi tiền|CCC = Ngày tồn + Ngày thu − Ngày trả|Chu kỳ âm có thể xuất hiện khi khách trả tiền ngay nhưng nhà cung cấp cho mua chịu dài ngày. Một số doanh nghiệp dịch vụ không cần bước tồn kho.
+Tồn 52 ngày, thu 35 ngày, trả 41 ngày. Cần tài trợ trung bình bao nhiêu ngày trong chu kỳ?|46|52 + 35 − 41 = 46. Thu nhanh hơn 10 ngày đưa chu kỳ xuống 36 nếu các yếu tố khác giữ nguyên. Kiểm tra tác động của chiết khấu thanh toán lên biên lãi.
+
+Thuế GTGT và hóa đơn
+Một hóa đơn mua ghi tổng tiền 110. Vì sao nhập kho có thể chỉ ghi 100? Khi nào phần thuế lại đi vào giá gốc?
+Tách dòng thuế|Trong mô hình khấu trừ, thuế đầu vào đủ điều kiện là khoản có thể khấu trừ riêng. Thuế đầu ra thu hộ không phải doanh thu của người bán. Đầu vào không đủ điều kiện có thể đi vào nguyên giá, giá gốc hoặc chi phí theo bản chất và quy định. Cần xác định phương pháp thuế trước khi định khoản.
+Đọc giá đã gồm thuế|Nếu tổng thanh toán là G và thuế suất giả định t, giá chưa thuế là G/(1+t). Lấy G nhân t sẽ tính thừa. Khi mua chịu 110 gồm thuế 10% được khấu trừ, Nợ Hàng 100, Nợ Thuế đầu vào 10, Có Phải trả 110. Khi bán, ghi nhận tiền hoặc phải thu theo tổng và tách Có doanh thu, Có thuế đầu ra.
+Đối chiếu theo kỳ|Đối chiếu sổ chi tiết thuế với hóa đơn hợp lệ, hàng trả lại, điều chỉnh giá và hồ sơ thanh toán. Không suy quyền hoàn thuế chỉ từ số âm. Thời điểm lập hóa đơn và thời điểm doanh thu kế toán có thể chịu quy tắc khác nhau. Khi thực hành với doanh nghiệp Việt Nam, tra luật và hướng dẫn có hiệu lực cho đúng giao dịch.
+Bài tập khấu trừ giản lược|Chênh thuế = Thuế đầu ra − Đầu vào đủ điều kiện|Bỏ qua số dư trước, phân bổ dùng chung và điều chỉnh khác. Mọi mức thuế là giả định học tập. Không dùng mô hình thay tờ khai.
+Mua 110 đã gồm thuế 10%, bán 165 đã gồm cùng thuế suất. Đủ điều kiện khấu trừ toàn bộ. Chênh thuế phải nộp?|5|Đầu ra 165 − 150 = 15. Đầu vào 110 − 100 = 10. Chênh 5. Kết quả này không phải thuế thu nhập tính trên lãi.
+
+Thuế thu nhập hiện hành và hoãn lại
+Khấu hao cho mục đích thuế nhanh hơn khấu hao sổ sách. Số thuế giảm hôm nay có phải khoản tiết kiệm vĩnh viễn?
+Lợi nhuận kế toán và chịu thuế|Xuất phát từ lợi nhuận kế toán trước thuế, điều chỉnh thu nhập và chi phí theo quy tắc tính thuế. Khoản không được trừ vĩnh viễn có thể làm thuế suất thực tế khác thuế suất danh nghĩa. Chênh lệch chỉ do thời điểm có thể đảo chiều ở các kỳ sau. Phân biệt chi phí thuế hiện hành với tiền thuế nộp trong kỳ.
+Tiếp cận bảng cân đối|So giá trị ghi sổ với cơ sở tính thuế. Máy còn giá trị ghi sổ 80 nhưng chỉ còn 60 được khấu trừ thuế khi thu hồi. Khoảng 20 là chênh tạm thời chịu thuế trong ví dụ thông thường. Với nợ dự phòng chỉ được trừ khi chi, có thể phát sinh tài sản thuế hoãn lại nếu đáp ứng điều kiện về thu nhập chịu thuế tương lai.
+Không ghi hai lần|Tính số dư thuế hoãn lại cuối cần có rồi trừ số dư đầu để biết biến động. Ghi vào kết quả khi giao dịch gốc qua kết quả, xét cách trình bày khác cho khoản ghi trực tiếp vào vốn hoặc thu nhập toàn diện khác. IAS 12 có ngoại lệ ghi nhận và quy tắc đo lường riêng. Mô hình giả định thuế suất ổn định.
+Thuế hoãn lại phải trả|DTL = Chênh lệch tạm thời chịu thuế × Thuế suất khi đảo chiều|Nếu DTL từ 2 lên 4 hoàn toàn qua lãi lỗ, ghi Nợ Chi phí thuế hoãn lại 2 và Có DTL 2.
+Máy ghi sổ 80, cơ sở tính thuế 60, thuế suất giả định 20%. Nợ thuế hoãn lại cuối kỳ bằng bao nhiêu?|4|20 × 20% = 4. Với chi phí hiện hành 16 và nợ thuế hoãn lại tăng từ 0 lên 4 qua kết quả, tổng chi phí thuế là 20.
+
+Thuê tài sản và quyền sử dụng
+Ký hợp đồng thuê máy ba năm mà không mua máy. Tại sao báo cáo của bên thuê có thể xuất hiện cả tài sản lẫn nợ?
+Xác định hợp đồng thuê|Theo mô hình bên thuê IFRS 16, xem có tài sản xác định và quyền kiểm soát sử dụng trong khoảng thời gian đổi lấy đối giá hay không. Khách hàng cần hưởng phần lớn lợi ích kinh tế và có quyền chỉ đạo việc sử dụng. Quyền thay thế thực chất của nhà cung cấp có thể khiến giao dịch là dịch vụ.
+Ghi nhận ban đầu|Nợ thuê bằng hiện giá các khoản thanh toán thuộc phạm vi đo lường chưa trả. Dùng lãi suất ngầm định nếu xác định được dễ dàng, nếu không thường dùng lãi vay biên thích hợp. Tài sản quyền sử dụng bắt đầu từ nợ thuê, điều chỉnh trả trước, ưu đãi, chi phí trực tiếp và nghĩa vụ phục hồi đủ điều kiện.
+Đo lường tiếp theo|Tính lãi trên nợ đầu và giảm nợ bởi tiền đã trả. Tài sản quyền sử dụng được khấu hao theo thời gian phù hợp. Giả định không chuyển sở hữu, không có quyền mua chắc chắn thực hiện và tuổi thọ máy dài hơn hạn thuê. Có lựa chọn miễn trừ cho thuê ngắn hạn và tài sản giá trị thấp khi đủ điều kiện. Không mặc định mọi khuôn khổ đều giống IFRS 16.
+Thanh toán cuối kỳ|Nợ cuối = Nợ đầu × (1 + r) − Tiền thuê|Nếu trả đầu kỳ, khoản đã trả lúc khởi đầu không nằm trong nợ chưa thanh toán. Phải dịch các dòng tiền trước khi tính hiện giá.
+Thuê hai năm, mỗi cuối năm trả 11,55 triệu, lãi 10%. Sau khi trả kỳ đầu, nợ còn bao nhiêu triệu?|10.5|Còn đúng một lần trả sau một năm. Hiện giá là 11,55 / 1,1 = 10,5. Đừng đồng nhất cả khoản trả với chi phí thuê của năm.
+
+Đầu tư vào chứng khoán
+Hai doanh nghiệp nắm cùng một trái phiếu. Vì sao biến động giá có thể tác động khác nhau tới báo cáo?
+Phân loại công cụ nợ|Theo IFRS 9, xem mô hình kinh doanh và liệu dòng tiền hợp đồng chỉ là gốc và lãi trên gốc còn lại. Khi đạt điều kiện dòng tiền, mục tiêu thu theo hợp đồng có thể dẫn tới giá trị phân bổ, còn vừa thu vừa bán có thể dẫn tới giá trị hợp lý qua thu nhập toàn diện khác. Trường hợp không đạt thường qua lãi lỗ. Cần kiểm tra quyền lựa chọn và ngoại lệ.
+Cổ phiếu và ảnh hưởng|Đầu tư cổ phần thông thường theo IFRS 9 thường đo giá trị hợp lý qua lãi lỗ. Có lựa chọn không hủy ngang tại ghi nhận đầu qua thu nhập toàn diện khác cho khoản đủ điều kiện không nắm để giao dịch. Nếu có ảnh hưởng đáng kể, xem mô hình công ty liên kết. Tỷ lệ sở hữu chỉ là chỉ báo, cần xét quyền tham gia chính sách.
+Phương pháp vốn chủ|Trong ví dụ liên kết đơn giản, ghi nhận đầu theo giá gốc. Cộng phần lãi sau ngày mua thuộc nhà đầu tư và trừ cổ tức nhận. Cổ tức không tạo thêm một lần lợi nhuận vì phần lãi đã ghi. Thực tế còn xét điều chỉnh chênh lệch giá trị lúc mua, lãi nội bộ, suy giảm và thu nhập toàn diện khác.
+Giá trị đầu tư liên kết|Cuối kỳ = Đầu kỳ + Tỷ lệ × (Lãi bên nhận đầu tư − Cổ tức bên nhận đầu tư)|Giả định tỷ lệ không đổi và bỏ qua mọi điều chỉnh khác. Không áp dụng công thức này cho cổ phiếu giao dịch ngắn hạn.
+Đầu tư đầu kỳ 60, nắm 30% có ảnh hưởng đáng kể. Công ty liên kết lãi 40 và chia tổng cổ tức 10. Số dư đầu tư cuối?|69|Ghi tăng 12 theo phần lãi, nhận cổ tức 3 ghi giảm khoản đầu tư. Số dư 60 + 12 − 3 = 69.
+
+Ngoại tệ và chênh lệch tỷ giá
+Hóa đơn nhà cung cấp không đổi số USD. Vì sao số nợ tính bằng đồng tiền ghi sổ tăng trước khi thanh toán?
+Chọn đồng tiền chức năng|Đó là đồng tiền của môi trường kinh tế chính nơi đơn vị hoạt động. Xem ảnh hưởng lên giá bán, chi phí và tài trợ. Với giao dịch bằng ngoại tệ, ghi ban đầu theo tỷ giá giao ngay phù hợp ngày giao dịch. Ghi rõ chiều yết giá trước khi nhân hoặc chia.
+Khoản mục tiền tệ|Tiền, phải thu và phải trả số ngoại tệ cố định thường là khoản mục tiền tệ. Theo IAS 21, quy đổi cuối kỳ theo tỷ giá đóng cửa. Hàng tồn kho phi tiền tệ đo theo giá gốc giữ tỷ giá ngày giao dịch cho giá gốc đó. Khoản phi tiền tệ đo theo giá trị hợp lý dùng tỷ giá ngày xác định giá trị hợp lý.
+Từ đánh giá lại đến tất toán|Khi ngoại tệ tăng giá, nghĩa vụ trả bằng ngoại tệ thường gây lỗ cho bên mua có đồng tiền chức năng là nội tệ. Khi thanh toán, chỉ ghi phần thay đổi kể từ lần đo gần nhất. Phân biệt với chuyển đổi báo cáo của hoạt động nước ngoài sang đồng tiền trình bày, có thể tạo chênh lệch trong thu nhập toàn diện khác.
+Khoản phải trả ngoại tệ|Lỗ tỷ giá = Số ngoại tệ phải trả × (Tỷ giá cuối − Tỷ giá đang ghi)|Một nghìn USD ở 25 nghìn đồng mỗi USD tương đương 25 triệu đồng. Ví dụ không xét công cụ phòng hộ và phí chuyển đổi.
+Nợ 2.000 USD, từ 24.000 lên 25.500 đồng mỗi USD. Lỗ tỷ giá tính bằng triệu đồng là bao nhiêu?|3|2.000 × 1.500 = 3.000.000 đồng. Tăng phải trả và ghi lỗ 3 triệu. Nếu trả ở 25.000 sau ngày báo cáo, phát sinh lãi 1 triệu ở kỳ sau.
+
+Hợp nhất và giao dịch nội bộ
+Công ty mẹ bán hàng cho công ty con có lãi. Khi nào tập đoàn thật sự tạo lãi với khách bên ngoài?
+Xác định phạm vi|Theo IFRS 10, quyền kiểm soát kết hợp quyền lực đối với hoạt động liên quan, khả năng hưởng hoặc chịu lợi ích biến đổi và khả năng dùng quyền lực tác động lợi ích đó. Kiểm soát không chỉ dựa vào tỷ lệ phiếu. Hợp nhất trình bày mẹ và các công ty con như một thực thể kinh tế, thường cộng từng khoản mục sau khi thống nhất chính sách.
+Tại ngày mua|Trong phương pháp mua, xác định giá trị hợp lý của tài sản và nợ có thể nhận diện, đối giá và lợi ích không kiểm soát. Trường hợp mua trọn một doanh nghiệp, không có sở hữu trước, lợi thế thương mại bằng đối giá trừ tài sản thuần nhận diện theo giá trị hợp lý sau các điều chỉnh. Nếu kết quả âm, cần kiểm tra lại trước khi ghi nhận lãi mua rẻ.
+Sau ngày mua|Loại khoản đầu tư của mẹ đối ứng phần vốn tương ứng theo bảng hợp nhất. Loại phải thu và phải trả nội bộ, doanh thu và giá vốn nội bộ. Nếu hàng còn trong nhóm, loại lãi chưa thực hiện trong tồn cuối. Khi bán cho bên ngoài, phần lãi bị hoãn sẽ được giải phóng. Các điều chỉnh này không xóa giao dịch trong sổ riêng.
+Hàng chưa ra khỏi nhóm|Lãi nội bộ cần loại = (Giá bán nội bộ − Giá vốn của nhóm) × Tỷ lệ hàng còn lại|Giả định lô đồng nhất, sở hữu 100%, bỏ qua thuế. Nếu còn lợi ích không kiểm soát, chiều giao dịch cũng có thể ảnh hưởng phân bổ kết quả.
+Mẹ bán lô giá gốc 60 cho con với giá 90. Cuối kỳ con còn 40% lô. Lãi cần loại trong tồn kho là bao nhiêu?|12|Lãi nội bộ 30, còn 40% nên loại 12. Giá trị tồn trên sổ con là 36, hợp nhất còn 24 đúng bằng 40% giá gốc của nhóm.

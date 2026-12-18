@@ -1,0 +1,103 @@
+Kế toán quản trị và quyết định
+Một cửa hàng báo lãi cả năm nhưng đang lỗ ở ca tối. Kế toán quản trị cần cung cấp gì để quyết định đóng ca?
+Bắt đầu từ người quyết định|Kế toán tài chính tổng hợp kết quả theo đơn vị báo cáo và khuôn khổ áp dụng. Kế toán quản trị có thể tách tới ca, đơn hàng, kênh hay khách hàng. Xác định ai ra quyết định, họ kiểm soát được khoản nào, thời hạn và phương án thay thế. Số bình quân toàn công ty dễ che mất kinh tế của một phân khúc.
+Vòng lập kế hoạch và kiểm soát|Dự báo số lượt mua, chuyển thành lịch làm việc và nhu cầu tồn kho. Đo thực tế rồi cập nhật ngân sách theo đúng sản lượng trước khi quy trách nhiệm. Phỏng vấn người vận hành để phân biệt yếu tố giá, năng suất và chất lượng. Báo cáo phải chỉ ra hành động tiếp theo, người thực hiện và thời điểm kiểm tra lại.
+Đạo đức của người làm báo cáo|Tách dữ kiện khỏi dự báo, giữ bí mật thông tin và trình bày cả phương án bất lợi cho người đánh giá mình. Nếu thưởng dựa trên lãi tháng, việc chuyển đơn sang tháng sau hay trì hoãn bảo trì có thể bóp méo chỉ tiêu. Kèm thước đo phi tài chính như tỷ lệ giao đúng hẹn, lỗi hàng và khách quay lại.
+So sánh hai phương án|Lợi ích ròng khi giữ ca = Doanh thu mất nếu đóng − Chi phí tiết kiệm nếu đóng|Tiền thuê còn phải trả dù đóng ca không phải khoản tiết kiệm. Xem cả khả năng khách chuyển sang ca khác và chi phí cơ hội của không gian.
+Ca tối tạo doanh thu 48, tốn biến phí 25 và lương tránh được 15. Tiền thuê phân bổ 12 vẫn phải trả. Giữ ca đóng góp bao nhiêu?|8|48 − 25 − 15 = 8. Báo cáo sau phân bổ cho thấy lỗ 4 nhưng đóng ca sẽ làm toàn công ty mất 8 nếu doanh thu không dịch chuyển.
+
+Phân loại chi phí và giá thành
+Một tấm gỗ có thể là vật liệu trực tiếp cho bàn, nhưng keo dùng cho nhiều sản phẩm được tập hợp ở đâu?
+Ba góc nhìn độc lập|Trực tiếp hay gián tiếp tùy đối tượng chịu phí và khả năng truy nguyên kinh tế. Biến đổi hay cố định tùy hành vi theo mức hoạt động trong phạm vi phù hợp. Sản phẩm hay thời kỳ tùy chức năng. Lương quản đốc thường vừa gián tiếp, vừa cố định, vừa là chi phí sản phẩm khi tính giá thành toàn bộ.
+Từ nguyên liệu đến thành phẩm|Nguyên liệu trực tiếp, nhân công trực tiếp và chi phí sản xuất chung vào sản phẩm dở dang. Khi hoàn thành, chuyển sang thành phẩm. Khi bán, chuyển tiếp vào giá vốn. Chi phí ban đầu gồm vật liệu và nhân công trực tiếp. Chi phí chuyển đổi gồm nhân công trực tiếp và sản xuất chung. Cộng hai nhóm này mà không điều chỉnh sẽ đếm nhân công hai lần.
+Chi phí hỗn hợp|Với y = F + vx, phương pháp cực đại – cực tiểu chọn hai kỳ có mức hoạt động cao nhất và thấp nhất. Lấy chênh chi phí chia chênh hoạt động để ước tính v. Thế ngược ra F. Hai điểm bất thường có thể làm sai toàn bộ kết quả. Nên xem đồ thị phân tán và kiểm tra chi phí bậc thang khi vượt công suất.
+Giá thành sản phẩm hoàn thành|Giá thành = Dở dang đầu + Chi phí sản xuất phát sinh − Dở dang cuối|Sau đó cộng thành phẩm đầu và trừ thành phẩm cuối để tính giá vốn trước các điều chỉnh sản xuất chung.
+Dở dang đầu 12, vật liệu trực tiếp 40, lương trực tiếp 25, sản xuất chung 20, dở dang cuối 17. Tổng giá thành hoàn thành?|80|12 + 40 + 25 + 20 − 17 = 80. Đây là giá trị chuyển kho thành phẩm. Chỉ phần đã bán mới trở thành giá vốn.
+
+Sản lượng, lợi nhuận và hòa vốn
+Nếu giảm giá bán để thu hút khách, phải bán thêm bao nhiêu sản phẩm để giữ nguyên lợi nhuận?
+Số dư đảm phí|Giá bán trừ biến phí mỗi đơn vị là phần còn để trang trải định phí và tạo lợi nhuận. Chia số dư cho giá bán được tỷ lệ số dư đảm phí. Khi dùng tỷ lệ, chia định phí cho tỷ lệ để ra doanh thu hòa vốn. Đừng nhầm với biên gộp vì giá vốn toàn bộ có thể chứa định phí và biến phí bán hàng nằm ngoài giá vốn.
+Biên an toàn và đòn bẩy|Sản lượng thực trừ sản lượng hòa vốn là biên an toàn tuyệt đối. Chia cho sản lượng thực được tỷ lệ đệm. Độ bẩy hoạt động tại một mức bán bằng tổng số dư đảm phí chia lợi nhuận hoạt động. Gần hòa vốn, lợi nhuận rất nhạy với doanh số. Tại đúng điểm hòa vốn, tỷ lệ này không xác định.
+Nhiều sản phẩm|Xây một giỏ bán theo cơ cấu dự kiến, ví dụ hai bàn và một ghế. Tính số dư mỗi giỏ, giải số giỏ rồi quy trở lại từng loại. Kết quả chỉ đúng nếu cơ cấu ổn định, đơn giá và biến phí đơn vị giữ nguyên, định phí chưa nhảy bậc và quan hệ sản xuất với tiêu thụ phù hợp giả định.
+Mục tiêu trước thuế|Q = (Định phí + Lợi nhuận mục tiêu) / (Giá bán − Biến phí đơn vị)|Nếu lãi mục tiêu là sau thuế, chia cho 1 trừ thuế suất giả định trước. Làm tròn lên với hàng không thể chia nhỏ. Nếu số dư đơn vị không dương, tăng sản lượng không bù được định phí dương.
+Bán giá 5, biến phí 3, định phí 60. Cần bán bao nhiêu món để lãi trước thuế 30?|45|Mỗi món góp 2. Phải tạo tổng số dư 90 nên cần 45 món. Hòa vốn tại 30 món, biên an toàn của kế hoạch là 15 món.
+
+Tính giá theo đơn hàng
+Một xưởng đóng tủ theo kích thước riêng cần báo giá trước khi biết tiền điện thực tế của cả tháng. Phân bổ thế nào?
+Phiếu giá thành|Mỗi đơn có mã riêng. Phiếu xuất kho đưa vật liệu trực tiếp vào dở dang của đơn. Bảng giờ công đưa lương trực tiếp vào cùng mã. Vật liệu phụ và lao động gián tiếp vào chi phí sản xuất chung thực tế. Tổng giá trị các phiếu chưa hoàn thành phải khớp sổ cái dở dang.
+Tỷ lệ phân bổ dự tính|Lấy chi phí chung ước tính chia tổng tiêu thức hoạt động ước tính, như giờ máy. Nhân tỷ lệ này với giờ thực dùng từng đơn. Phân xưởng tự động hóa và phân xưởng thủ công có thể cần hai tỷ lệ khác nhau. Nếu chỉ dùng tiền công toàn nhà máy, sản phẩm nhiều máy dễ bị tính thiếu chi phí.
+Phần phân bổ thừa hoặc thiếu|Chi phí chung thực tế lớn hơn đã phân bổ tạo thiếu phân bổ, thường làm tăng giá vốn nếu chênh nhỏ và xử lý hết vào giá vốn. Nếu trọng yếu, xem phân bổ cho dở dang, thành phẩm và giá vốn theo cơ sở phù hợp. Công suất bất thường và lãng phí không tự động được vốn hóa.
+Bút toán theo đơn|Nợ Dở dang / Có Sản xuất chung đã phân bổ|Hoàn thành ghi Nợ Thành phẩm, Có Dở dang. Khi bán ghi thêm Nợ Giá vốn, Có Thành phẩm bên cạnh bút toán doanh thu. Dịch vụ tư vấn có thể dùng giờ chuyên gia thay giờ máy.
+Dự toán chi phí chung 120 trên 600 giờ. Đơn dùng 40 giờ, vật liệu 18 và nhân công 10. Tổng giá thành đơn?|36|Mỗi giờ nhận 0,2. Chi phí chung phân bổ 8, tổng 18 + 10 + 8 = 36. Nếu toàn xưởng dùng 550 giờ và thực chi 118 thì thiếu phân bổ 8 cho cả xưởng.
+
+Tính giá theo quá trình
+Cuối tháng còn 100 chai đã rót đầy nhưng mới hoàn tất nửa công đoạn đóng gói. Đó là bao nhiêu sản phẩm hoàn thành tương đương?
+Kiểm tra dòng vật chất|Tính giá theo quá trình phù hợp sản phẩm đồng nhất qua các bộ phận. Đầu kỳ cộng đưa vào phải bằng hoàn thành chuyển đi cộng dở dang cuối và hao hụt đã nhận diện. Bộ phận sau nhận chi phí chuyển đến từ bộ phận trước. Không để chênh lệch vật chất biến mất trong đơn giá bình quân.
+Tách từng yếu tố|Vật liệu cho ngay lúc bắt đầu có thể đạt 100% trong khi công chuyển đổi mới 40%. Sản lượng tương đương vì thế khác nhau theo yếu tố. Theo bình quân gia quyền, cộng chi phí dở dang đầu với phát sinh, chia cho đơn vị chuyển đi cộng phần tương đương dở dang cuối của từng nhóm.
+Bình quân và FIFO|FIFO chỉ đo công việc làm trong kỳ. Cộng phần còn phải làm của dở dang đầu, sản phẩm bắt đầu và hoàn thành trong kỳ, và phần đã làm của dở dang cuối. Chi phí cũ đi riêng theo lô đầu. Khi giá biến động, FIFO giúp tách hiệu quả tháng này khỏi chi phí tích từ tháng trước.
+Phân bổ chi phí chuyển đổi|Đơn giá tương đương = Tổng chi phí chuyển đổi / (Hoàn thành + Dở dang cuối × Tỷ lệ hoàn thành)|Mô hình bình quân không hao hụt. Sau phân bổ, giá trị chuyển đi cộng giá trị còn dở dang phải khớp toàn bộ chi phí cần giải thích.
+Đã chuyển 800 chai, 200 chai dở dang 50% chuyển đổi. Tổng chi phí chuyển đổi 90 triệu. Bao nhiêu triệu nằm trong dở dang cuối?|10|Có 900 đơn vị tương đương, chi phí 0,1 triệu mỗi đơn vị. Phần dở dang tương đương 100 chai nên nhận 10. Nếu vật liệu vào từ đầu, phần vật liệu lại cần 1.000 đơn vị tương đương cho cả quy trình.
+
+ABC, biến phí và giá thành toàn bộ
+Hai sản phẩm dùng cùng giờ máy nhưng một loại cần đổi khuôn mười lần. Vì sao giá thành theo giờ máy có thể dẫn đến báo giá sai?
+Chi phí theo hoạt động|Xác định nhóm hoạt động như thiết lập máy, xử lý đơn và kiểm định. Chọn tác nhân gây phí cho mỗi nhóm. Tính tỷ lệ nhóm rồi nhân với số lần sản phẩm thực sự dùng. Tách hoạt động theo đơn vị, lô, dòng sản phẩm và duy trì cơ sở. Không phải mọi chi phí chung đều có quan hệ nhân quả với số lượng sản xuất.
+Một phép tính ABC|Thiết lập tốn 60 cho 20 lần, kiểm định tốn 40 cho 80 giờ. Lô X dùng 6 lần và 8 giờ nên nhận 6 × 3 + 8 × 0,5 = 22. Nếu chỉ chia theo giờ máy, lô nhỏ nhưng phức tạp có thể được sản phẩm đại trà bù chi phí. Cần so lợi ích thông tin với chi phí thu dữ liệu.
+Vốn hóa định phí|Giá thành toàn bộ giữ một phần định phí sản xuất trong tồn kho. Phương pháp biến phí đưa toàn bộ định phí sản xuất vào kỳ. Khi sản xuất vượt bán và định phí đơn vị ổn định, lợi nhuận theo phương pháp toàn bộ cao hơn. Điều này có thể khuyến khích sản xuất thừa. Định phí quản lý doanh nghiệp vẫn là chi phí kỳ trong cả hai cách.
+Đối chiếu lợi nhuận|Lãi toàn bộ − Lãi biến phí = Định phí sản xuất trong tồn cuối − Trong tồn đầu|Khi cùng một định phí đơn vị, chênh lệch bằng thay đổi số lượng tồn nhân mức đó. ABC giải bài toán phân bổ, khác với lựa chọn vốn hóa định phí.
+Tồn đầu 20, cuối 50 sản phẩm, định phí sản xuất phân bổ 0,4 triệu mỗi sản phẩm cho cả hai lô. Lãi toàn bộ cao hơn bao nhiêu triệu?|12|Tồn cuối giữ 20 triệu định phí, tồn đầu mang 8 triệu. Chênh 12 sẽ đảo lại nếu bán hết lượng tồn tăng thêm trong kỳ sau với điều kiện khác không đổi.
+
+Lập ngân sách tổng thể
+Đơn hàng tháng sau tăng mạnh. Khi nào công ty phải mua vật liệu và lúc nào có nguy cơ hết tiền?
+Thứ tự lập dự toán|Bắt đầu từ dự báo bán về lượng và giá. Sản lượng cần sản xuất bằng lượng bán cộng tồn thành phẩm mong muốn cuối trừ tồn đầu. Từ kế hoạch sản xuất suy nhu cầu vật liệu, lao động và sản xuất chung. Lập dự toán mua bằng nhu cầu dùng cộng tồn nguyên liệu cuối mong muốn trừ tồn đầu. Thêm chi phí bán hàng và quản lý để dự kiến kết quả.
+Chuyển từ dồn tích sang tiền|Tách lịch thu theo nhóm khách và tháng phát sinh. Lịch chi lấy từ điều khoản thanh toán nhà cung cấp, lương và kế hoạch đầu tư. Loại khấu hao khỏi chi tiền. Số tiền trước tài trợ dưới mức dự trữ tối thiểu tạo nhu cầu vay. Sau tài trợ, nối tiền, phải thu, tồn kho và nợ sang bảng tình hình tài chính dự kiến.
+Tổ chức lập kế hoạch|Ngân sách cuốn chiếu bổ sung kỳ mới sau khi kỳ cũ kết thúc. Người vận hành tham gia có thể cải thiện thông tin địa phương nhưng cũng có thể tạo đệm bằng dự báo doanh thu thấp hoặc chi phí cao. So sánh giả định về ngày thu tiền, sản lượng và năng suất với dữ liệu thực tế, không chỉ nhìn tổng chi.
+Kế hoạch thu theo lứa hóa đơn|Thu tháng này = Bán tháng này × Tỷ lệ thu ngay + Phần thu từ tháng trước|Nếu bán tháng trước 80, tháng này 120, thu ngay 60% và thu nốt tháng sau, tháng này thu 72 + 32 = 104. Cuối kỳ còn phải thu 48.
+Tiền đầu 15, thu 104, chi 130. Muốn giữ tiền cuối ít nhất 10, cần vay tối thiểu bao nhiêu nếu bỏ qua lãi?|21|Trước tài trợ là −11. Vay 21 vừa đưa tiền cuối lên 10. Lợi nhuận tháng không thể thay trực tiếp cho 104 tiền thu.
+
+Chi phí chuẩn và phân tích sai lệch
+Xưởng chi nhiều hơn kế hoạch. Do giá mua tăng, do tiêu hao nhiều hay chỉ vì làm thêm sản phẩm?
+Tách khối lượng trước|Ngân sách tĩnh lập tại sản lượng dự kiến. Ngân sách linh hoạt giữ đơn giá chuẩn nhưng thay bằng sản lượng thực, với định phí giữ trong phạm vi phù hợp. So hai ngân sách để thấy hiệu ứng hoạt động. So thực tế với ngân sách linh hoạt để đánh giá mức chi cho lượng công việc thực làm.
+Hai cầu nối cho vật liệu|AQ và AP là lượng và giá thực tế, SQ là lượng chuẩn cho đầu ra thực, SP là giá chuẩn. Sai lệch giá bằng AQ × (AP − SP). Sai lệch lượng bằng SP × (AQ − SQ). Ví dụ dùng lượng mua bằng lượng dùng. Khi ghi sai lệch giá ngay lúc mua, cần đối chiếu thêm thay đổi tồn nguyên liệu.
+Mở rộng sang nhân công và chi phí chung|Thay lượng bằng giờ, giá bằng mức lương để có sai lệch đơn giá và hiệu suất lao động. Với biến phí chung, tách chi tiêu khỏi hiệu suất tiêu thức. Với định phí chung, so thực tế với dự toán và so dự toán với định phí đã phân bổ để thấy sai lệch sản lượng. Giá rẻ nhưng gây phế phẩm có thể làm tổng chi phí xấu đi.
+Quy ước dấu chi phí|Thực tế − Chuẩn = Sai lệch giá + Sai lệch lượng|Số dương là vượt chi trong bài. Với doanh thu, cùng dấu dương thường thuận lợi. Trước khi quy trách nhiệm, kiểm tra chất lượng vật tư và hiệu lực của chuẩn.
+Đầu ra thực được phép dùng 100 kg giá chuẩn 4. Thực dùng 110 kg giá 4,5. Tổng vượt chi là bao nhiêu?|95|Giá làm tăng 110 × 0,5 = 55. Tiêu hao làm tăng 10 × 4 = 40. Cộng 95 bằng 495 − 400. Không cộng thêm phần tương tác lần nữa.
+
+Kế toán trách nhiệm và phân quyền
+Một dự án sinh lời 16% khi chi phí vốn chỉ 12%. Vì sao giám đốc bộ phận đang đạt ROI 20% có thể muốn từ chối?
+Ghép quyền hạn với thước đo|Trung tâm chi phí kiểm soát đầu vào. Trung tâm doanh thu phụ trách bán. Trung tâm lợi nhuận kiểm soát cả doanh thu và chi phí. Trung tâm đầu tư còn quyết định tài sản sử dụng. Báo cáo bộ phận cần tách chi phí truy nguyên được khỏi phân bổ chung, đồng thời tách khoản người quản lý thực sự kiểm soát.
+ROI và lợi nhuận thặng dư|ROI bằng lợi nhuận hoạt động chia tài sản hoạt động bình quân. Phân rã thành biên hoạt động nhân vòng quay. RI lấy lợi nhuận hoạt động trừ chi phí vốn yêu cầu trên cơ sở tài sản. Dự án trên mức tối thiểu nhưng thấp hơn ROI hiện hữu làm tỷ lệ giảm dù tạo RI dương. RI lại thiên về đơn vị lớn khi so số tuyệt đối.
+Giá chuyển giao|Giá chuyển nội bộ tối thiểu của bên bán là chi phí tăng thêm cộng mức đóng góp mất đi vì không bán ra ngoài. Khi còn công suất nhàn rỗi, phần cơ hội có thể bằng 0. Mức trần của bên mua thường là chi phí mua ngoài tương đương sau điều chỉnh chất lượng, vận chuyển và độ tin cậy.
+Quyết định đầu tư bộ phận|RI tăng thêm = Lợi nhuận tăng thêm − Tài sản tăng thêm × Tỷ lệ yêu cầu|Dùng cùng cơ sở trước hoặc sau thuế. Với dự án nhiều năm, kiểm tra thêm giá trị hiện tại ròng thay vì suy từ một năm đơn lẻ.
+Một bộ phận có tài sản 500, lãi 100. Đề án mới cần 100 và tạo lãi 16. Tỷ lệ yêu cầu 12%. RI tăng thêm bao nhiêu?|4|16 − 12 = 4. ROI chung từ 20% xuống 116/600 ≈ 19,33%. Thưởng theo ROI có thể khiến quản lý bỏ qua giá trị tạo thêm.
+
+Ra quyết định ngắn hạn
+Có nên nhận một đơn hàng thấp hơn giá thành đầy đủ, ngừng một sản phẩm đang lỗ hoặc thuê ngoài một công đoạn?
+Chi phí thích hợp|Chỉ đưa vào so sánh dòng lợi ích và chi phí tương lai khác nhau giữa các phương án. Giá mua máy đã trả là chi phí chìm. Giá bán lại hiện tại của máy có thể là chi phí cơ hội. Định phí truy nguyên cho sản phẩm vẫn không thích hợp nếu hợp đồng không thể hủy trong thời hạn quyết định.
+Đơn đặc biệt và tự làm hay mua|Khi còn công suất, so doanh thu tăng thêm với biến phí, chuẩn bị lô và chi phí ảnh hưởng khách hiện tại. Khi kín chỗ, cộng số dư đảm phí của đơn phải bỏ. Với tự làm hay mua, so giá giao tận nơi với chi phí tự làm tránh được và lợi ích của công suất giải phóng. Kiểm tra chất lượng, thời gian và phụ thuộc nguồn cung.
+Nguồn lực khan hiếm|Xếp sản phẩm theo số dư đảm phí trên một đơn vị nguồn lực nghẽn nếu chỉ có một ràng buộc, rồi phân bổ tới giới hạn cầu. Với sản phẩm chung, chi phí trước điểm phân chia không đổi giữa bán ngay và chế biến tiếp. So doanh thu tăng thêm với chi phí riêng kể từ điểm đó.
+Đóng bộ phận|Thay đổi lợi nhuận khi đóng = Chi phí cố định tránh được + Lợi ích thay thế − Số dư đảm phí mất|Không cộng phần chi phí chung sẽ được phân lại cho bộ phận còn hoạt động. Kiểm tra doanh số bán kèm có mất theo hay không.
+Đơn mới tạo 50 doanh thu, tốn 30 biến phí, 4 thiết lập và buộc bỏ đơn tạo số dư 12. Lợi nhuận tăng thêm bao nhiêu?|4|50 − 30 − 4 − 12 = 4. Nếu công suất nhàn rỗi, mức tăng sẽ là 16. Phân bổ chi phí chìm vào đơn không giải thích được chênh lệch này.
+
+Ngân sách vốn và giá trị thời gian
+Máy mới giúp tiết kiệm tiền trong ba năm, nhưng cần vốn lưu động ngay từ ngày đầu. Khoản nào thuộc phân tích đầu tư?
+Dựng trục thời gian|Ngày 0 gồm giá mua, lắp đặt, thay đổi vốn lưu động và tiền thu ròng từ máy cũ nếu thay thế. Mỗi năm tính dòng tiền tăng thêm sau thuế, gồm tiết kiệm, chi phí vận hành và tác động thuế của khấu hao khi được khấu trừ. Cuối dự án thêm giá thanh lý ròng và phần vốn lưu động thật sự thu hồi. Loại chi phí nghiên cứu đã chìm.
+So các thước đo|Hoàn vốn đơn giản đo thời gian thu hồi nhưng bỏ qua giá trị thời gian và dòng sau điểm hoàn vốn. Tỷ suất kế toán dùng lợi nhuận kế toán trên cơ sở vốn quy định. NPV chiết khấu dòng tiền theo mức yêu cầu tương ứng rủi ro. IRR là nghiệm NPV bằng 0. Dòng tiền đổi dấu nhiều lần có thể sinh nhiều nghiệm hoặc không có nghiệm hữu ích.
+Xung đột xếp hạng|Dự án nhỏ có thể có IRR cao mà tạo ít tiền hơn dự án lớn. Với phương án loại trừ nhau, dùng NPV tăng thêm trên cùng cơ sở thời gian, xét khả năng lặp lại nếu tuổi thọ khác nhau. Không vừa trừ lãi vay trong dòng tiền toàn dự án vừa đưa chi phí vay vào suất chiết khấu.
+Dòng đều cuối năm|NPV = −I + C × [1 − (1+r)⁻ⁿ] / r + T / (1+r)ⁿ|I là đầu tư gồm vốn lưu động, C là dòng tiền đều, T là thu hồi bổ sung ở năm cuối. Khi r = 0, thay hệ số niên kim bằng n.
+Đầu tư 100, nhận 55 cuối năm một và 60,5 cuối năm hai. Mức yêu cầu 10%. NPV bằng bao nhiêu?|0|55/1,1 = 50 và 60,5/1,21 = 50. Vừa bù 100 vốn và suất yêu cầu. NPV bằng 0 không có nghĩa là không thu được lợi tức.
+
+Thẻ điểm cân bằng và hiệu quả
+Nhà máy tăng sản lượng mỗi giờ nhưng khách trả hàng nhiều hơn. Nên thưởng quản lý về kết quả năng suất này không?
+Bốn góc nhìn|Góc nhìn tài chính hỏi chiến lược tạo ra kết quả kinh tế nào. Khách hàng phản ánh trải nghiệm và giữ chân. Quy trình nội bộ theo lỗi, tốc độ và giao đúng. Học hỏi và phát triển theo năng lực, công nghệ và cải tiến. Gắn từng mục tiêu với chỉ tiêu, mức đích, người phụ trách và hành động cụ thể.
+Từ giả thuyết đến kiểm chứng|Đào tạo có thể giảm lỗi, từ đó tăng giao đúng và kéo khách quay lại. Đây là giả thuyết nhân quả. Theo dõi cả chỉ báo dẫn dắt và kết quả trễ, so các nhóm tương đồng trước và sau can thiệp. Kiểm tra biến động nhu cầu, cơ cấu đơn hàng và thay đổi cách ghi lỗi trước khi quy thành tích cho chương trình.
+Không để điểm tổng che sự cố|Chuẩn hóa chỉ tiêu trước khi gán trọng số. Với mục tiêu giảm thời gian chờ, cách quy điểm phải ngược chỉ tiêu tăng doanh số. Đặt trần hoặc ngưỡng bắt buộc cho an toàn và chất lượng. Một điểm tài chính rất cao không nên tự động xóa vi phạm an toàn.
+Hiệu suất chu kỳ sản xuất|MCE = Thời gian tạo giá trị / (Xử lý + Kiểm tra + Di chuyển + Chờ trong sản xuất)|Giả định chỉ xử lý trực tiếp tạo giá trị. Phân biệt thời gian sản xuất với toàn bộ thời gian từ lúc nhận đơn đến lúc giao.
+Một lô cần 6 giờ xử lý, 1 giờ kiểm tra, 1 giờ di chuyển và 4 giờ chờ. MCE bằng bao nhiêu phần trăm?|50|6/12 = 50%. Nếu giảm hai giờ chờ, MCE thành 60%. Cắt kiểm tra có thể làm tỷ lệ tăng nhưng đồng thời tăng hàng lỗi.
+
+Kế toán và báo cáo bền vững
+Mỗi sản phẩm dùng ít điện hơn năm trước nhưng tổng phát thải lại tăng. Hai báo cáo có thể cùng đúng không?
+Đặt ranh giới|Xác định đơn vị báo cáo, cơ sở nào được hợp nhất, kỳ gốc và nguồn dữ liệu. Theo cách phân nhóm GHG Protocol, phạm vi 1 là phát thải trực tiếp từ nguồn sở hữu hoặc kiểm soát, phạm vi 2 liên quan năng lượng mua, phạm vi 3 là các hoạt động khác trong chuỗi giá trị. Tránh đếm trùng một nguồn trong các phạm vi của chính đơn vị.
+Đo từ hoạt động|Nhân dữ liệu hoạt động với hệ số phát thải phù hợp địa bàn, kỳ và loại năng lượng. Lưu hóa đơn, phiên bản hệ số và quy tắc ước tính dữ liệu thiếu. Công bố tổng tuyệt đối cùng cường độ trên đơn vị sản phẩm. Một chỉ số tính theo doanh thu có thể cải thiện do tăng giá mà không đổi công nghệ.
+Từ tác động đến quyết định|Tách rủi ro vật lý như ngập kho khỏi rủi ro chuyển đổi như giá carbon. Đánh giá tác động lên dòng tiền, tài sản và khả năng tiếp cận vốn. Mục tiêu thông tin cho nhà đầu tư khác mục tiêu mô tả tác động lên cộng đồng. Cần nêu khuôn khổ, giả định, giới hạn dữ liệu và mức đảm bảo bên ngoài khi có.
+Tổng và cường độ|Tấn CO₂e = kWh × kg CO₂e/kWh / 1.000|Hệ số bài tập là giả định. Cường độ theo sản phẩm lấy tổng chia sản lượng cùng phạm vi, không dùng hệ số này để lập hồ sơ phát thải thực tế.
+Năm trước làm 1.000 sản phẩm, mỗi sản phẩm 10 kWh. Năm nay làm 1.500 sản phẩm, mỗi sản phẩm 8 kWh. Hệ số không đổi. Tổng phát thải tăng mấy phần trăm?|20|Điện tăng từ 10.000 lên 12.000 kWh nên tổng phát thải tăng 20%. Điện mỗi sản phẩm giảm 20%. Thay đổi quy mô giải thích hai chiều trái nhau.
