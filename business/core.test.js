@@ -1,5 +1,8 @@
 import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import path from 'node:path'
 import test from 'node:test'
+import { fileURLToPath } from 'node:url'
 import principles from './data/principles.js'
 import strategy from './data/strategy.js'
 import people from './data/people.js'
@@ -12,6 +15,7 @@ import vPeople from './data/visuals/people.js'
 import vMarket from './data/visuals/market.js'
 import vOps from './data/visuals/ops.js'
 import vFinance from './data/visuals/finance.js'
+import { scenes } from './data/scenes.js'
 import { buildCourse, defaults, controls, month, opening, passed, replay } from './core.js'
 import { labs } from './labs.js'
 import { escapeHtml, validateMath, renderMath, extractInlineMath, renderRichText } from './math.js'
@@ -272,3 +276,26 @@ test('A viable strategy meets all targets and an insolvent one stops immediately
   assert.equal(loss.length, 1)
   assert.equal(replay([{ ...defaults, staff: -1 }]).length, 0)
 })
+
+test('All 48 lessons have valid physical documentary scenes and optimized WebP assets on disk', () => {
+  const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+  assert.equal(scenes.length, 48)
+  const seenSrc = new Set()
+  for (let i = 0; i < 48; i++) {
+    const s = scenes[i]
+    const numStr = String(i + 1).padStart(2, '0')
+    assert.equal(s.n, i + 1, `Expected sequential scene n=${i + 1}`)
+    assert.equal(s.src, `/images/business/ch${numStr}.webp`, `Unexpected src on scene ${i + 1}`)
+    assert.ok(!seenSrc.has(s.src), `Duplicate src ${s.src}`)
+    seenSrc.add(s.src)
+    assert.ok(s.location && s.alt && s.caption, `Missing text metadata on scene ${i + 1}`)
+    assert.equal(s.cues.length, 3, `Expected 3 field cues on scene ${i + 1}`)
+    for (const c of s.cues) {
+      assert.ok(c.label && c.note, `Incomplete cue on scene ${i + 1}`)
+    }
+    const diskPath = path.join(rootDir, 'public', s.src.slice(1))
+    assert.ok(fs.existsSync(diskPath), `Missing image asset: ${diskPath}`)
+    assert.ok(fs.statSync(diskPath).size > 5000, `Image asset too small: ${diskPath}`)
+  }
+})
+

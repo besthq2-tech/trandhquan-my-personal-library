@@ -1682,5 +1682,210 @@ details table {
     font-size: 12px;
   }
 }
-
-
+.row-thumb {
+  width: 68px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  flex-shrink: 0;
+  background: var(--tint);
+}
+.scene-figure {
+  margin: 0 0 28px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--card);
+  box-shadow: 0 18px 42px -28px rgba(48, 32, 29, 0.35);
+}
+.scene-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #231919;
+  cursor: zoom-in;
+}
+.scene-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+.scene-media:hover img {
+  transform: scale(1.02);
+}
+.scene-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  width: fit-content;
+  max-width: calc(100% - 28px);
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(24, 18, 17, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #fff6ee;
+  font-size: 12px;
+  font-weight: 560;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+  border: 1px solid rgba(255, 245, 235, 0.16);
+}
+.scene-zoom-btn {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(24, 18, 17, 0.74);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #fff6ee;
+  border: 1px solid rgba(255, 245, 235, 0.24);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.16s ease, border-color 0.16s ease;
+}
+.scene-zoom-btn:hover {
+  background: rgba(168, 60, 34, 0.92);
+  border-color: rgba(255, 245, 235, 0.45);
+}
+.scene-body {
+  padding: 18px 22px 20px;
+  display: grid;
+  gap: 12px;
+}
+.scene-caption {
+  font-size: 15px;
+  line-height: 1.62;
+  color: var(--text);
+  font-weight: 480;
+}
+.scene-cues-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--soft);
+}
+.scene-cues {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.scene-cue {
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--soft);
+  font-size: 13px;
+  font-weight: 580;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.scene-cue:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+.scene-cue[aria-pressed='true'] {
+  background: var(--tint);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 650;
+}
+.scene-cue-detail {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--paper);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text);
+}
+.scene-lightbox {
+  width: min(1040px, 94vw);
+  max-height: 92vh;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: 0 30px 90px -20px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+}
+.scene-lightbox::backdrop {
+  background: rgba(16, 12, 11, 0.78);
+  backdrop-filter: blur(4px);
+}
+.scene-lightbox-img {
+  display: block;
+  width: 100%;
+  max-height: 74vh;
+  object-fit: contain;
+  background: #14100f;
+}
+.scene-lightbox-bar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 18px;
+}
+.scene-lightbox-bar strong {
+  display: block;
+  font-size: 13px;
+  color: var(--accent);
+  margin-bottom: 3px;
+}
+.scene-lightbox-bar p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text);
+}
+.scene-credit {
+  display: block;
+  margin-top: 4px;
+  font-size: 11.5px;
+  color: var(--soft);
+}
+.scene-lightbox-close {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--text);
+  font-size: 18px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.scene-lightbox-close:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+@media (max-width: 680px) {
+  .row-thumb {
+    width: 56px;
+    height: 38px;
+  }
+  .scene-body {
+    padding: 14px 16px 16px;
+  }
+  .scene-badge {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+  .scene-zoom-btn {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+}

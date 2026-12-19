@@ -29,6 +29,7 @@ import vPeople from './data/visuals/people.js'
 import vMarket from './data/visuals/market.js'
 import vOps from './data/visuals/ops.js'
 import vFinance from './data/visuals/finance.js'
+import { scenes } from './data/scenes.js'
 import { buildCourse, groups, pad, fmt } from './core.js'
 import { escapeHtml, renderRichText } from './math.js'
 import { preview, mountShop } from './shop.js'
@@ -77,16 +78,20 @@ const normalize = (s) =>
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .replaceAll('đ', 'd')
-function row({ n, title, en }) {
+function row({ n, title, en }, showThumb = false) {
   const done = state['done' + n]
-  return `<a class="row ${done ? 'done' : ''}" href="#ch${n}"><span class="index" aria-label="${done ? 'Đã làm đúng' : 'Bài ' + n}">${done ? '✓' : pad(n)}</span><span>${escapeHtml(title)}<small>${escapeHtml(en)}</small></span>${state['saved' + n] ? '<i data-lucide="bookmark"></i>' : '<i class="arrow" data-lucide="arrow-up-right"></i>'}</a>`
+  const thumb =
+    showThumb && scenes[n - 1]
+      ? `<img class="row-thumb" src="${scenes[n - 1].src}" alt="" width="68" height="44" loading="lazy" decoding="async">`
+      : ''
+  return `<a class="row ${done ? 'done' : ''}" href="#ch${n}"><span class="index" aria-label="${done ? 'Đã làm đúng' : 'Bài ' + n}">${done ? '✓' : pad(n)}</span>${thumb}<span>${escapeHtml(title)}<small>${escapeHtml(en)}</small></span>${state['saved' + n] ? '<i data-lucide="bookmark"></i>' : '<i class="arrow" data-lucide="arrow-up-right"></i>'}</a>`
 }
 function search() {
   const q = normalize($('#search').value.trim())
   $('#results').innerHTML =
     course
       .filter((l) => normalize(l.searchText + ' ' + pad(l.n)).includes(q))
-      .map(row)
+      .map((l) => row(l, false))
       .join('') || '<p>Không tìm thấy bài phù hợp.</p>'
   icons()
 }
@@ -138,7 +143,7 @@ function home() {
     $('.grid').innerHTML =
       course
         .filter((l) => matches(l, category))
-        .map(row)
+        .map((l) => row(l, true))
         .join('') || '<p>Chọn dấu trang trong bài để lưu vào đây.</p>'
     icons()
   }
@@ -224,6 +229,72 @@ function renderTable(tbl) {
  <tbody>${tbl.rows.map((r) => `<tr>${r.map((c) => `<td>${renderRichText(c)}</td>`).join('')}</tr>`).join('')}</tbody>
  </table></div>`
 }
+function mountPhysicalScene(root, scene) {
+  if (!root || !scene) return () => {}
+  let active = 0
+  const creditHtml = scene.credit ? `<small class="scene-credit">${escapeHtml(scene.credit)}</small>` : ''
+  root.innerHTML = `<figure class="scene-figure">
+    <div class="scene-media" role="button" tabindex="0" aria-label="Phóng to ảnh hiện trường: ${escapeHtml(scene.location)}">
+      <img src="${scene.src}" alt="${escapeHtml(scene.alt)}" width="1120" height="630" decoding="async" fetchpriority="high">
+      <span class="scene-badge">Hiện trường thực tế · ${escapeHtml(scene.location)}</span>
+      <button type="button" class="scene-zoom-btn" aria-label="Phóng to ảnh hiện trường">Phóng to</button>
+    </div>
+    <figcaption class="scene-body">
+      <p class="scene-caption">${escapeHtml(scene.caption)}</p>
+      <div class="scene-cues-label">Điểm quan sát hiện trường · Bấm để xem</div>
+      <div class="scene-cues">${scene.cues
+        .map(
+          (c, i) =>
+            `<button type="button" class="scene-cue" data-cue="${i}" aria-pressed="${i === 0}">${escapeHtml(c.label)}</button>`,
+        )
+        .join('')}</div>
+      <div class="scene-cue-detail" role="status">${escapeHtml(scene.cues[0].note)}</div>
+    </figcaption>
+  </figure>`
+
+  const detail = root.querySelector('.scene-cue-detail')
+  root.querySelectorAll('.scene-cue').forEach((btn) => {
+    btn.onclick = () => {
+      active = Number(btn.dataset.cue)
+      root.querySelectorAll('.scene-cue').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.cue) === active)))
+      detail.textContent = scene.cues[active].note
+    }
+  })
+
+  const dlg = document.createElement('dialog')
+  dlg.className = 'scene-lightbox'
+  dlg.innerHTML = `<img class="scene-lightbox-img" src="${scene.src}" alt="${escapeHtml(scene.alt)}">
+    <div class="scene-lightbox-bar">
+      <div><strong>${escapeHtml(scene.location)}</strong><p>${escapeHtml(scene.caption)}</p>${creditHtml}</div>
+      <button type="button" class="scene-lightbox-close" aria-label="Đóng ảnh">×</button>
+    </div>`
+  document.body.appendChild(dlg)
+
+  const openZoom = () => {
+    if (!dlg.open) dlg.showModal()
+  }
+  const media = root.querySelector('.scene-media')
+  media.onclick = openZoom
+  media.onkeydown = (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault()
+      openZoom()
+    }
+  }
+  root.querySelector('.scene-zoom-btn').onclick = (e) => {
+    e.stopPropagation()
+    openZoom()
+  }
+  dlg.querySelector('.scene-lightbox-close').onclick = () => dlg.close()
+  dlg.onclick = (e) => {
+    if (e.target === dlg) dlg.close()
+  }
+
+  return () => {
+    if (dlg.open) dlg.close()
+    dlg.remove()
+  }
+}
 function lesson(l) {
   const { n, title, en, question, intuition, links, libraryLinks, miniCase, group } = l
   const spec = visualSpecs[n - 1]
@@ -244,6 +315,7 @@ function lesson(l) {
    <button type="button" class="outlined bar-note" data-jump="notes-box">Sổ tay</button>
   </div>
  </div>
+ <div id="scene-card"></div>
  <div class="lesson-flow">
   <section id="tier1" class="tier-block">
    <div class="tier-head"><span class="tier-badge">Tầng 1 · Trực giác · ~2 phút</span><span class="tier-sub">Bối cảnh nhập môn · Quán Mộc</span></div>
@@ -359,6 +431,7 @@ function lesson(l) {
   decision(l)
 
   const cleanups = [
+    mountPhysicalScene($('#scene-card'), scenes[n - 1]),
     mountMechanismTheatre($('#mech-theatre'), l, spec),
     mountFormulaPlayground($('#formula-lab'), l, spec),
     mountWorkedStepper($('#worked-stepper'), l, spec),
